@@ -21,8 +21,7 @@ The project also verifies whether original documents and supporting information 
 - `masking.py` — implements L0-L4.
 - `rag.py` — local TF-IDF document retrieval.
 - `attacks.py` — deterministic identity and attribute disclosure attacks.
-- `metrics.py` — residual identifiers, data changes and simple k-anonymity indicators.
-- `utility.py` — checks whether the gold source document and expected evidence are retrieved.
+- `evaluation.py' — calculates residual identifiers, data changes, k-anonymity indicators and retrieval utility.
 - `run_experiments.py` — runs masking, attacks and utility evaluation.
 - `gemma_client.py` — small Python client for the local Ollama API.
 - `gemma_attacks.py` — optional Gemma identity and attribute attacks.
@@ -53,7 +52,7 @@ Python packages are listed in `requirements.txt`. No Natasha, spaCy model or oth
 
 ## 4. Install packages
 
-Open this folder in PyCharm. Select your Python virtual environment, then run:
+Open this folder in IDE. Select your Python virtual environment, then run:
 
 ```powershell
 python --version
@@ -181,29 +180,13 @@ python show_example.py --list
 7. The k-anonymity indicator checks only the selected quasi-identifiers. It is not a formal guarantee.
 8. The policy documents are fictional demonstration content, not legal or customs advice.
 
-## 11. Screenshots for the assignment
+## 11. Screenshots of the experiments 
 
-Capture these screenshots on your computer and place them in a folder named `screenshots/`:
-
-1. PyCharm project tree and selected Python interpreter.
-2. Successful dependency check.
-3. `ollama list` showing `gemma3:1b`.
-4. Unit tests passing.
-5. Baseline experiment summary for L0-L4.
-6. Gemma experiment command and completion output.
-7. `show_example.py` showing the five masking levels.
-8. The `results/figures/` folder.
-9. `summary.csv` opened in PyCharm or Excel.
+All the captured screenshots are located in 'screenshots/' folder. 
 
 ## 12. Research note
 
-The project uses the ChinaShipments Logistics case-study name to match the bachelor thesis. The scenario represents goods moving from Chinese departure hubs to customer destinations in Russia and Kazakhstan. All generated customer and shipment information is fictional. If the thesis contains real company details, keep those facts separate from the synthetic records used in this security experiment.
-
-
-## Source code repository
-If this project is published on GitHub, add the repository URL here before submission. The ZIP package should still be submitted through the instructor's required channel.
-
----
+The project uses the ChinaShipments Logistics case-study name to match the bachelor thesis. The scenario represents goods moving from Chinese departure hubs to customer destinations in Russia and Kazakhstan. All generated customer and shipment information is fictional. 
 
 # Data dictionary
 
@@ -254,35 +237,3 @@ Contains policy and shipment questions. `gold_doc_ids` identifies the expected s
 ## targets.json
 
 Contains the customer ID and the public profile fields supplied to the simulated attacker. The ground-truth contact information is not included in the public profile.
-
----
-
-# Audit notes
-
-- The corpus and code are now English-language.
-- The case-study scenario is ChinaShipments Logistics, with shipments from China to Russia and Kazakhstan.
-- All generated customers, contacts, addresses, tax IDs, companies and shipment details are synthetic.
-- L2 uses a dictionary of the generated customer and company names. It is not a general-purpose NER model.
-- The retriever is character n-gram TF-IDF, not neural embeddings.
-- Gemma 3 1B is an optional local attacker through Ollama.
-- Old Russian-language experiment CSV files must not be mixed with the new English experiment.
-- Run the baseline and Gemma experiments again after using this English project.
-
-
-## Project module reference
-
-- `config.py`: paths, experiment settings and masking-level names.
-- `domain.py`: synthetic logistics categories, locations and value helpers.
-- `generate_corpus.py`: creates the synthetic customers, documents, questions and attack profiles.
-- `masking.py`: implements masking levels L0-L4.
-- `rag.py`: retrieves documents using character n-gram TF-IDF.
-- `attacks.py`: deterministic identity and shipment-attribute attacks.
-- `evaluation.py`: privacy metrics and retrieval-utility evaluation.
-- `run_experiments.py`: runs the baseline experiment and writes CSV results.
-- `gemma_client.py` and `gemma_attacks.py`: optional local Gemma integration and attacks.
-- `check_gemma.py`: checks the local Ollama/Gemma connection.
-- `plot_results.py`: creates figures from the CSV results.
-- `show_example.py`: displays one document at all five masking levels.
-- `tests/`: unit tests for evaluation and Gemma response handling.
-
-The project is a classroom demonstration using synthetic data. It is not a production anonymization system.
