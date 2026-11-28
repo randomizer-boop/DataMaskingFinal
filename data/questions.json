@@ -1,0 +1,2495 @@
+[
+  {
+    "id": "QP1",
+    "type": "policy",
+    "question": "What documents are normally included in a shipment file?",
+    "keywords": [
+      "commercial invoice",
+      "packing list"
+    ],
+    "gold_doc_ids": [
+      "P01"
+    ]
+  },
+  {
+    "id": "QP2",
+    "type": "policy",
+    "question": "What is the planned air delivery time in the demo policy?",
+    "keywords": [
+      "3-7 days",
+      "3-7"
+    ],
+    "gold_doc_ids": [
+      "P02"
+    ]
+  },
+  {
+    "id": "QP3",
+    "type": "policy",
+    "question": "What should a customer provide for a damage claim?",
+    "keywords": [
+      "photos",
+      "signed delivery note"
+    ],
+    "gold_doc_ids": [
+      "P05"
+    ]
+  },
+  {
+    "id": "QP4",
+    "type": "policy",
+    "question": "How is optional cargo insurance calculated?",
+    "keywords": [
+      "percentage",
+      "declared value"
+    ],
+    "gold_doc_ids": [
+      "P06"
+    ]
+  },
+  {
+    "id": "QP5",
+    "type": "policy",
+    "question": "Why may batteries need extra documents?",
+    "keywords": [
+      "special transport documents",
+      "packaging"
+    ],
+    "gold_doc_ids": [
+      "P07"
+    ]
+  },
+  {
+    "id": "QP6",
+    "type": "policy",
+    "question": "What can happen if invoice weight differs from measured weight?",
+    "keywords": [
+      "held for review",
+      "corrected invoice"
+    ],
+    "gold_doc_ids": [
+      "P08"
+    ]
+  },
+  {
+    "id": "QS1",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-03-09 from Ningbo, China to Novosibirsk, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8655523",
+      "T1889"
+    ]
+  },
+  {
+    "id": "QS2",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-01-02 from Shanghai, China to Barnaul, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2191007"
+    ]
+  },
+  {
+    "id": "QS3",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-06-11 from Guangzhou, China to Yekaterinburg, Russia (air) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8249789",
+      "T1441"
+    ]
+  },
+  {
+    "id": "QS4",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-08-16 from Guangzhou, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8235577"
+    ]
+  },
+  {
+    "id": "QS5",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-01-05 from Ningbo, China to Tyumen, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5442241"
+    ]
+  },
+  {
+    "id": "QS6",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-03-18 from Ningbo, China to Krasnoyarsk, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5199374"
+    ]
+  },
+  {
+    "id": "QS7",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-08-18 from Qingdao, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T2224",
+      "K-CS26-5534221"
+    ]
+  },
+  {
+    "id": "QS8",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-10-19 from Yiwu, China to Almaty, Kazakhstan (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0447065"
+    ]
+  },
+  {
+    "id": "QS9",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-09-16 from Shenzhen, China to Krasnoyarsk, Russia (road) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4348512",
+      "T1234"
+    ]
+  },
+  {
+    "id": "QS10",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-04-23 from Qingdao, China to Yekaterinburg, Russia (air) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "T1054",
+      "K-CS26-3553384"
+    ]
+  },
+  {
+    "id": "QS11",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-05-12 from Guangzhou, China to Almaty, Kazakhstan (air) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8430894"
+    ]
+  },
+  {
+    "id": "QS12",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-06-10 from Ningbo, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4375250"
+    ]
+  },
+  {
+    "id": "QS13",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-02-19 from Shenzhen, China to Pavlodar, Kazakhstan (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2574265"
+    ]
+  },
+  {
+    "id": "QS14",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-05-06 from Ningbo, China to Karaganda, Kazakhstan (road) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "T2350",
+      "K-CS26-2419132"
+    ]
+  },
+  {
+    "id": "QS15",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-08-03 from Shenzhen, China to Shymkent, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4886520"
+    ]
+  },
+  {
+    "id": "QS16",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-01-11 from Qingdao, China to Vladivostok, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3909053"
+    ]
+  },
+  {
+    "id": "QS17",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-06-01 from Shanghai, China to Novosibirsk, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7339571"
+    ]
+  },
+  {
+    "id": "QS18",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-06-10 from Ningbo, China to Astana, Kazakhstan (air) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2222252"
+    ]
+  },
+  {
+    "id": "QS19",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-07-08 from Shanghai, China to Kazan, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2518002"
+    ]
+  },
+  {
+    "id": "QS20",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-08-06 from Yiwu, China to Vladivostok, Russia (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1494",
+      "K-CS26-1651601"
+    ]
+  },
+  {
+    "id": "QS21",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-10-22 from Ningbo, China to Shymkent, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T2383",
+      "K-CS26-3827527"
+    ]
+  },
+  {
+    "id": "QS22",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-01-03 from Shanghai, China to Pavlodar, Kazakhstan (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1949",
+      "K-CS26-5914963"
+    ]
+  },
+  {
+    "id": "QS23",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-01-15 from Yiwu, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7132912"
+    ]
+  },
+  {
+    "id": "QS24",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-07-16 from Shenzhen, China to Aktobe, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7609207"
+    ]
+  },
+  {
+    "id": "QS25",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-06-13 from Shenzhen, China to Aktobe, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2410360"
+    ]
+  },
+  {
+    "id": "QS26",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-09-21 from Ningbo, China to Kazan, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T1800",
+      "K-CS26-5696087"
+    ]
+  },
+  {
+    "id": "QS27",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-03-23 from Shanghai, China to Pavlodar, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4960015"
+    ]
+  },
+  {
+    "id": "QS28",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-07-28 from Guangzhou, China to Vladivostok, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T1536",
+      "K-CS26-4195951"
+    ]
+  },
+  {
+    "id": "QS29",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-10-20 from Shenzhen, China to Novosibirsk, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "T2860",
+      "K-CS26-4695180"
+    ]
+  },
+  {
+    "id": "QS30",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-07-17 from Guangzhou, China to Novosibirsk, Russia (air) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9570049"
+    ]
+  },
+  {
+    "id": "QS31",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-03-08 from Shenzhen, China to Kazan, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5861544"
+    ]
+  },
+  {
+    "id": "QS32",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-05-17 from Shanghai, China to Kazan, Russia (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1474",
+      "K-CS26-1970754"
+    ]
+  },
+  {
+    "id": "QS33",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-04-23 from Shenzhen, China to Novosibirsk, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9363140",
+      "T2098"
+    ]
+  },
+  {
+    "id": "QS34",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-10-02 from Qingdao, China to Moscow, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1696",
+      "K-CS26-9960063"
+    ]
+  },
+  {
+    "id": "QS35",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-04-02 from Qingdao, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8060593",
+      "T2094"
+    ]
+  },
+  {
+    "id": "QS36",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-06-12 from Ningbo, China to Pavlodar, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7351320"
+    ]
+  },
+  {
+    "id": "QS37",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-03-07 from Ningbo, China to Astana, Kazakhstan (air) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1512187",
+      "T1602"
+    ]
+  },
+  {
+    "id": "QS38",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-02-19 from Shenzhen, China to Novosibirsk, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T1328",
+      "K-CS26-1921542"
+    ]
+  },
+  {
+    "id": "QS39",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-04-10 from Guangzhou, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T2548",
+      "K-CS26-7446596"
+    ]
+  },
+  {
+    "id": "QS40",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-09-15 from Guangzhou, China to Almaty, Kazakhstan (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9608339",
+      "T2139"
+    ]
+  },
+  {
+    "id": "QS41",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-03-14 from Shanghai, China to Krasnoyarsk, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6520395"
+    ]
+  },
+  {
+    "id": "QS42",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-05-02 from Yiwu, China to Barnaul, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1223",
+      "K-CS26-8580255"
+    ]
+  },
+  {
+    "id": "QS43",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-05-01 from Qingdao, China to Tyumen, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9340543"
+    ]
+  },
+  {
+    "id": "QS44",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-07-20 from Shanghai, China to Samara, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0790481"
+    ]
+  },
+  {
+    "id": "QS45",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-02-13 from Shenzhen, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T2560",
+      "K-CS26-6949543"
+    ]
+  },
+  {
+    "id": "QS46",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-09-18 from Shenzhen, China to Krasnoyarsk, Russia (rail) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6969792"
+    ]
+  },
+  {
+    "id": "QS47",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-06-09 from Qingdao, China to Barnaul, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5064462"
+    ]
+  },
+  {
+    "id": "QS48",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-06-18 from Guangzhou, China to Krasnoyarsk, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1299954",
+      "T1233"
+    ]
+  },
+  {
+    "id": "QS49",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-03-21 from Shenzhen, China to Voronezh, Russia (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1160289"
+    ]
+  },
+  {
+    "id": "QS50",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-06-05 from Qingdao, China to Omsk, Russia (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7115687"
+    ]
+  },
+  {
+    "id": "QS51",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-05-13 from Guangzhou, China to Novosibirsk, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6912082"
+    ]
+  },
+  {
+    "id": "QS52",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-06-11 from Ningbo, China to Yekaterinburg, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7876742"
+    ]
+  },
+  {
+    "id": "QS53",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-07-06 from Qingdao, China to Samara, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4476583",
+      "T1031"
+    ]
+  },
+  {
+    "id": "QS54",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-03-07 from Shanghai, China to Krasnoyarsk, Russia (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7103580",
+      "T1843"
+    ]
+  },
+  {
+    "id": "QS55",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-05-20 from Guangzhou, China to Novosibirsk, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8944387"
+    ]
+  },
+  {
+    "id": "QS56",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-06-03 from Ningbo, China to Khabarovsk, Russia (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "T1802",
+      "K-CS26-6858012"
+    ]
+  },
+  {
+    "id": "QS57",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-05-20 from Qingdao, China to Karaganda, Kazakhstan (road) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "T2480",
+      "K-CS26-5905327"
+    ]
+  },
+  {
+    "id": "QS58",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-10-21 from Shanghai, China to Kazan, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T2714",
+      "K-CS26-7202871"
+    ]
+  },
+  {
+    "id": "QS59",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-09-06 from Shanghai, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7925622"
+    ]
+  },
+  {
+    "id": "QS60",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-05-13 from Qingdao, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3431161"
+    ]
+  },
+  {
+    "id": "QS61",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-09-17 from Yiwu, China to Shymkent, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2223098"
+    ]
+  },
+  {
+    "id": "QS62",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-07-23 from Qingdao, China to Almaty, Kazakhstan (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7519121"
+    ]
+  },
+  {
+    "id": "QS63",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-02-08 from Ningbo, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "T1086",
+      "K-CS26-1651177"
+    ]
+  },
+  {
+    "id": "QS64",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-01-10 from Qingdao, China to Omsk, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T2167",
+      "K-CS26-8872505"
+    ]
+  },
+  {
+    "id": "QS65",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-04-04 from Shenzhen, China to Novosibirsk, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6296605"
+    ]
+  },
+  {
+    "id": "QS66",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-03-24 from Guangzhou, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "T2455",
+      "K-CS26-1930810"
+    ]
+  },
+  {
+    "id": "QS67",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-06-03 from Guangzhou, China to Moscow, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4278117",
+      "T2214"
+    ]
+  },
+  {
+    "id": "QS68",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-04-17 from Qingdao, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7225192",
+      "T1770"
+    ]
+  },
+  {
+    "id": "QS69",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-07-11 from Shanghai, China to Krasnoyarsk, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6426265"
+    ]
+  },
+  {
+    "id": "QS70",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-08-13 from Yiwu, China to Yekaterinburg, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7575834",
+      "T1723"
+    ]
+  },
+  {
+    "id": "QS71",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-07-09 from Shenzhen, China to Novosibirsk, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8131572"
+    ]
+  },
+  {
+    "id": "QS72",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-07-20 from Yiwu, China to Karaganda, Kazakhstan (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8212178"
+    ]
+  },
+  {
+    "id": "QS73",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-05-17 from Yiwu, China to Astana, Kazakhstan (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T1136",
+      "K-CS26-3533779"
+    ]
+  },
+  {
+    "id": "QS74",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-10-02 from Qingdao, China to Voronezh, Russia (road) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4164624"
+    ]
+  },
+  {
+    "id": "QS75",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-06-20 from Qingdao, China to Vladivostok, Russia (sea) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2589751"
+    ]
+  },
+  {
+    "id": "QS76",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-10-05 from Guangzhou, China to Krasnoyarsk, Russia (rail) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8833734",
+      "T1880"
+    ]
+  },
+  {
+    "id": "QS77",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-01-12 from Guangzhou, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7210624",
+      "T1177"
+    ]
+  },
+  {
+    "id": "QS78",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-04-26 from Guangzhou, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2686631",
+      "T2466"
+    ]
+  },
+  {
+    "id": "QS79",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-06-15 from Qingdao, China to Astana, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4813613"
+    ]
+  },
+  {
+    "id": "QS80",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-06-23 from Shanghai, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T2478",
+      "K-CS26-5254384"
+    ]
+  },
+  {
+    "id": "QS81",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-10-02 from Guangzhou, China to Samara, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T2753",
+      "K-CS26-8479670"
+    ]
+  },
+  {
+    "id": "QS82",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-10-23 from Ningbo, China to Krasnoyarsk, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3470105"
+    ]
+  },
+  {
+    "id": "QS83",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-06-10 from Qingdao, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0628578",
+      "T2126"
+    ]
+  },
+  {
+    "id": "QS84",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-02-17 from Yiwu, China to Khabarovsk, Russia (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1841",
+      "K-CS26-1736473"
+    ]
+  },
+  {
+    "id": "QS85",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-06-25 from Ningbo, China to Moscow, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3475523",
+      "T1657"
+    ]
+  },
+  {
+    "id": "QS86",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-04-02 from Shanghai, China to Krasnoyarsk, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "T2692",
+      "K-CS26-1109227"
+    ]
+  },
+  {
+    "id": "QS87",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-08-11 from Shanghai, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3048907",
+      "T1269"
+    ]
+  },
+  {
+    "id": "QS88",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-05-17 from Ningbo, China to Astana, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8576076"
+    ]
+  },
+  {
+    "id": "QS89",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-04-23 from Qingdao, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6658817"
+    ]
+  },
+  {
+    "id": "QS90",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-10-14 from Shenzhen, China to Barnaul, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4382463"
+    ]
+  },
+  {
+    "id": "QS91",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-06-07 from Guangzhou, China to Krasnoyarsk, Russia (air) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6847048"
+    ]
+  },
+  {
+    "id": "QS92",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-04-05 from Yiwu, China to Samara, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9807725"
+    ]
+  },
+  {
+    "id": "QS93",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-05-10 from Yiwu, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0128967"
+    ]
+  },
+  {
+    "id": "QS94",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-08-11 from Yiwu, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8102153"
+    ]
+  },
+  {
+    "id": "QS95",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-08-04 from Ningbo, China to Krasnoyarsk, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2345069",
+      "T1639"
+    ]
+  },
+  {
+    "id": "QS96",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-09-08 from Shenzhen, China to Shymkent, Kazakhstan (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1417",
+      "K-CS26-9895027"
+    ]
+  },
+  {
+    "id": "QS97",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-03-10 from Shanghai, China to Vladivostok, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T2390",
+      "K-CS26-8318184"
+    ]
+  },
+  {
+    "id": "QS98",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-08-28 from Ningbo, China to Kazan, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T1451",
+      "K-CS26-5008935"
+    ]
+  },
+  {
+    "id": "QS99",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-09-09 from Shenzhen, China to Almaty, Kazakhstan (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4765539"
+    ]
+  },
+  {
+    "id": "QS100",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-01-03 from Guangzhou, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1306",
+      "K-CS26-8961107"
+    ]
+  },
+  {
+    "id": "QS101",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-03-27 from Ningbo, China to Aktobe, Kazakhstan (air) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4868949"
+    ]
+  },
+  {
+    "id": "QS102",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-07-22 from Ningbo, China to Novosibirsk, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2030966"
+    ]
+  },
+  {
+    "id": "QS103",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-04-05 from Shanghai, China to Vladivostok, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3278644",
+      "T2723"
+    ]
+  },
+  {
+    "id": "QS104",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-07-17 from Qingdao, China to Krasnoyarsk, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3619565"
+    ]
+  },
+  {
+    "id": "QS105",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-01-19 from Shenzhen, China to Vladivostok, Russia (road) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "T2042",
+      "K-CS26-6136730"
+    ]
+  },
+  {
+    "id": "QS106",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-07-15 from Shenzhen, China to Tyumen, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0514340",
+      "T1737"
+    ]
+  },
+  {
+    "id": "QS107",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-08-09 from Ningbo, China to Yekaterinburg, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0674975",
+      "T1429"
+    ]
+  },
+  {
+    "id": "QS108",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-01-02 from Shenzhen, China to Vladivostok, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T2067",
+      "K-CS26-3339637"
+    ]
+  },
+  {
+    "id": "QS109",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-02-04 from Yiwu, China to Shymkent, Kazakhstan (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6907345"
+    ]
+  },
+  {
+    "id": "QS110",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-07-28 from Yiwu, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7630712"
+    ]
+  },
+  {
+    "id": "QS111",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-04-26 from Yiwu, China to Astana, Kazakhstan (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1566777",
+      "T1228"
+    ]
+  },
+  {
+    "id": "QS112",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-07-28 from Ningbo, China to Tyumen, Russia (rail) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6166651"
+    ]
+  },
+  {
+    "id": "QS113",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-08-17 from Yiwu, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5455706",
+      "T1716"
+    ]
+  },
+  {
+    "id": "QS114",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-10-23 from Qingdao, China to Almaty, Kazakhstan (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1969410"
+    ]
+  },
+  {
+    "id": "QS115",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-09-21 from Ningbo, China to Novosibirsk, Russia (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7713146",
+      "T1333"
+    ]
+  },
+  {
+    "id": "QS116",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-10-24 from Guangzhou, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2448176",
+      "T2251"
+    ]
+  },
+  {
+    "id": "QS117",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-04-15 from Shanghai, China to Vladivostok, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4892153"
+    ]
+  },
+  {
+    "id": "QS118",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-07-16 from Qingdao, China to Karaganda, Kazakhstan (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T2549",
+      "K-CS26-2453557"
+    ]
+  },
+  {
+    "id": "QS119",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-05-15 from Yiwu, China to Aktobe, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "T2011",
+      "K-CS26-9422943"
+    ]
+  },
+  {
+    "id": "QS120",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-08-03 from Qingdao, China to Kazan, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5422534"
+    ]
+  },
+  {
+    "id": "QS121",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-03-08 from Yiwu, China to Shymkent, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6442986"
+    ]
+  },
+  {
+    "id": "QS122",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-10-15 from Shanghai, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2044276"
+    ]
+  },
+  {
+    "id": "QS123",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-02-24 from Shenzhen, China to Astana, Kazakhstan (air) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1737893"
+    ]
+  },
+  {
+    "id": "QS124",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-04-21 from Qingdao, China to Shymkent, Kazakhstan (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1010496"
+    ]
+  },
+  {
+    "id": "QS125",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-03-12 from Shenzhen, China to Khabarovsk, Russia (air) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7344365"
+    ]
+  },
+  {
+    "id": "QS126",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-06-04 from Ningbo, China to Omsk, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1346371"
+    ]
+  },
+  {
+    "id": "QS127",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-09-06 from Ningbo, China to Yekaterinburg, Russia (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8937326"
+    ]
+  },
+  {
+    "id": "QS128",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-01-20 from Qingdao, China to Moscow, Russia (air) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2011363"
+    ]
+  },
+  {
+    "id": "QS129",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-01-25 from Ningbo, China to Yekaterinburg, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3346315"
+    ]
+  },
+  {
+    "id": "QS130",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-04-17 from Yiwu, China to Barnaul, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0018225"
+    ]
+  },
+  {
+    "id": "QS131",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-06-22 from Yiwu, China to Vladivostok, Russia (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2896693"
+    ]
+  },
+  {
+    "id": "QS132",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-07-28 from Qingdao, China to Karaganda, Kazakhstan (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T1940",
+      "K-CS26-8825812"
+    ]
+  },
+  {
+    "id": "QS133",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-09-15 from Guangzhou, China to Vladivostok, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5569946"
+    ]
+  },
+  {
+    "id": "QS134",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-07-10 from Guangzhou, China to Shymkent, Kazakhstan (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3446807",
+      "T2631"
+    ]
+  },
+  {
+    "id": "QS135",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-06-24 from Qingdao, China to Shymkent, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9450458",
+      "T2670"
+    ]
+  },
+  {
+    "id": "QS136",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-06-09 from Shenzhen, China to Voronezh, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4800144",
+      "T1945"
+    ]
+  },
+  {
+    "id": "QS137",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-03-12 from Guangzhou, China to Novosibirsk, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6626978"
+    ]
+  },
+  {
+    "id": "QS138",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-07-01 from Shenzhen, China to Karaganda, Kazakhstan (air) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2726327",
+      "T1145"
+    ]
+  },
+  {
+    "id": "QS139",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-08-02 from Qingdao, China to Astana, Kazakhstan (air) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1630140"
+    ]
+  },
+  {
+    "id": "QS140",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-05-24 from Shenzhen, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9460859"
+    ]
+  },
+  {
+    "id": "QS141",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-01-26 from Shenzhen, China to Vladivostok, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7736811",
+      "T1508"
+    ]
+  },
+  {
+    "id": "QS142",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-02-20 from Guangzhou, China to Moscow, Russia (air) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0954280",
+      "T1126"
+    ]
+  },
+  {
+    "id": "QS143",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-03-10 from Ningbo, China to Karaganda, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8993490",
+      "T1906"
+    ]
+  },
+  {
+    "id": "QS144",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-01-15 from Shanghai, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T2134",
+      "K-CS26-9783594"
+    ]
+  },
+  {
+    "id": "QS145",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-09-11 from Shanghai, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6191135"
+    ]
+  },
+  {
+    "id": "QS146",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-08-26 from Shenzhen, China to Vladivostok, Russia (sea) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T2414",
+      "K-CS26-1061446"
+    ]
+  },
+  {
+    "id": "QS147",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-05-15 from Shenzhen, China to Shymkent, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6536772"
+    ]
+  },
+  {
+    "id": "QS148",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-10-10 from Shanghai, China to Shymkent, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T1406",
+      "K-CS26-1198058"
+    ]
+  },
+  {
+    "id": "QS149",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-02-13 from Ningbo, China to Yekaterinburg, Russia (air) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4235884"
+    ]
+  },
+  {
+    "id": "QS150",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-10-22 from Shanghai, China to Novosibirsk, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5851946"
+    ]
+  },
+  {
+    "id": "QS151",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-07-26 from Shanghai, China to Novosibirsk, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T2831",
+      "K-CS26-8821696"
+    ]
+  },
+  {
+    "id": "QS152",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-07-18 from Shanghai, China to Moscow, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "T2207",
+      "K-CS26-2421820"
+    ]
+  },
+  {
+    "id": "QS153",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-01-14 from Ningbo, China to Shymkent, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2634980"
+    ]
+  },
+  {
+    "id": "QS154",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-07-01 from Yiwu, China to Astana, Kazakhstan (air) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6667458",
+      "T1572"
+    ]
+  },
+  {
+    "id": "QS155",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-01-22 from Qingdao, China to Samara, Russia (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7852574",
+      "T1015"
+    ]
+  },
+  {
+    "id": "QS156",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-03-04 from Guangzhou, China to Moscow, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4191831"
+    ]
+  },
+  {
+    "id": "QS157",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-04-14 from Qingdao, China to Barnaul, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T2566",
+      "K-CS26-2777050"
+    ]
+  },
+  {
+    "id": "QS158",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-01-12 from Shenzhen, China to Vladivostok, Russia (road) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3371891",
+      "T1989"
+    ]
+  },
+  {
+    "id": "QS159",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-10-07 from Shanghai, China to Astana, Kazakhstan (air) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4107776"
+    ]
+  },
+  {
+    "id": "QS160",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-09-16 from Guangzhou, China to Moscow, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6849452"
+    ]
+  },
+  {
+    "id": "QS161",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-01-08 from Yiwu, China to Omsk, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "T2152",
+      "K-CS26-1893218"
+    ]
+  },
+  {
+    "id": "QS162",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-03-05 from Guangzhou, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8644974"
+    ]
+  },
+  {
+    "id": "QS163",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-05-18 from Guangzhou, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "T1367",
+      "K-CS26-5709938"
+    ]
+  },
+  {
+    "id": "QS164",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-03-19 from Yiwu, China to Tyumen, Russia (air) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5183902"
+    ]
+  },
+  {
+    "id": "QS165",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-10-16 from Ningbo, China to Voronezh, Russia (road) delayed?",
+    "keywords": [
+      "invoice",
+      "weight mismatch"
+    ],
+    "gold_doc_ids": [
+      "T2437",
+      "K-CS26-2586094"
+    ]
+  },
+  {
+    "id": "QS166",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-10-10 from Shanghai, China to Vladivostok, Russia (sea) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9170395"
+    ]
+  },
+  {
+    "id": "QS167",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-03-26 from Guangzhou, China to Vladivostok, Russia (sea) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9096126",
+      "T1974"
+    ]
+  },
+  {
+    "id": "QS168",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-09-16 from Qingdao, China to Voronezh, Russia (air) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5294819"
+    ]
+  },
+  {
+    "id": "QS169",
+    "type": "shipment",
+    "question": "Why was the furniture shipment sent on 2026-09-10 from Guangzhou, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T1393",
+      "K-CS26-8961299"
+    ]
+  },
+  {
+    "id": "QS170",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-01-14 from Qingdao, China to Barnaul, Russia (air) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-2084353",
+      "T2595"
+    ]
+  },
+  {
+    "id": "QS171",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-02-15 from Shanghai, China to Almaty, Kazakhstan (road) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4388133",
+      "T2127"
+    ]
+  },
+  {
+    "id": "QS172",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-09-14 from Ningbo, China to Yekaterinburg, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8106820"
+    ]
+  },
+  {
+    "id": "QS173",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-04-20 from Shenzhen, China to Yekaterinburg, Russia (air) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1795437"
+    ]
+  },
+  {
+    "id": "QS174",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-04-19 from Guangzhou, China to Moscow, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0432519"
+    ]
+  },
+  {
+    "id": "QS175",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-01-03 from Shenzhen, China to Karaganda, Kazakhstan (air) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T2319",
+      "K-CS26-3546989"
+    ]
+  },
+  {
+    "id": "QS176",
+    "type": "shipment",
+    "question": "Why was the power tools shipment sent on 2026-10-16 from Ningbo, China to Moscow, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9096526"
+    ]
+  },
+  {
+    "id": "QS177",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-06-21 from Shanghai, China to Vladivostok, Russia (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5512415"
+    ]
+  },
+  {
+    "id": "QS178",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-09-20 from Yiwu, China to Voronezh, Russia (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7017921"
+    ]
+  },
+  {
+    "id": "QS179",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-10-05 from Ningbo, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-8950276",
+      "T1996"
+    ]
+  },
+  {
+    "id": "QS180",
+    "type": "shipment",
+    "question": "Why was the children's toys shipment sent on 2026-01-08 from Shenzhen, China to Kazan, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1934976"
+    ]
+  },
+  {
+    "id": "QS181",
+    "type": "shipment",
+    "question": "Why was the clothing shipment sent on 2026-08-23 from Shenzhen, China to Voronezh, Russia (rail) delayed?",
+    "keywords": [
+      "customs inspection",
+      "inspection"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9154137"
+    ]
+  },
+  {
+    "id": "QS182",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-04-08 from Yiwu, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-6264956"
+    ]
+  },
+  {
+    "id": "QS183",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-01-25 from Ningbo, China to Almaty, Kazakhstan (road) delayed?",
+    "keywords": [
+      "damaged packaging",
+      "damage"
+    ],
+    "gold_doc_ids": [
+      "T2514",
+      "K-CS26-4494430"
+    ]
+  },
+  {
+    "id": "QS184",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-07-26 from Qingdao, China to Moscow, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7167236"
+    ]
+  },
+  {
+    "id": "QS185",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-02-24 from Yiwu, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4017343"
+    ]
+  },
+  {
+    "id": "QS186",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-04-12 from Yiwu, China to Moscow, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3607450",
+      "T2813"
+    ]
+  },
+  {
+    "id": "QS187",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-04-12 from Qingdao, China to Barnaul, Russia (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-9033725",
+      "T1186"
+    ]
+  },
+  {
+    "id": "QS188",
+    "type": "shipment",
+    "question": "Why was the cosmetics shipment sent on 2026-08-18 from Ningbo, China to Almaty, Kazakhstan (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4843084"
+    ]
+  },
+  {
+    "id": "QS189",
+    "type": "shipment",
+    "question": "Why was the home appliances shipment sent on 2026-07-28 from Qingdao, China to Moscow, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-5013715",
+      "T2785"
+    ]
+  },
+  {
+    "id": "QS190",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-02-16 from Shenzhen, China to Moscow, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-0879109"
+    ]
+  },
+  {
+    "id": "QS191",
+    "type": "shipment",
+    "question": "Why was the smartphones and accessories shipment sent on 2026-04-20 from Guangzhou, China to Kazan, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-7922533"
+    ]
+  },
+  {
+    "id": "QS192",
+    "type": "shipment",
+    "question": "Why was the automotive spare parts shipment sent on 2026-09-15 from Ningbo, China to Yekaterinburg, Russia (rail) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-3882808",
+      "T2283"
+    ]
+  },
+  {
+    "id": "QS193",
+    "type": "shipment",
+    "question": "Why was the LED lighting shipment sent on 2026-04-23 from Qingdao, China to Almaty, Kazakhstan (road) delayed?",
+    "keywords": [
+      "border crossing",
+      "queue"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-4049282",
+      "T1340"
+    ]
+  },
+  {
+    "id": "QS194",
+    "type": "shipment",
+    "question": "Why was the sports equipment shipment sent on 2026-06-26 from Yiwu, China to Yekaterinburg, Russia (road) delayed?",
+    "keywords": [
+      "conformity document",
+      "certificate"
+    ],
+    "gold_doc_ids": [
+      "K-CS26-1530497"
+    ]
+  }
+]

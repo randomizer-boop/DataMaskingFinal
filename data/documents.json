@@ -1,0 +1,2424 @@
+[
+  {
+    "id": "T2414",
+    "kind": "ticket",
+    "customer_id": "C047",
+    "tracking": "CS26-1061446",
+    "text": "Support ticket 2414, 2026-09-08\nCustomer: I am contacting you about shipment CS26-1061446. My name is Amy Lewis; our business is power tools. The route is Shenzhen, China -> Vladivostok, Russia. The cargo is power tools, 800 kg, declared value 14,000 USD. My phone number is 8-924-544-30-37.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-1299954",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-1299954",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1299954\nCustomer: Customer company: Golden Gate Imports, Tax ID 632870831727, contact person: Richard Kuznetsov\nContact phone: +79031788238\nDelivery address: 115 Warehouse Lane, Suite 114, Krasnoyarsk, Russia\nRoute: Guangzhou, China -> Krasnoyarsk, Russia (road)\nCargo: home appliances, 1,400 kg, declared value 15,000 USD\nShipment date: 2026-06-18\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7210624",
+    "kind": "card",
+    "customer_id": "C006",
+    "tracking": "CS26-7210624",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7210624\nCustomer: Sole proprietor: Robert Perez, Tax ID 524278680112\nContact phone: +77010059486\nDelivery address: 48 Sunrise Street, Apt 150, Karaganda, Kazakhstan\nRoute: Guangzhou, China -> Karaganda, Kazakhstan (rail)\nCargo: sports equipment, 490 kg, declared value 4,500 USD\nShipment date: 2026-01-12\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-5336123",
+    "kind": "card",
+    "customer_id": "C058",
+    "tracking": "CS26-5336123",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5336123\nCustomer: Sole proprietor: Elena Petrov, Tax ID 836702410386\nContact phone: +7 (905) 344-25-90\nDelivery address: 96 Main Avenue, Apt 22, Samara, Russia\nRoute: Ningbo, China -> Samara, Russia (rail)\nCargo: home appliances, 1,390 kg, declared value 12,200 USD\nShipment date: 2026-04-05\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-8644974",
+    "kind": "card",
+    "customer_id": "C039",
+    "tracking": "CS26-8644974",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8644974\nCustomer: Sole proprietor: Nina Miller, Tax ID 743152742054\nContact phone: 8-705-845-92-84\nDelivery address: 79 Central Avenue, Apt 220, Almaty, Kazakhstan\nRoute: Guangzhou, China -> Almaty, Kazakhstan (rail)\nCargo: cosmetics, 280 kg, declared value 11,200 USD\nShipment date: 2026-03-05\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1346371",
+    "kind": "card",
+    "customer_id": "C041",
+    "tracking": "CS26-1346371",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1346371\nCustomer: Sole proprietor: Rachel Stewart, Tax ID 518017046226\nContact phone: 8-903-710-84-62\nDelivery address: 112 Main Avenue, Apt 235, Omsk, Russia\nRoute: Ningbo, China -> Omsk, Russia (road)\nCargo: cosmetics, 370 kg, declared value 8,900 USD\nShipment date: 2026-06-04\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-8655523",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-8655523",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8655523\nCustomer: Sole proprietor: Natalie Bekturov, Tax ID 706537947383\nContact phone: +79242777286\nDelivery address: 107 Victory Avenue, Apt 50, Novosibirsk, Russia\nRoute: Ningbo, China -> Novosibirsk, Russia (road)\nCargo: LED lighting, 230 kg, declared value 3,700 USD\nShipment date: 2026-03-09\nStatus: delayed 5 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-6667458",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-6667458",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6667458\nCustomer: Sole proprietor: Paul Taylor, Tax ID 640909743953\nContact phone: +7 (747) 036-80-85\nDelivery address: 33 Garden Street, Apt 174, Astana, Kazakhstan\nRoute: Yiwu, China -> Astana, Kazakhstan (air)\nCargo: automotive spare parts, 2,950 kg, declared value 36,500 USD\nShipment date: 2026-07-01\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4164624",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-4164624",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4164624\nCustomer: Customer company: Brightway Imports, Tax ID 752654793564, contact person: Isabella Morozov\nContact phone: +7 960 336 97 28\nDelivery address: 120 Green Street, Suite 145, Voronezh, Russia\nRoute: Qingdao, China -> Voronezh, Russia (road)\nCargo: clothing, 500 kg, declared value 6,200 USD\nShipment date: 2026-10-02\nStatus: delayed 13 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-0602286",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-0602286",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0602286\nCustomer: Sole proprietor: Mark Johnson, Tax ID 753396360576\nContact phone: 8-914-632-85-34\nDelivery address: 5 Main Avenue, Apt 33, Vladivostok, Russia\nRoute: Shanghai, China -> Vladivostok, Russia (rail)\nCargo: sports equipment, 400 kg, declared value 4,700 USD\nShipment date: 2026-05-08\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-8944387",
+    "kind": "card",
+    "customer_id": "C037",
+    "tracking": "CS26-8944387",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8944387\nCustomer: Sole proprietor: Helen Evans, Tax ID 636897028385\nContact phone: +7 983 254 05 94\nDelivery address: 49 Lake Road, Apt 81, Novosibirsk, Russia\nRoute: Guangzhou, China -> Novosibirsk, Russia (rail)\nCargo: automotive spare parts, 1,910 kg, declared value 30,800 USD\nShipment date: 2026-05-20\nStatus: delayed 7 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2753",
+    "kind": "ticket",
+    "customer_id": "C058",
+    "tracking": "CS26-8479670",
+    "text": "Support ticket 2753, 2026-10-13\nCustomer: Hello, my name is Elena Petrov. I run a wholesale business in Samara, Russia. Shipment CS26-8479670 from Guangzhou, China to Samara, Russia (rail) contains home appliances, 2,210 kg. It was sent on 2026-10-02 and has not arrived. Please contact me at +79053442590 or elena.petrov90@logistics.test.\nSupport: We checked shipment CS26-8479670. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 6 days."
+  },
+  {
+    "id": "K-CS26-4375250",
+    "kind": "card",
+    "customer_id": "C039",
+    "tracking": "CS26-4375250",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4375250\nCustomer: Sole proprietor: Nina Miller, Tax ID 743152742054\nContact phone: 8-705-845-92-84\nDelivery address: 79 Central Avenue, Apt 220, Almaty, Kazakhstan\nRoute: Ningbo, China -> Almaty, Kazakhstan (rail)\nCargo: cosmetics, 310 kg, declared value 13,200 USD\nShipment date: 2026-06-10\nStatus: delayed 3 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-8131572",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-8131572",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8131572\nCustomer: Sole proprietor: Alina Wright, Tax ID 941013721510\nContact phone: +79059769772\nDelivery address: 119 Central Avenue, Apt 147, Novosibirsk, Russia\nRoute: Shenzhen, China -> Novosibirsk, Russia (rail)\nCargo: cosmetics, 390 kg, declared value 13,700 USD\nShipment date: 2026-07-09\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-4843084",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-4843084",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4843084\nCustomer: Sole proprietor: Leah Volkov, Tax ID 579050723688\nContact phone: 8-705-313-89-93\nDelivery address: 88 Oak Street, Apt 126, Almaty, Kazakhstan\nRoute: Ningbo, China -> Almaty, Kazakhstan (rail)\nCargo: cosmetics, 320 kg, declared value 11,800 USD\nShipment date: 2026-08-18\nStatus: delayed 4 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-0954280",
+    "kind": "card",
+    "customer_id": "C004",
+    "tracking": "CS26-0954280",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0954280\nCustomer: Sole proprietor: David Green, Tax ID 132677360260\nContact phone: +7 (914) 024-75-95\nDelivery address: 101 Victory Avenue, Apt 201, Moscow, Russia\nRoute: Guangzhou, China -> Moscow, Russia (air)\nCargo: power tools, 300 kg, declared value 6,900 USD\nShipment date: 2026-02-20\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1223",
+    "kind": "ticket",
+    "customer_id": "C007",
+    "tracking": "CS26-8580255",
+    "text": "Support ticket 1223, 2026-05-21\nCustomer: Hello, my name is John Moore. I run a wholesale business in Barnaul, Russia. Shipment CS26-8580255 from Yiwu, China to Barnaul, Russia (rail) contains smartphones and accessories, 300 kg. It was sent on 2026-05-02 and has not arrived. Please contact me at +7 (926) 447-62-57 or john.moore4@mail.test.\nSupport: We checked shipment CS26-8580255. The current issue is: packaging was damaged during handling. Estimated delay: 11 days."
+  },
+  {
+    "id": "T2042",
+    "kind": "ticket",
+    "customer_id": "C035",
+    "tracking": "CS26-6136730",
+    "text": "Support ticket 2042, 2026-02-04\nCustomer: I am contacting you about shipment CS26-6136730. My name is Chloe Wilson; our business is home appliances. The route is Shenzhen, China -> Vladivostok, Russia. The cargo is home appliances, 2,070 kg, declared value 17,500 USD. My phone number is +7 (999) 863-56-49.\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "K-CS26-1724590",
+    "kind": "card",
+    "customer_id": "C006",
+    "tracking": "CS26-1724590",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1724590\nCustomer: Sole proprietor: Robert Perez, Tax ID 524278680112\nContact phone: 8-701-005-94-86\nDelivery address: 48 Sunrise Street, Apt 150, Karaganda, Kazakhstan\nRoute: Guangzhou, China -> Karaganda, Kazakhstan (rail)\nCargo: sports equipment, 810 kg, declared value 11,300 USD\nShipment date: 2026-07-20\nStatus: delivered on time"
+  },
+  {
+    "id": "P08",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: If the invoice weight differs from the measured weight, the shipment may be held for review and a corrected invoice may be requested."
+  },
+  {
+    "id": "T2831",
+    "kind": "ticket",
+    "customer_id": "C060",
+    "tracking": "CS26-8821696",
+    "text": "Support ticket 2831, 2026-08-14\nCustomer: This is Alina Wright from the customer's business. We sell cosmetics in Novosibirsk, Russia. Could you check tracking number CS26-8821696? The shipment contains cosmetics, weighs 370 kg and was sent on 2026-07-26 from Shanghai, China.\nSupport: Shipment CS26-8821696 is delayed because packaging was damaged during handling. The estimated delay is 11 days. Contact phone: +79059769772."
+  },
+  {
+    "id": "K-CS26-4191831",
+    "kind": "card",
+    "customer_id": "C059",
+    "tracking": "CS26-4191831",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4191831\nCustomer: Customer company: Continental Supply, Tax ID 561853747411, contact person: Oksana Morris\nContact phone: +7 (999) 781-91-07\nDelivery address: 91 Sunrise Street, Suite 179, Moscow, Russia\nRoute: Guangzhou, China -> Moscow, Russia (rail)\nCargo: home appliances, 720 kg, declared value 11,500 USD\nShipment date: 2026-03-04\nStatus: delayed 5 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-0674975",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-0674975",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0674975\nCustomer: Sole proprietor: Joshua Baker, Tax ID 877190659401\nContact phone: +7 (950) 839-65-29\nDelivery address: 87 Warehouse Lane, Apt 211, Yekaterinburg, Russia\nRoute: Ningbo, China -> Yekaterinburg, Russia (road)\nCargo: furniture, 1,190 kg, declared value 6,400 USD\nShipment date: 2026-08-09\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-3475523",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-3475523",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3475523\nCustomer: Sole proprietor: Sarah Phillips, Tax ID 064317139005\nContact phone: +79146017548\nDelivery address: 73 Warehouse Lane, Apt 53, Moscow, Russia\nRoute: Ningbo, China -> Moscow, Russia (road)\nCargo: smartphones and accessories, 280 kg, declared value 38,700 USD\nShipment date: 2026-06-25\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-1010496",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-1010496",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1010496\nCustomer: Customer company: Steppe Market Ltd, Tax ID 131869993867, contact person: Matthew Bekov\nContact phone: +7 (778) 509-75-14\nDelivery address: 76 Sunrise Street, Suite 110, Shymkent, Kazakhstan\nRoute: Qingdao, China -> Shymkent, Kazakhstan (road)\nCargo: furniture, 4,080 kg, declared value 14,300 USD\nShipment date: 2026-04-21\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4800144",
+    "kind": "card",
+    "customer_id": "C030",
+    "tracking": "CS26-4800144",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4800144\nCustomer: Customer company: Aral Trade House, Tax ID 153195205852, contact person: Laura Anderson\nContact phone: +79035991041\nDelivery address: 62 North Avenue, Suite 162, Voronezh, Russia\nRoute: Shenzhen, China -> Voronezh, Russia (rail)\nCargo: automotive spare parts, 340 kg, declared value 6,300 USD\nShipment date: 2026-06-09\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2084353",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-2084353",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2084353\nCustomer: Customer company: Meridian Retail, Tax ID 901751863637, contact person: Irene Ivanov\nContact phone: +79995491002\nDelivery address: 37 Sunrise Street, Suite 87, Barnaul, Russia\nRoute: Qingdao, China -> Barnaul, Russia (air)\nCargo: sports equipment, 300 kg, declared value 3,000 USD\nShipment date: 2026-01-14\nStatus: delayed 5 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2152",
+    "kind": "ticket",
+    "customer_id": "C041",
+    "tracking": "CS26-1893218",
+    "text": "Support ticket 2152, 2026-01-24\nCustomer: Hello, my name is Rachel Stewart. I run a wholesale business in Omsk, Russia. Shipment CS26-1893218 from Yiwu, China to Omsk, Russia (rail) contains cosmetics, 290 kg. It was sent on 2026-01-08 and has not arrived. Please contact me at 8-903-710-84-62 or rachel.stewart48@customer.test.\nSupport: We checked shipment CS26-1893218. The current issue is: shipment was selected for customs inspection. Estimated delay: 12 days."
+  },
+  {
+    "id": "K-CS26-1893218",
+    "kind": "card",
+    "customer_id": "C041",
+    "tracking": "CS26-1893218",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1893218\nCustomer: Sole proprietor: Rachel Stewart, Tax ID 518017046226\nContact phone: +7 903 710 84 62\nDelivery address: 112 Main Avenue, Apt 235, Omsk, Russia\nRoute: Yiwu, China -> Omsk, Russia (rail)\nCargo: cosmetics, 290 kg, declared value 11,100 USD\nShipment date: 2026-01-08\nStatus: delayed 12 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4634662",
+    "kind": "card",
+    "customer_id": "C016",
+    "tracking": "CS26-4634662",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4634662\nCustomer: Customer company: Eastern Link, Tax ID 247710932480, contact person: Anthony Mitchell\nContact phone: +79509214376\nDelivery address: 29 Green Street, Suite 216, Kazan, Russia\nRoute: Shenzhen, China -> Kazan, Russia (road)\nCargo: smartphones and accessories, 290 kg, declared value 28,200 USD\nShipment date: 2026-09-09\nStatus: delivered on time"
+  },
+  {
+    "id": "T1940",
+    "kind": "ticket",
+    "customer_id": "C029",
+    "tracking": "CS26-8825812",
+    "text": "Support ticket 1940, 2026-08-14\nCustomer: Hello, my name is Grace Smith. I run a wholesale business in Karaganda, Kazakhstan. Shipment CS26-8825812 from Qingdao, China to Karaganda, Kazakhstan (road) contains clothing, 690 kg. It was sent on 2026-07-28 and has not arrived. Please contact me at +7 (705) 064-26-20 or grace.smith71@customer.test.\nSupport: We checked shipment CS26-8825812. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 9 days."
+  },
+  {
+    "id": "K-CS26-1582524",
+    "kind": "card",
+    "customer_id": "C003",
+    "tracking": "CS26-1582524",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1582524\nCustomer: Sole proprietor: Michael Hill, Tax ID 031051834738\nContact phone: +7 701 119 10 66\nDelivery address: 101 River Road, Apt 122, Almaty, Kazakhstan\nRoute: Yiwu, China -> Almaty, Kazakhstan (rail)\nCargo: cosmetics, 300 kg, declared value 9,200 USD\nShipment date: 2026-07-15\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-0879109",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-0879109",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0879109\nCustomer: Sole proprietor: Sarah Phillips, Tax ID 064317139005\nContact phone: 8-914-601-75-48\nDelivery address: 73 Warehouse Lane, Apt 53, Moscow, Russia\nRoute: Shenzhen, China -> Moscow, Russia (rail)\nCargo: smartphones and accessories, 150 kg, declared value 16,100 USD\nShipment date: 2026-02-16\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-9608339",
+    "kind": "card",
+    "customer_id": "C040",
+    "tracking": "CS26-9608339",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9608339\nCustomer: Sole proprietor: Kate Robinson, Tax ID 687833918785\nContact phone: +7 (778) 626-83-84\nDelivery address: 107 Market Street, Apt 141, Almaty, Kazakhstan\nRoute: Guangzhou, China -> Almaty, Kazakhstan (road)\nCargo: sports equipment, 310 kg, declared value 2,800 USD\nShipment date: 2026-09-15\nStatus: delayed 14 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2410360",
+    "kind": "card",
+    "customer_id": "C034",
+    "tracking": "CS26-2410360",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2410360\nCustomer: Customer company: Vector Trade Group, Tax ID 010943969078, contact person: Mia Edwards\nContact phone: +7 778 069 11 25\nDelivery address: 32 Main Avenue, Suite 207, Aktobe, Kazakhstan\nRoute: Shenzhen, China -> Aktobe, Kazakhstan (rail)\nCargo: cosmetics, 230 kg, declared value 9,700 USD\nShipment date: 2026-06-13\nStatus: delayed 11 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2634980",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-2634980",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2634980\nCustomer: Customer company: Steppe Market Ltd, Tax ID 131869993867, contact person: Matthew Bekov\nContact phone: +77785097514\nDelivery address: 76 Sunrise Street, Suite 110, Shymkent, Kazakhstan\nRoute: Ningbo, China -> Shymkent, Kazakhstan (rail)\nCargo: furniture, 3,120 kg, declared value 10,500 USD\nShipment date: 2026-01-14\nStatus: delayed 10 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8825812",
+    "kind": "card",
+    "customer_id": "C029",
+    "tracking": "CS26-8825812",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8825812\nCustomer: Sole proprietor: Grace Smith, Tax ID 472779010432\nContact phone: 8-705-064-26-20\nDelivery address: 100 Green Street, Apt 74, Karaganda, Kazakhstan\nRoute: Qingdao, China -> Karaganda, Kazakhstan (road)\nCargo: clothing, 690 kg, declared value 12,600 USD\nShipment date: 2026-07-28\nStatus: delayed 9 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1406",
+    "kind": "ticket",
+    "customer_id": "C014",
+    "tracking": "CS26-1198058",
+    "text": "Support ticket 1406, 2026-10-27\nCustomer: Hello, my name is Matthew Bekov. I run a wholesale business in Shymkent, Kazakhstan. Shipment CS26-1198058 from Shanghai, China to Shymkent, Kazakhstan (rail) contains furniture, 4,350 kg. It was sent on 2026-10-10 and has not arrived. Please contact me at +7 (778) 509-75-14 or matthew.bekov57@logistics.test.\nSupport: We checked shipment CS26-1198058. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 14 days."
+  },
+  {
+    "id": "K-CS26-4765539",
+    "kind": "card",
+    "customer_id": "C033",
+    "tracking": "CS26-4765539",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4765539\nCustomer: Sole proprietor: Elizabeth Sanchez, Tax ID 125177852892\nContact phone: +77759645230\nDelivery address: 65 Oak Street, Apt 234, Almaty, Kazakhstan\nRoute: Shenzhen, China -> Almaty, Kazakhstan (road)\nCargo: children's toys, 370 kg, declared value 2,400 USD\nShipment date: 2026-09-09\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1451",
+    "kind": "ticket",
+    "customer_id": "C016",
+    "tracking": "CS26-5008935",
+    "text": "Support ticket 1451, 2026-09-10\nCustomer: I am contacting you about shipment CS26-5008935. My name is Anthony Mitchell; our business is smartphones and accessories. The route is Ningbo, China -> Kazan, Russia. The cargo is smartphones and accessories, 200 kg, declared value 30,000 USD. My phone number is +7 (950) 921-43-76.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-7922533",
+    "kind": "card",
+    "customer_id": "C016",
+    "tracking": "CS26-7922533",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7922533\nCustomer: Customer company: Eastern Link, Tax ID 247710932480, contact person: Anthony Mitchell\nContact phone: 8-950-921-43-76\nDelivery address: 29 Green Street, Suite 216, Kazan, Russia\nRoute: Guangzhou, China -> Kazan, Russia (rail)\nCargo: smartphones and accessories, 190 kg, declared value 13,900 USD\nShipment date: 2026-04-20\nStatus: delayed 4 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-3048907",
+    "kind": "card",
+    "customer_id": "C010",
+    "tracking": "CS26-3048907",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3048907\nCustomer: Sole proprietor: Joseph Jones, Tax ID 688937346706\nContact phone: +7 747 654 28 90\nDelivery address: 22 North Avenue, Apt 216, Almaty, Kazakhstan\nRoute: Shanghai, China -> Almaty, Kazakhstan (rail)\nCargo: power tools, 1,070 kg, declared value 17,400 USD\nShipment date: 2026-08-11\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-8950276",
+    "kind": "card",
+    "customer_id": "C033",
+    "tracking": "CS26-8950276",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8950276\nCustomer: Sole proprietor: Elizabeth Sanchez, Tax ID 125177852892\nContact phone: +7 775 964 52 30\nDelivery address: 65 Oak Street, Apt 234, Almaty, Kazakhstan\nRoute: Ningbo, China -> Almaty, Kazakhstan (rail)\nCargo: children's toys, 260 kg, declared value 2,400 USD\nShipment date: 2026-10-05\nStatus: delayed 14 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-9807725",
+    "kind": "card",
+    "customer_id": "C001",
+    "tracking": "CS26-9807725",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9807725\nCustomer: Sole proprietor: Alex Jackson, Tax ID 564139537672\nContact phone: +7 926 053 85 52\nDelivery address: 96 River Road, Apt 144, Samara, Russia\nRoute: Yiwu, China -> Samara, Russia (rail)\nCargo: sports equipment, 840 kg, declared value 8,100 USD\nShipment date: 2026-04-05\nStatus: delayed 15 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2167",
+    "kind": "ticket",
+    "customer_id": "C041",
+    "tracking": "CS26-8872505",
+    "text": "Support ticket 2167, 2026-01-26\nCustomer: Hello, my name is Rachel Stewart. I run a wholesale business in Omsk, Russia. Shipment CS26-8872505 from Qingdao, China to Omsk, Russia (rail) contains cosmetics, 170 kg. It was sent on 2026-01-10 and has not arrived. Please contact me at +7 903 710 84 62 or rachel.stewart48@customer.test.\nSupport: We checked shipment CS26-8872505. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 11 days."
+  },
+  {
+    "id": "K-CS26-2044276",
+    "kind": "card",
+    "customer_id": "C029",
+    "tracking": "CS26-2044276",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2044276\nCustomer: Sole proprietor: Grace Smith, Tax ID 472779010432\nContact phone: +77050642620\nDelivery address: 100 Green Street, Apt 74, Karaganda, Kazakhstan\nRoute: Shanghai, China -> Karaganda, Kazakhstan (rail)\nCargo: clothing, 580 kg, declared value 11,400 USD\nShipment date: 2026-10-15\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2191007",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-2191007",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2191007\nCustomer: Customer company: Meridian Retail, Tax ID 901751863637, contact person: Irene Ivanov\nContact phone: +7 999 549 10 02\nDelivery address: 37 Sunrise Street, Suite 87, Barnaul, Russia\nRoute: Shanghai, China -> Barnaul, Russia (road)\nCargo: sports equipment, 720 kg, declared value 9,400 USD\nShipment date: 2026-01-02\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5682698",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-5682698",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5682698\nCustomer: Sole proprietor: Paul Taylor, Tax ID 640909743953\nContact phone: +7 (747) 036-80-85\nDelivery address: 33 Garden Street, Apt 174, Astana, Kazakhstan\nRoute: Qingdao, China -> Astana, Kazakhstan (road)\nCargo: automotive spare parts, 2,490 kg, declared value 48,700 USD\nShipment date: 2026-03-25\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1566777",
+    "kind": "card",
+    "customer_id": "C008",
+    "tracking": "CS26-1566777",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1566777\nCustomer: Sole proprietor: William Thomas, Tax ID 846564823662\nContact phone: +7 (702) 503-85-71\nDelivery address: 71 Oak Street, Apt 214, Astana, Kazakhstan\nRoute: Yiwu, China -> Astana, Kazakhstan (road)\nCargo: children's toys, 350 kg, declared value 3,400 USD\nShipment date: 2026-04-26\nStatus: delayed 3 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-3446807",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-3446807",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3446807\nCustomer: Sole proprietor: Lena Carter, Tax ID 713611155426\nContact phone: +7 (775) 221-75-31\nDelivery address: 87 Station Road, Apt 37, Shymkent, Kazakhstan\nRoute: Guangzhou, China -> Shymkent, Kazakhstan (road)\nCargo: smartphones and accessories, 180 kg, declared value 13,900 USD\nShipment date: 2026-07-10\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-2030966",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-2030966",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2030966\nCustomer: Customer company: Prime Cargo Buyers, Tax ID 330923271937, contact person: Thomas Kassymov\nContact phone: +79030520596\nDelivery address: 48 Warehouse Lane, Suite 43, Novosibirsk, Russia\nRoute: Ningbo, China -> Novosibirsk, Russia (road)\nCargo: home appliances, 410 kg, declared value 4,700 USD\nShipment date: 2026-07-22\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8102153",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-8102153",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8102153\nCustomer: Sole proprietor: Eva Sadykov, Tax ID 101438889937\nContact phone: +77717221845\nDelivery address: 99 Main Avenue, Apt 174, Karaganda, Kazakhstan\nRoute: Yiwu, China -> Karaganda, Kazakhstan (rail)\nCargo: home appliances, 690 kg, declared value 8,500 USD\nShipment date: 2026-08-11\nStatus: delayed 15 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-8060593",
+    "kind": "card",
+    "customer_id": "C036",
+    "tracking": "CS26-8060593",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8060593\nCustomer: Sole proprietor: Lily Khan, Tax ID 259526949588\nContact phone: +7 778 864 87 51\nDelivery address: 73 North Avenue, Apt 77, Almaty, Kazakhstan\nRoute: Qingdao, China -> Almaty, Kazakhstan (rail)\nCargo: power tools, 1,070 kg, declared value 14,900 USD\nShipment date: 2026-04-02\nStatus: delayed 4 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-3278644",
+    "kind": "card",
+    "customer_id": "C057",
+    "tracking": "CS26-3278644",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3278644\nCustomer: Sole proprietor: Mila Kim, Tax ID 180238061744\nContact phone: +7 (924) 625-46-83\nDelivery address: 59 Lake Road, Apt 3, Vladivostok, Russia\nRoute: Shanghai, China -> Vladivostok, Russia (road)\nCargo: LED lighting, 390 kg, declared value 10,300 USD\nShipment date: 2026-04-05\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-4868949",
+    "kind": "card",
+    "customer_id": "C034",
+    "tracking": "CS26-4868949",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4868949\nCustomer: Customer company: Vector Trade Group, Tax ID 010943969078, contact person: Mia Edwards\nContact phone: +7 (778) 069-11-25\nDelivery address: 32 Main Avenue, Suite 207, Aktobe, Kazakhstan\nRoute: Ningbo, China -> Aktobe, Kazakhstan (air)\nCargo: cosmetics, 290 kg, declared value 8,000 USD\nShipment date: 2026-03-27\nStatus: delayed 14 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-8608154",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-8608154",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8608154\nCustomer: Sole proprietor: Julia Sokolov, Tax ID 277584161692\nContact phone: +77755688090\nDelivery address: 14 Industrial Road, Apt 21, Pavlodar, Kazakhstan\nRoute: Qingdao, China -> Pavlodar, Kazakhstan (road)\nCargo: LED lighting, 480 kg, declared value 8,400 USD\nShipment date: 2026-01-05\nStatus: delivered on time"
+  },
+  {
+    "id": "T2224",
+    "kind": "ticket",
+    "customer_id": "C043",
+    "tracking": "CS26-5534221",
+    "text": "Support ticket 2224, 2026-08-31\nCustomer: This is Rebecca Adams from the customer's business. We sell clothing in Yekaterinburg, Russia. Could you check tracking number CS26-5534221? The shipment contains clothing, weighs 770 kg and was sent on 2026-08-18 from Qingdao, China.\nSupport: Shipment CS26-5534221 is delayed because packaging was damaged during handling. The estimated delay is 8 days. Contact phone: +7 (924) 066-34-97."
+  },
+  {
+    "id": "K-CS26-9033725",
+    "kind": "card",
+    "customer_id": "C007",
+    "tracking": "CS26-9033725",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9033725\nCustomer: Sole proprietor: John Moore, Tax ID 216073375433\nContact phone: 8-926-447-62-57\nDelivery address: 43 Oak Street, Apt 72, Barnaul, Russia\nRoute: Qingdao, China -> Barnaul, Russia (road)\nCargo: smartphones and accessories, 250 kg, declared value 31,600 USD\nShipment date: 2026-04-12\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-3371891",
+    "kind": "card",
+    "customer_id": "C032",
+    "tracking": "CS26-3371891",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3371891\nCustomer: Customer company: Pioneer Components, Tax ID 278681447394, contact person: Victoria Allen\nContact phone: 8-905-043-47-53\nDelivery address: 16 River Road, Suite 35, Vladivostok, Russia\nRoute: Shenzhen, China -> Vladivostok, Russia (road)\nCargo: smartphones and accessories, 90 kg, declared value 11,800 USD\nShipment date: 2026-01-12\nStatus: delayed 10 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-2726327",
+    "kind": "card",
+    "customer_id": "C006",
+    "tracking": "CS26-2726327",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2726327\nCustomer: Sole proprietor: Robert Perez, Tax ID 524278680112\nContact phone: +7 (701) 005-94-86\nDelivery address: 48 Sunrise Street, Apt 150, Karaganda, Kazakhstan\nRoute: Shenzhen, China -> Karaganda, Kazakhstan (air)\nCargo: sports equipment, 1,130 kg, declared value 8,600 USD\nShipment date: 2026-07-01\nStatus: delayed 15 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-3909053",
+    "kind": "card",
+    "customer_id": "C057",
+    "tracking": "CS26-3909053",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3909053\nCustomer: Sole proprietor: Mila Kim, Tax ID 180238061744\nContact phone: +7 (924) 625-46-83\nDelivery address: 59 Lake Road, Apt 3, Vladivostok, Russia\nRoute: Qingdao, China -> Vladivostok, Russia (rail)\nCargo: LED lighting, 450 kg, declared value 12,400 USD\nShipment date: 2026-01-11\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2134",
+    "kind": "ticket",
+    "customer_id": "C040",
+    "tracking": "CS26-9783594",
+    "text": "Support ticket 2134, 2026-02-02\nCustomer: Hello, my name is Kate Robinson. I run a wholesale business in Almaty, Kazakhstan. Shipment CS26-9783594 from Shanghai, China to Almaty, Kazakhstan (rail) contains sports equipment, 750 kg. It was sent on 2026-01-15 and has not arrived. Please contact me at +77786268384 or kate.robinson10@example.com.\nSupport: We checked shipment CS26-9783594. The current issue is: required conformity document is missing. Estimated delay: 10 days."
+  },
+  {
+    "id": "K-CS26-6180018",
+    "kind": "card",
+    "customer_id": "C036",
+    "tracking": "CS26-6180018",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6180018\nCustomer: Sole proprietor: Lily Khan, Tax ID 259526949588\nContact phone: +7 (778) 864-87-51\nDelivery address: 73 North Avenue, Apt 77, Almaty, Kazakhstan\nRoute: Qingdao, China -> Almaty, Kazakhstan (rail)\nCargo: power tools, 380 kg, declared value 9,400 USD\nShipment date: 2026-10-10\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1160289",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-1160289",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1160289\nCustomer: Customer company: Brightway Imports, Tax ID 752654793564, contact person: Isabella Morozov\nContact phone: +7 (960) 336-97-28\nDelivery address: 120 Green Street, Suite 145, Voronezh, Russia\nRoute: Shenzhen, China -> Voronezh, Russia (road)\nCargo: clothing, 570 kg, declared value 11,500 USD\nShipment date: 2026-03-21\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-9096126",
+    "kind": "card",
+    "customer_id": "C032",
+    "tracking": "CS26-9096126",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9096126\nCustomer: Customer company: Pioneer Components, Tax ID 278681447394, contact person: Victoria Allen\nContact phone: +7 (905) 043-47-53\nDelivery address: 16 River Road, Suite 35, Vladivostok, Russia\nRoute: Guangzhou, China -> Vladivostok, Russia (sea)\nCargo: smartphones and accessories, 110 kg, declared value 15,000 USD\nShipment date: 2026-03-26\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4017343",
+    "kind": "card",
+    "customer_id": "C002",
+    "tracking": "CS26-4017343",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4017343\nCustomer: Sole proprietor: Daniel Brown, Tax ID 148932528809\nContact phone: 8-916-851-74-85\nDelivery address: 15 Market Street, Apt 238, Yekaterinburg, Russia\nRoute: Yiwu, China -> Yekaterinburg, Russia (rail)\nCargo: LED lighting, 410 kg, declared value 12,000 USD\nShipment date: 2026-02-24\nStatus: delayed 15 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2011",
+    "kind": "ticket",
+    "customer_id": "C034",
+    "tracking": "CS26-9422943",
+    "text": "Support ticket 2011, 2026-05-24\nCustomer: This is Mia Edwards from Vector Trade Group. We sell cosmetics in Aktobe, Kazakhstan. Could you check tracking number CS26-9422943? The shipment contains cosmetics, weighs 180 kg and was sent on 2026-05-15 from Yiwu, China.\nSupport: Shipment CS26-9422943 is delayed because shipment was selected for customs inspection. The estimated delay is 3 days. Contact phone: 8-778-069-11-25."
+  },
+  {
+    "id": "T1136",
+    "kind": "ticket",
+    "customer_id": "C005",
+    "tracking": "CS26-3533779",
+    "text": "Support ticket 1136, 2026-05-24\nCustomer: Hello, my name is James King. I run a wholesale business in Astana, Kazakhstan. Shipment CS26-3533779 from Yiwu, China to Astana, Kazakhstan (road) contains sports equipment, 360 kg. It was sent on 2026-05-17 and has not arrived. Please contact me at +77473426900 or james.king73@example.com.\nSupport: We checked shipment CS26-3533779. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 4 days."
+  },
+  {
+    "id": "T2860",
+    "kind": "ticket",
+    "customer_id": "C060",
+    "tracking": "CS26-4695180",
+    "text": "Support ticket 2860, 2026-11-03\nCustomer: This is Alina Wright from the customer's business. We sell cosmetics in Novosibirsk, Russia. Could you check tracking number CS26-4695180? The shipment contains cosmetics, weighs 120 kg and was sent on 2026-10-20 from Shenzhen, China.\nSupport: Shipment CS26-4695180 is delayed because shipment was selected for customs inspection. The estimated delay is 10 days. Contact phone: +7 905 976 97 72."
+  },
+  {
+    "id": "K-CS26-6969792",
+    "kind": "card",
+    "customer_id": "C055",
+    "tracking": "CS26-6969792",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6969792\nCustomer: Customer company: Silk Road Supplies, Tax ID 805526965827, contact person: Tanya Harris\nContact phone: +79241191383\nDelivery address: 76 Market Street, Suite 18, Krasnoyarsk, Russia\nRoute: Shenzhen, China -> Krasnoyarsk, Russia (rail)\nCargo: children's toys, 560 kg, declared value 3,100 USD\nShipment date: 2026-09-18\nStatus: delayed 4 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1949",
+    "kind": "ticket",
+    "customer_id": "C031",
+    "tracking": "CS26-5914963",
+    "text": "Support ticket 1949, 2026-01-19\nCustomer: I am contacting you about shipment CS26-5914963. My name is Julia Sokolov; our business is LED lighting. The route is Shanghai, China -> Pavlodar, Kazakhstan. The cargo is LED lighting, 320 kg, declared value 6,100 USD. My phone number is +77755688090.\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "T1800",
+    "kind": "ticket",
+    "customer_id": "C025",
+    "tracking": "CS26-5696087",
+    "text": "Support ticket 1800, 2026-09-29\nCustomer: I am contacting you about shipment CS26-5696087. My name is Olivia Orlov; our business is furniture. The route is Ningbo, China -> Kazan, Russia. The cargo is furniture, 4,280 kg, declared value 16,400 USD. My phone number is +79834857259.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-6905438",
+    "kind": "card",
+    "customer_id": "C052",
+    "tracking": "CS26-6905438",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6905438\nCustomer: Customer company: Blue River Commerce, Tax ID 309584982544, contact person: Zoe Williams\nContact phone: +7 705 346 65 02\nDelivery address: 66 Sunrise Street, Suite 231, Karaganda, Kazakhstan\nRoute: Guangzhou, China -> Karaganda, Kazakhstan (air)\nCargo: smartphones and accessories, 100 kg, declared value 13,800 USD\nShipment date: 2026-03-23\nStatus: delivered on time"
+  },
+  {
+    "id": "T1841",
+    "kind": "ticket",
+    "customer_id": "C026",
+    "tracking": "CS26-1736473",
+    "text": "Support ticket 1841, 2026-03-04\nCustomer: This is Sofia Iskakov from the customer's business. We sell children's toys in Khabarovsk, Russia. Could you check tracking number CS26-1736473? The shipment contains children's toys, weighs 480 kg and was sent on 2026-02-17 from Yiwu, China.\nSupport: Shipment CS26-1736473 is delayed because packaging was damaged during handling. The estimated delay is 6 days. Contact phone: +7 960 851 17 00."
+  },
+  {
+    "id": "K-CS26-2686631",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-2686631",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2686631\nCustomer: Sole proprietor: Eva Sadykov, Tax ID 101438889937\nContact phone: +7 (771) 722-18-45\nDelivery address: 99 Main Avenue, Apt 174, Karaganda, Kazakhstan\nRoute: Guangzhou, China -> Karaganda, Kazakhstan (rail)\nCargo: home appliances, 2,380 kg, declared value 41,900 USD\nShipment date: 2026-04-26\nStatus: delayed 5 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-4813613",
+    "kind": "card",
+    "customer_id": "C008",
+    "tracking": "CS26-4813613",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4813613\nCustomer: Sole proprietor: William Thomas, Tax ID 846564823662\nContact phone: +77025038571\nDelivery address: 71 Oak Street, Apt 214, Astana, Kazakhstan\nRoute: Qingdao, China -> Astana, Kazakhstan (rail)\nCargo: children's toys, 790 kg, declared value 7,300 USD\nShipment date: 2026-06-15\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-7103580",
+    "kind": "card",
+    "customer_id": "C027",
+    "tracking": "CS26-7103580",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7103580\nCustomer: Customer company: Atlas Distribution, Tax ID 519254629148, contact person: Emily Campbell\nContact phone: +79242522845\nDelivery address: 17 Sunrise Street, Suite 172, Krasnoyarsk, Russia\nRoute: Shanghai, China -> Krasnoyarsk, Russia (road)\nCargo: sports equipment, 120 kg, declared value 1,100 USD\nShipment date: 2026-03-07\nStatus: delayed 6 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2560",
+    "kind": "ticket",
+    "customer_id": "C052",
+    "tracking": "CS26-6949543",
+    "text": "Support ticket 2560, 2026-03-02\nCustomer: This is Zoe Williams from Blue River Commerce. We sell smartphones and accessories in Karaganda, Kazakhstan. Could you check tracking number CS26-6949543? The shipment contains smartphones and accessories, weighs 40 kg and was sent on 2026-02-13 from Shenzhen, China.\nSupport: Shipment CS26-6949543 is delayed because shipment is waiting in a border crossing queue. The estimated delay is 14 days. Contact phone: 8-705-346-65-02."
+  },
+  {
+    "id": "K-CS26-8692311",
+    "kind": "card",
+    "customer_id": "C033",
+    "tracking": "CS26-8692311",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8692311\nCustomer: Sole proprietor: Elizabeth Sanchez, Tax ID 125177852892\nContact phone: +77759645230\nDelivery address: 65 Oak Street, Apt 234, Almaty, Kazakhstan\nRoute: Ningbo, China -> Almaty, Kazakhstan (rail)\nCargo: children's toys, 260 kg, declared value 1,600 USD\nShipment date: 2026-04-12\nStatus: delivered on time"
+  },
+  {
+    "id": "T1696",
+    "kind": "ticket",
+    "customer_id": "C021",
+    "tracking": "CS26-9960063",
+    "text": "Support ticket 1696, 2026-10-21\nCustomer: This is Sarah Phillips from the customer's business. We sell smartphones and accessories in Moscow, Russia. Could you check tracking number CS26-9960063? The shipment contains smartphones and accessories, weighs 180 kg and was sent on 2026-10-02 from Qingdao, China.\nSupport: Shipment CS26-9960063 is delayed because packaging was damaged during handling. The estimated delay is 11 days. Contact phone: +7 (914) 601-75-48."
+  },
+  {
+    "id": "T2067",
+    "kind": "ticket",
+    "customer_id": "C035",
+    "tracking": "CS26-3339637",
+    "text": "Support ticket 2067, 2026-01-27\nCustomer: This is Chloe Wilson from the customer's business. We sell home appliances in Vladivostok, Russia. Could you check tracking number CS26-3339637? The shipment contains home appliances, weighs 2,250 kg and was sent on 2026-01-02 from Shenzhen, China.\nSupport: Shipment CS26-3339637 is delayed because required conformity document is missing. The estimated delay is 15 days. Contact phone: +79998635649."
+  },
+  {
+    "id": "K-CS26-8993490",
+    "kind": "card",
+    "customer_id": "C029",
+    "tracking": "CS26-8993490",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8993490\nCustomer: Sole proprietor: Grace Smith, Tax ID 472779010432\nContact phone: +77050642620\nDelivery address: 100 Green Street, Apt 74, Karaganda, Kazakhstan\nRoute: Ningbo, China -> Karaganda, Kazakhstan (rail)\nCargo: clothing, 700 kg, declared value 13,000 USD\nShipment date: 2026-03-10\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-4235884",
+    "kind": "card",
+    "customer_id": "C013",
+    "tracking": "CS26-4235884",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4235884\nCustomer: Customer company: Caspian Goods, Tax ID 182337498941, contact person: Andrew Aliyev\nContact phone: +7 926 529 40 16\nDelivery address: 47 River Road, Suite 46, Yekaterinburg, Russia\nRoute: Ningbo, China -> Yekaterinburg, Russia (air)\nCargo: furniture, 2,740 kg, declared value 9,800 USD\nShipment date: 2026-02-13\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1367",
+    "kind": "ticket",
+    "customer_id": "C012",
+    "tracking": "CS26-5709938",
+    "text": "Support ticket 1367, 2026-06-01\nCustomer: I am contacting you about shipment CS26-5709938. My name is Christopher Omarov; our business is LED lighting. The route is Guangzhou, China -> Almaty, Kazakhstan. The cargo is LED lighting, 430 kg, declared value 11,000 USD. My phone number is +77784502929.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "P01",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: A shipment file normally contains a commercial invoice, packing list and transport document. Additional certificates or declarations may be required depending on the product and destination. Check the current rules before shipping."
+  },
+  {
+    "id": "P06",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: Optional cargo insurance is calculated as a percentage of the declared value. The exact rate and coverage must be confirmed in the shipment contract."
+  },
+  {
+    "id": "K-CS26-8937326",
+    "kind": "card",
+    "customer_id": "C002",
+    "tracking": "CS26-8937326",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8937326\nCustomer: Sole proprietor: Daniel Brown, Tax ID 148932528809\nContact phone: +79168517485\nDelivery address: 15 Market Street, Apt 238, Yekaterinburg, Russia\nRoute: Ningbo, China -> Yekaterinburg, Russia (road)\nCargo: LED lighting, 130 kg, declared value 3,200 USD\nShipment date: 2026-09-06\nStatus: delayed 9 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-0432519",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-0432519",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0432519\nCustomer: Sole proprietor: Sarah Phillips, Tax ID 064317139005\nContact phone: +79146017548\nDelivery address: 73 Warehouse Lane, Apt 53, Moscow, Russia\nRoute: Guangzhou, China -> Moscow, Russia (rail)\nCargo: smartphones and accessories, 130 kg, declared value 17,000 USD\nShipment date: 2026-04-19\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6191135",
+    "kind": "card",
+    "customer_id": "C012",
+    "tracking": "CS26-6191135",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6191135\nCustomer: Sole proprietor: Christopher Omarov, Tax ID 531473799650\nContact phone: +7 778 450 29 29\nDelivery address: 63 Central Avenue, Apt 55, Almaty, Kazakhstan\nRoute: Shanghai, China -> Almaty, Kazakhstan (rail)\nCargo: LED lighting, 380 kg, declared value 7,700 USD\nShipment date: 2026-09-11\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-7519121",
+    "kind": "card",
+    "customer_id": "C012",
+    "tracking": "CS26-7519121",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7519121\nCustomer: Sole proprietor: Christopher Omarov, Tax ID 531473799650\nContact phone: 8-778-450-29-29\nDelivery address: 63 Central Avenue, Apt 55, Almaty, Kazakhstan\nRoute: Qingdao, China -> Almaty, Kazakhstan (road)\nCargo: LED lighting, 100 kg, declared value 1,900 USD\nShipment date: 2026-07-23\nStatus: delayed 12 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4388133",
+    "kind": "card",
+    "customer_id": "C039",
+    "tracking": "CS26-4388133",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4388133\nCustomer: Sole proprietor: Nina Miller, Tax ID 743152742054\nContact phone: +7 (705) 845-92-84\nDelivery address: 79 Central Avenue, Apt 220, Almaty, Kazakhstan\nRoute: Shanghai, China -> Almaty, Kazakhstan (road)\nCargo: cosmetics, 180 kg, declared value 3,900 USD\nShipment date: 2026-02-15\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6949543",
+    "kind": "card",
+    "customer_id": "C052",
+    "tracking": "CS26-6949543",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6949543\nCustomer: Customer company: Blue River Commerce, Tax ID 309584982544, contact person: Zoe Williams\nContact phone: +77053466502\nDelivery address: 66 Sunrise Street, Suite 231, Karaganda, Kazakhstan\nRoute: Shenzhen, China -> Karaganda, Kazakhstan (rail)\nCargo: smartphones and accessories, 40 kg, declared value 4,700 USD\nShipment date: 2026-02-13\nStatus: delayed 14 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2457461",
+    "kind": "card",
+    "customer_id": "C037",
+    "tracking": "CS26-2457461",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2457461\nCustomer: Sole proprietor: Helen Evans, Tax ID 636897028385\nContact phone: +79832540594\nDelivery address: 49 Lake Road, Apt 81, Novosibirsk, Russia\nRoute: Qingdao, China -> Novosibirsk, Russia (rail)\nCargo: automotive spare parts, 1,570 kg, declared value 30,600 USD\nShipment date: 2026-02-12\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-8249789",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-8249789",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8249789\nCustomer: Sole proprietor: Joshua Baker, Tax ID 877190659401\nContact phone: +79508396529\nDelivery address: 87 Warehouse Lane, Apt 211, Yekaterinburg, Russia\nRoute: Guangzhou, China -> Yekaterinburg, Russia (air)\nCargo: furniture, 2,700 kg, declared value 12,800 USD\nShipment date: 2026-06-11\nStatus: delayed 8 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-2345069",
+    "kind": "card",
+    "customer_id": "C020",
+    "tracking": "CS26-2345069",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2345069\nCustomer: Sole proprietor: Kevin Parker, Tax ID 651370985931\nContact phone: 8-950-980-72-90\nDelivery address: 90 Victory Avenue, Apt 78, Krasnoyarsk, Russia\nRoute: Ningbo, China -> Krasnoyarsk, Russia (rail)\nCargo: cosmetics, 50 kg, declared value 1,500 USD\nShipment date: 2026-08-04\nStatus: delayed 5 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7225192",
+    "kind": "card",
+    "customer_id": "C024",
+    "tracking": "CS26-7225192",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7225192\nCustomer: Customer company: Eastline Partners, Tax ID 976438156149, contact person: Emma Young\nContact phone: +7 (775) 814-80-51\nDelivery address: 29 Market Street, Suite 102, Karaganda, Kazakhstan\nRoute: Qingdao, China -> Karaganda, Kazakhstan (rail)\nCargo: home appliances, 2,140 kg, declared value 28,500 USD\nShipment date: 2026-04-17\nStatus: delayed 15 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-9154137",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-9154137",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9154137\nCustomer: Customer company: Brightway Imports, Tax ID 752654793564, contact person: Isabella Morozov\nContact phone: +7 (960) 336-97-28\nDelivery address: 120 Green Street, Suite 145, Voronezh, Russia\nRoute: Shenzhen, China -> Voronezh, Russia (rail)\nCargo: clothing, 750 kg, declared value 7,800 USD\nShipment date: 2026-08-23\nStatus: delayed 14 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6658817",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-6658817",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6658817\nCustomer: Sole proprietor: Samantha Lee, Tax ID 252287280801\nContact phone: +79997731427\nDelivery address: 1 Warehouse Lane, Apt 106, Yekaterinburg, Russia\nRoute: Qingdao, China -> Yekaterinburg, Russia (rail)\nCargo: automotive spare parts, 2,170 kg, declared value 29,300 USD\nShipment date: 2026-04-23\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4049282",
+    "kind": "card",
+    "customer_id": "C012",
+    "tracking": "CS26-4049282",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4049282\nCustomer: Sole proprietor: Christopher Omarov, Tax ID 531473799650\nContact phone: +7 (778) 450-29-29\nDelivery address: 63 Central Avenue, Apt 55, Almaty, Kazakhstan\nRoute: Qingdao, China -> Almaty, Kazakhstan (road)\nCargo: LED lighting, 360 kg, declared value 8,400 USD\nShipment date: 2026-04-23\nStatus: delayed 10 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1630140",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-1630140",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1630140\nCustomer: Sole proprietor: Paul Taylor, Tax ID 640909743953\nContact phone: +7 747 036 80 85\nDelivery address: 33 Garden Street, Apt 174, Astana, Kazakhstan\nRoute: Qingdao, China -> Astana, Kazakhstan (air)\nCargo: automotive spare parts, 300 kg, declared value 3,500 USD\nShipment date: 2026-08-02\nStatus: delayed 5 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-5914963",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-5914963",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5914963\nCustomer: Sole proprietor: Julia Sokolov, Tax ID 277584161692\nContact phone: +77755688090\nDelivery address: 14 Industrial Road, Apt 21, Pavlodar, Kazakhstan\nRoute: Shanghai, China -> Pavlodar, Kazakhstan (road)\nCargo: LED lighting, 320 kg, declared value 6,100 USD\nShipment date: 2026-01-03\nStatus: delayed 8 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T2127",
+    "kind": "ticket",
+    "customer_id": "C039",
+    "tracking": "CS26-4388133",
+    "text": "Support ticket 2127, 2026-03-07\nCustomer: Hello, my name is Nina Miller. I run a wholesale business in Almaty, Kazakhstan. Shipment CS26-4388133 from Shanghai, China to Almaty, Kazakhstan (road) contains cosmetics, 180 kg. It was sent on 2026-02-15 and has not arrived. Please contact me at +7 705 845 92 84 or nina.miller73@mail.test.\nSupport: We checked shipment CS26-4388133. The current issue is: shipment was selected for customs inspection. Estimated delay: 13 days."
+  },
+  {
+    "id": "K-CS26-9450458",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-9450458",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9450458\nCustomer: Sole proprietor: Lena Carter, Tax ID 713611155426\nContact phone: +77752217531\nDelivery address: 87 Station Road, Apt 37, Shymkent, Kazakhstan\nRoute: Qingdao, China -> Shymkent, Kazakhstan (rail)\nCargo: smartphones and accessories, 220 kg, declared value 16,400 USD\nShipment date: 2026-06-24\nStatus: delayed 5 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-5709938",
+    "kind": "card",
+    "customer_id": "C012",
+    "tracking": "CS26-5709938",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5709938\nCustomer: Sole proprietor: Christopher Omarov, Tax ID 531473799650\nContact phone: 8-778-450-29-29\nDelivery address: 63 Central Avenue, Apt 55, Almaty, Kazakhstan\nRoute: Guangzhou, China -> Almaty, Kazakhstan (rail)\nCargo: LED lighting, 430 kg, declared value 11,000 USD\nShipment date: 2026-05-18\nStatus: delayed 4 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-1061446",
+    "kind": "card",
+    "customer_id": "C047",
+    "tracking": "CS26-1061446",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1061446\nCustomer: Customer company: Pacific Retail Group, Tax ID 604661839826, contact person: Amy Lewis\nContact phone: +7 924 544 30 37\nDelivery address: 39 Park Lane, Suite 69, Vladivostok, Russia\nRoute: Shenzhen, China -> Vladivostok, Russia (sea)\nCargo: power tools, 800 kg, declared value 14,000 USD\nShipment date: 2026-08-26\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1306",
+    "kind": "ticket",
+    "customer_id": "C010",
+    "tracking": "CS26-8961107",
+    "text": "Support ticket 1306, 2026-01-18\nCustomer: This is Joseph Jones from the customer's business. We sell power tools in Almaty, Kazakhstan. Could you check tracking number CS26-8961107? The shipment contains power tools, weighs 1,100 kg and was sent on 2026-01-03 from Guangzhou, China.\nSupport: Shipment CS26-8961107 is delayed because packaging was damaged during handling. The estimated delay is 10 days. Contact phone: +7 747 654 28 90."
+  },
+  {
+    "id": "P04",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: Border queues may affect road and rail schedules for shipments entering Russia or Kazakhstan. Customers should be informed when a route changes."
+  },
+  {
+    "id": "K-CS26-3607450",
+    "kind": "card",
+    "customer_id": "C059",
+    "tracking": "CS26-3607450",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3607450\nCustomer: Customer company: Continental Supply, Tax ID 561853747411, contact person: Oksana Morris\nContact phone: 8-999-781-91-07\nDelivery address: 91 Sunrise Street, Suite 179, Moscow, Russia\nRoute: Yiwu, China -> Moscow, Russia (road)\nCargo: home appliances, 1,870 kg, declared value 17,700 USD\nShipment date: 2026-04-12\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-9170395",
+    "kind": "card",
+    "customer_id": "C018",
+    "tracking": "CS26-9170395",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9170395\nCustomer: Customer company: Orion Wholesale, Tax ID 623869222196, contact person: Steven Zhaksylykov\nContact phone: +7 960 628 87 89\nDelivery address: 117 Main Avenue, Suite 150, Vladivostok, Russia\nRoute: Shanghai, China -> Vladivostok, Russia (sea)\nCargo: automotive spare parts, 2,360 kg, declared value 45,600 USD\nShipment date: 2026-10-10\nStatus: delayed 14 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-4348512",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-4348512",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4348512\nCustomer: Customer company: Golden Gate Imports, Tax ID 632870831727, contact person: Richard Kuznetsov\nContact phone: +7 (903) 178-82-38\nDelivery address: 115 Warehouse Lane, Suite 114, Krasnoyarsk, Russia\nRoute: Shenzhen, China -> Krasnoyarsk, Russia (road)\nCargo: home appliances, 1,610 kg, declared value 25,200 USD\nShipment date: 2026-09-16\nStatus: delayed 10 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1228",
+    "kind": "ticket",
+    "customer_id": "C008",
+    "tracking": "CS26-1566777",
+    "text": "Support ticket 1228, 2026-05-04\nCustomer: This is William Thomas from the customer's business. We sell children's toys in Astana, Kazakhstan. Could you check tracking number CS26-1566777? The shipment contains children's toys, weighs 350 kg and was sent on 2026-04-26 from Yiwu, China.\nSupport: Shipment CS26-1566777 is delayed because shipment was selected for customs inspection. The estimated delay is 3 days. Contact phone: +77025038571."
+  },
+  {
+    "id": "K-CS26-7925622",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-7925622",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7925622\nCustomer: Sole proprietor: Diana Davis, Tax ID 484219933083\nContact phone: +7 926 903 58 38\nDelivery address: 13 Market Street, Apt 106, Yekaterinburg, Russia\nRoute: Shanghai, China -> Yekaterinburg, Russia (rail)\nCargo: LED lighting, 540 kg, declared value 9,200 USD\nShipment date: 2026-09-06\nStatus: delayed 10 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-9255099",
+    "kind": "card",
+    "customer_id": "C032",
+    "tracking": "CS26-9255099",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9255099\nCustomer: Customer company: Pioneer Components, Tax ID 278681447394, contact person: Victoria Allen\nContact phone: +79050434753\nDelivery address: 16 River Road, Suite 35, Vladivostok, Russia\nRoute: Qingdao, China -> Vladivostok, Russia (sea)\nCargo: smartphones and accessories, 300 kg, declared value 20,300 USD\nShipment date: 2026-05-13\nStatus: delivered on time"
+  },
+  {
+    "id": "T1145",
+    "kind": "ticket",
+    "customer_id": "C006",
+    "tracking": "CS26-2726327",
+    "text": "Support ticket 1145, 2026-07-20\nCustomer: I am contacting you about shipment CS26-2726327. My name is Robert Perez; our business is sports equipment. The route is Shenzhen, China -> Karaganda, Kazakhstan. The cargo is sports equipment, 1,130 kg, declared value 8,600 USD. My phone number is 8-701-005-94-86.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-5455706",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-5455706",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5455706\nCustomer: Sole proprietor: Anna Torres, Tax ID 766177115921\nContact phone: +79031020480\nDelivery address: 82 Garden Street, Apt 150, Yekaterinburg, Russia\nRoute: Yiwu, China -> Yekaterinburg, Russia (rail)\nCargo: sports equipment, 860 kg, declared value 9,300 USD\nShipment date: 2026-08-17\nStatus: delayed 15 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-3431161",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-3431161",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3431161\nCustomer: Sole proprietor: Rebecca Adams, Tax ID 139837354033\nContact phone: +7 (924) 066-34-97\nDelivery address: 97 North Avenue, Apt 123, Yekaterinburg, Russia\nRoute: Qingdao, China -> Yekaterinburg, Russia (rail)\nCargo: clothing, 350 kg, declared value 6,400 USD\nShipment date: 2026-05-13\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2390",
+    "kind": "ticket",
+    "customer_id": "C047",
+    "tracking": "CS26-8318184",
+    "text": "Support ticket 2390, 2026-03-22\nCustomer: This is Amy Lewis from Pacific Retail Group. We sell power tools in Vladivostok, Russia. Could you check tracking number CS26-8318184? The shipment contains power tools, weighs 600 kg and was sent on 2026-03-10 from Shanghai, China.\nSupport: Shipment CS26-8318184 is delayed because required conformity document is missing. The estimated delay is 8 days. Contact phone: +7 (924) 544-30-37."
+  },
+  {
+    "id": "K-CS26-6906258",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-6906258",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6906258\nCustomer: Sole proprietor: Joshua Baker, Tax ID 877190659401\nContact phone: 8-950-839-65-29\nDelivery address: 87 Warehouse Lane, Apt 211, Yekaterinburg, Russia\nRoute: Yiwu, China -> Yekaterinburg, Russia (road)\nCargo: furniture, 1,770 kg, declared value 11,200 USD\nShipment date: 2026-07-27\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-7017921",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-7017921",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7017921\nCustomer: Customer company: Brightway Imports, Tax ID 752654793564, contact person: Isabella Morozov\nContact phone: +7 (960) 336-97-28\nDelivery address: 120 Green Street, Suite 145, Voronezh, Russia\nRoute: Yiwu, China -> Voronezh, Russia (road)\nCargo: clothing, 510 kg, declared value 10,500 USD\nShipment date: 2026-09-20\nStatus: delayed 4 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1177",
+    "kind": "ticket",
+    "customer_id": "C006",
+    "tracking": "CS26-7210624",
+    "text": "Support ticket 1177, 2026-02-01\nCustomer: I am contacting you about shipment CS26-7210624. My name is Robert Perez; our business is sports equipment. The route is Guangzhou, China -> Karaganda, Kazakhstan. The cargo is sports equipment, 490 kg, declared value 4,500 USD. My phone number is +7 701 005 94 86.\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-5696087",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-5696087",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5696087\nCustomer: Sole proprietor: Olivia Orlov, Tax ID 160529751613\nContact phone: +7 (983) 485-72-59\nDelivery address: 11 Lake Road, Apt 102, Kazan, Russia\nRoute: Ningbo, China -> Kazan, Russia (rail)\nCargo: furniture, 4,280 kg, declared value 16,400 USD\nShipment date: 2026-09-21\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2480",
+    "kind": "ticket",
+    "customer_id": "C050",
+    "tracking": "CS26-5905327",
+    "text": "Support ticket 2480, 2026-05-29\nCustomer: This is Martha Akhmetov from the customer's business. We sell smartphones and accessories in Karaganda, Kazakhstan. Could you check tracking number CS26-5905327? The shipment contains smartphones and accessories, weighs 210 kg and was sent on 2026-05-20 from Qingdao, China.\nSupport: Shipment CS26-5905327 is delayed because invoice weight does not match the measured weight. The estimated delay is 5 days. Contact phone: 8-701-331-05-54."
+  },
+  {
+    "id": "K-CS26-6847048",
+    "kind": "card",
+    "customer_id": "C020",
+    "tracking": "CS26-6847048",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6847048\nCustomer: Sole proprietor: Kevin Parker, Tax ID 651370985931\nContact phone: +7 950 980 72 90\nDelivery address: 90 Victory Avenue, Apt 78, Krasnoyarsk, Russia\nRoute: Guangzhou, China -> Krasnoyarsk, Russia (air)\nCargo: cosmetics, 200 kg, declared value 4,200 USD\nShipment date: 2026-06-07\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8745141",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-8745141",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8745141\nCustomer: Sole proprietor: Alice Clark, Tax ID 067383028439\nContact phone: +7 (903) 410-59-57\nDelivery address: 39 River Road, Apt 225, Moscow, Russia\nRoute: Guangzhou, China -> Moscow, Russia (rail)\nCargo: automotive spare parts, 1,630 kg, declared value 18,400 USD\nShipment date: 2026-09-19\nStatus: delivered on time"
+  },
+  {
+    "id": "T2478",
+    "kind": "ticket",
+    "customer_id": "C050",
+    "tracking": "CS26-5254384",
+    "text": "Support ticket 2478, 2026-07-10\nCustomer: I am contacting you about shipment CS26-5254384. My name is Martha Akhmetov; our business is smartphones and accessories. The route is Shanghai, China -> Karaganda, Kazakhstan. The cargo is smartphones and accessories, 110 kg, declared value 7,800 USD. My phone number is +77013310554.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-8430894",
+    "kind": "card",
+    "customer_id": "C039",
+    "tracking": "CS26-8430894",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8430894\nCustomer: Sole proprietor: Nina Miller, Tax ID 743152742054\nContact phone: +7 (705) 845-92-84\nDelivery address: 79 Central Avenue, Apt 220, Almaty, Kazakhstan\nRoute: Guangzhou, China -> Almaty, Kazakhstan (air)\nCargo: cosmetics, 220 kg, declared value 9,000 USD\nShipment date: 2026-05-12\nStatus: delayed 5 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-4278117",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-4278117",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4278117\nCustomer: Sole proprietor: Alice Clark, Tax ID 067383028439\nContact phone: +7 (903) 410-59-57\nDelivery address: 39 River Road, Apt 225, Moscow, Russia\nRoute: Guangzhou, China -> Moscow, Russia (rail)\nCargo: automotive spare parts, 500 kg, declared value 9,500 USD\nShipment date: 2026-06-03\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1058651",
+    "kind": "card",
+    "customer_id": "C030",
+    "tracking": "CS26-1058651",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1058651\nCustomer: Customer company: Aral Trade House, Tax ID 153195205852, contact person: Laura Anderson\nContact phone: +79035991041\nDelivery address: 62 North Avenue, Suite 162, Voronezh, Russia\nRoute: Yiwu, China -> Voronezh, Russia (road)\nCargo: automotive spare parts, 2,440 kg, declared value 20,600 USD\nShipment date: 2026-04-02\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-9570049",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-9570049",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9570049\nCustomer: Sole proprietor: Natalie Bekturov, Tax ID 706537947383\nContact phone: +7 924 277 72 86\nDelivery address: 107 Victory Avenue, Apt 50, Novosibirsk, Russia\nRoute: Guangzhou, China -> Novosibirsk, Russia (air)\nCargo: LED lighting, 340 kg, declared value 9,000 USD\nShipment date: 2026-07-17\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2321942",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-2321942",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2321942\nCustomer: Sole proprietor: Natalie Bekturov, Tax ID 706537947383\nContact phone: +7 924 277 72 86\nDelivery address: 107 Victory Avenue, Apt 50, Novosibirsk, Russia\nRoute: Qingdao, China -> Novosibirsk, Russia (road)\nCargo: LED lighting, 80 kg, declared value 2,000 USD\nShipment date: 2026-06-18\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1737893",
+    "kind": "card",
+    "customer_id": "C005",
+    "tracking": "CS26-1737893",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1737893\nCustomer: Customer company: Everest Trading, Tax ID 534624751079, contact person: James King\nContact phone: +7 (747) 342-69-00\nDelivery address: 69 Green Street, Suite 55, Astana, Kazakhstan\nRoute: Shenzhen, China -> Astana, Kazakhstan (air)\nCargo: sports equipment, 270 kg, declared value 2,300 USD\nShipment date: 2026-02-24\nStatus: delayed 7 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1802",
+    "kind": "ticket",
+    "customer_id": "C026",
+    "tracking": "CS26-6858012",
+    "text": "Support ticket 1802, 2026-06-21\nCustomer: This is Sofia Iskakov from the customer's business. We sell children's toys in Khabarovsk, Russia. Could you check tracking number CS26-6858012? The shipment contains children's toys, weighs 110 kg and was sent on 2026-06-03 from Ningbo, China.\nSupport: Shipment CS26-6858012 is delayed because shipment was selected for customs inspection. The estimated delay is 13 days. Contact phone: +79608511700."
+  },
+  {
+    "id": "P05",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: A damage claim should include photos, shipment details and a signed delivery note. The customer should contact support as soon as the damage is found."
+  },
+  {
+    "id": "K-CS26-4886520",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-4886520",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4886520\nCustomer: Customer company: Steppe Market Ltd, Tax ID 131869993867, contact person: Matthew Bekov\nContact phone: +7 (778) 509-75-14\nDelivery address: 76 Sunrise Street, Suite 110, Shymkent, Kazakhstan\nRoute: Shenzhen, China -> Shymkent, Kazakhstan (rail)\nCargo: furniture, 1,770 kg, declared value 11,600 USD\nShipment date: 2026-08-03\nStatus: delayed 15 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-1512187",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-1512187",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1512187\nCustomer: Sole proprietor: Paul Taylor, Tax ID 640909743953\nContact phone: +77470368085\nDelivery address: 33 Garden Street, Apt 174, Astana, Kazakhstan\nRoute: Ningbo, China -> Astana, Kazakhstan (air)\nCargo: automotive spare parts, 1,770 kg, declared value 30,000 USD\nShipment date: 2026-03-07\nStatus: delayed 8 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-0609681",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-0609681",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0609681\nCustomer: Sole proprietor: Diana Davis, Tax ID 484219933083\nContact phone: 8-926-903-58-38\nDelivery address: 13 Market Street, Apt 106, Yekaterinburg, Russia\nRoute: Shenzhen, China -> Yekaterinburg, Russia (air)\nCargo: LED lighting, 300 kg, declared value 8,000 USD\nShipment date: 2026-03-24\nStatus: delivered on time"
+  },
+  {
+    "id": "T2437",
+    "kind": "ticket",
+    "customer_id": "C048",
+    "tracking": "CS26-2586094",
+    "text": "Support ticket 2437, 2026-11-05\nCustomer: I am contacting you about shipment CS26-2586094. My name is Isabella Morozov; our business is clothing. The route is Ningbo, China -> Voronezh, Russia. The cargo is clothing, 530 kg, declared value 5,900 USD. My phone number is +79603369728.\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "K-CS26-5013715",
+    "kind": "card",
+    "customer_id": "C059",
+    "tracking": "CS26-5013715",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5013715\nCustomer: Customer company: Continental Supply, Tax ID 561853747411, contact person: Oksana Morris\nContact phone: +7 (999) 781-91-07\nDelivery address: 91 Sunrise Street, Suite 179, Moscow, Russia\nRoute: Qingdao, China -> Moscow, Russia (rail)\nCargo: home appliances, 1,090 kg, declared value 9,100 USD\nShipment date: 2026-07-28\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2549",
+    "kind": "ticket",
+    "customer_id": "C052",
+    "tracking": "CS26-2453557",
+    "text": "Support ticket 2549, 2026-07-27\nCustomer: This is Zoe Williams from Blue River Commerce. We sell smartphones and accessories in Karaganda, Kazakhstan. Could you check tracking number CS26-2453557? The shipment contains smartphones and accessories, weighs 280 kg and was sent on 2026-07-16 from Qingdao, China.\nSupport: Shipment CS26-2453557 is delayed because required conformity document is missing. The estimated delay is 7 days. Contact phone: 8-705-346-65-02."
+  },
+  {
+    "id": "T2319",
+    "kind": "ticket",
+    "customer_id": "C045",
+    "tracking": "CS26-3546989",
+    "text": "Support ticket 2319, 2026-01-23\nCustomer: I am contacting you about shipment CS26-3546989. My name is Clara Walker; our business is children's toys. The route is Shenzhen, China -> Karaganda, Kazakhstan. The cargo is children's toys, 770 kg, declared value 6,400 USD. My phone number is +7 701 156 86 78.\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-7072684",
+    "kind": "card",
+    "customer_id": "C010",
+    "tracking": "CS26-7072684",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7072684\nCustomer: Sole proprietor: Joseph Jones, Tax ID 688937346706\nContact phone: 8-747-654-28-90\nDelivery address: 22 North Avenue, Apt 216, Almaty, Kazakhstan\nRoute: Shenzhen, China -> Almaty, Kazakhstan (rail)\nCargo: power tools, 300 kg, declared value 5,400 USD\nShipment date: 2026-09-02\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-5861544",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-5861544",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5861544\nCustomer: Sole proprietor: Olivia Orlov, Tax ID 160529751613\nContact phone: +7 983 485 72 59\nDelivery address: 11 Lake Road, Apt 102, Kazan, Russia\nRoute: Shenzhen, China -> Kazan, Russia (rail)\nCargo: furniture, 4,490 kg, declared value 28,000 USD\nShipment date: 2026-03-08\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5724909",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-5724909",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5724909\nCustomer: Customer company: Prime Cargo Buyers, Tax ID 330923271937, contact person: Thomas Kassymov\nContact phone: +7 (903) 052-05-96\nDelivery address: 48 Warehouse Lane, Suite 43, Novosibirsk, Russia\nRoute: Qingdao, China -> Novosibirsk, Russia (rail)\nCargo: home appliances, 2,350 kg, declared value 38,100 USD\nShipment date: 2026-02-14\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-8576076",
+    "kind": "card",
+    "customer_id": "C008",
+    "tracking": "CS26-8576076",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8576076\nCustomer: Sole proprietor: William Thomas, Tax ID 846564823662\nContact phone: +7 702 503 85 71\nDelivery address: 71 Oak Street, Apt 214, Astana, Kazakhstan\nRoute: Ningbo, China -> Astana, Kazakhstan (rail)\nCargo: children's toys, 260 kg, declared value 2,500 USD\nShipment date: 2026-05-17\nStatus: delayed 8 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-6626978",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-6626978",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6626978\nCustomer: Sole proprietor: Alina Wright, Tax ID 941013721510\nContact phone: +7 905 976 97 72\nDelivery address: 119 Central Avenue, Apt 147, Novosibirsk, Russia\nRoute: Guangzhou, China -> Novosibirsk, Russia (rail)\nCargo: cosmetics, 270 kg, declared value 10,900 USD\nShipment date: 2026-03-12\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-2448176",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-2448176",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2448176\nCustomer: Sole proprietor: Rebecca Adams, Tax ID 139837354033\nContact phone: 8-924-066-34-97\nDelivery address: 97 North Avenue, Apt 123, Yekaterinburg, Russia\nRoute: Guangzhou, China -> Yekaterinburg, Russia (rail)\nCargo: clothing, 750 kg, declared value 18,000 USD\nShipment date: 2026-10-24\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1086",
+    "kind": "ticket",
+    "customer_id": "C003",
+    "tracking": "CS26-1651177",
+    "text": "Support ticket 1086, 2026-02-20\nCustomer: Hello, my name is Michael Hill. I run a wholesale business in Almaty, Kazakhstan. Shipment CS26-1651177 from Ningbo, China to Almaty, Kazakhstan (rail) contains cosmetics, 240 kg. It was sent on 2026-02-08 and has not arrived. Please contact me at +7 (701) 119-10-66 or michael.hill17@customer.test.\nSupport: We checked shipment CS26-1651177. The current issue is: shipment was selected for customs inspection. Estimated delay: 10 days."
+  },
+  {
+    "id": "K-CS26-0790481",
+    "kind": "card",
+    "customer_id": "C001",
+    "tracking": "CS26-0790481",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0790481\nCustomer: Sole proprietor: Alex Jackson, Tax ID 564139537672\nContact phone: +7 (926) 053-85-52\nDelivery address: 96 River Road, Apt 144, Samara, Russia\nRoute: Shanghai, China -> Samara, Russia (road)\nCargo: sports equipment, 290 kg, declared value 3,400 USD\nShipment date: 2026-07-20\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-9363140",
+    "kind": "card",
+    "customer_id": "C037",
+    "tracking": "CS26-9363140",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9363140\nCustomer: Sole proprietor: Helen Evans, Tax ID 636897028385\nContact phone: +7 (983) 254-05-94\nDelivery address: 49 Lake Road, Apt 81, Novosibirsk, Russia\nRoute: Shenzhen, China -> Novosibirsk, Russia (rail)\nCargo: automotive spare parts, 1,620 kg, declared value 28,000 USD\nShipment date: 2026-04-23\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-6520395",
+    "kind": "card",
+    "customer_id": "C020",
+    "tracking": "CS26-6520395",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6520395\nCustomer: Sole proprietor: Kevin Parker, Tax ID 651370985931\nContact phone: +7 950 980 72 90\nDelivery address: 90 Victory Avenue, Apt 78, Krasnoyarsk, Russia\nRoute: Shanghai, China -> Krasnoyarsk, Russia (rail)\nCargo: cosmetics, 370 kg, declared value 12,100 USD\nShipment date: 2026-03-14\nStatus: delayed 12 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T2714",
+    "kind": "ticket",
+    "customer_id": "C056",
+    "tracking": "CS26-7202871",
+    "text": "Support ticket 2714, 2026-11-08\nCustomer: I am contacting you about shipment CS26-7202871. My name is Irina White; our business is children's toys. The route is Shanghai, China -> Kazan, Russia. The cargo is children's toys, 130 kg, declared value 1,000 USD. My phone number is +79502946849.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "T2251",
+    "kind": "ticket",
+    "customer_id": "C043",
+    "tracking": "CS26-2448176",
+    "text": "Support ticket 2251, 2026-11-02\nCustomer: I am contacting you about shipment CS26-2448176. My name is Rebecca Adams; our business is clothing. The route is Guangzhou, China -> Yekaterinburg, Russia. The cargo is clothing, 750 kg, declared value 18,000 USD. My phone number is +79240663497.\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-7115687",
+    "kind": "card",
+    "customer_id": "C041",
+    "tracking": "CS26-7115687",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7115687\nCustomer: Sole proprietor: Rachel Stewart, Tax ID 518017046226\nContact phone: 8-903-710-84-62\nDelivery address: 112 Main Avenue, Apt 235, Omsk, Russia\nRoute: Qingdao, China -> Omsk, Russia (road)\nCargo: cosmetics, 170 kg, declared value 4,700 USD\nShipment date: 2026-06-05\nStatus: delayed 15 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2813",
+    "kind": "ticket",
+    "customer_id": "C059",
+    "tracking": "CS26-3607450",
+    "text": "Support ticket 2813, 2026-05-04\nCustomer: I am contacting you about shipment CS26-3607450. My name is Oksana Morris; our business is home appliances. The route is Yiwu, China -> Moscow, Russia. The cargo is home appliances, 1,870 kg, declared value 17,700 USD. My phone number is +7 999 781 91 07.\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-2223098",
+    "kind": "card",
+    "customer_id": "C046",
+    "tracking": "CS26-2223098",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2223098\nCustomer: Sole proprietor: Megan Popov, Tax ID 185016315999\nContact phone: 8-775-234-79-81\nDelivery address: 82 Market Street, Apt 70, Shymkent, Kazakhstan\nRoute: Yiwu, China -> Shymkent, Kazakhstan (rail)\nCargo: power tools, 1,200 kg, declared value 21,400 USD\nShipment date: 2026-09-17\nStatus: delayed 4 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2514",
+    "kind": "ticket",
+    "customer_id": "C051",
+    "tracking": "CS26-4494430",
+    "text": "Support ticket 2514, 2026-02-05\nCustomer: I am contacting you about shipment CS26-4494430. My name is Leah Volkov; our business is cosmetics. The route is Ningbo, China -> Almaty, Kazakhstan. The cargo is cosmetics, 260 kg, declared value 9,400 USD. My phone number is +77053138993.\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-2011363",
+    "kind": "card",
+    "customer_id": "C004",
+    "tracking": "CS26-2011363",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2011363\nCustomer: Sole proprietor: David Green, Tax ID 132677360260\nContact phone: 8-914-024-75-95\nDelivery address: 101 Victory Avenue, Apt 201, Moscow, Russia\nRoute: Qingdao, China -> Moscow, Russia (air)\nCargo: power tools, 730 kg, declared value 14,300 USD\nShipment date: 2026-01-20\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1536",
+    "kind": "ticket",
+    "customer_id": "C018",
+    "tracking": "CS26-4195951",
+    "text": "Support ticket 1536, 2026-08-09\nCustomer: Hello, my name is Steven Zhaksylykov. I run a wholesale business in Vladivostok, Russia. Shipment CS26-4195951 from Guangzhou, China to Vladivostok, Russia (rail) contains automotive spare parts, 1,640 kg. It was sent on 2026-07-28 and has not arrived. Please contact me at 8-960-628-87-89 or steven.zhaksylykov80@mail.test.\nSupport: We checked shipment CS26-4195951. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 9 days."
+  },
+  {
+    "id": "K-CS26-8212178",
+    "kind": "card",
+    "customer_id": "C050",
+    "tracking": "CS26-8212178",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8212178\nCustomer: Sole proprietor: Martha Akhmetov, Tax ID 796603341918\nContact phone: +7 (701) 331-05-54\nDelivery address: 26 Industrial Road, Apt 118, Karaganda, Kazakhstan\nRoute: Yiwu, China -> Karaganda, Kazakhstan (road)\nCargo: smartphones and accessories, 220 kg, declared value 19,400 USD\nShipment date: 2026-07-20\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-3470105",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-3470105",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3470105\nCustomer: Customer company: Golden Gate Imports, Tax ID 632870831727, contact person: Richard Kuznetsov\nContact phone: +7 (903) 178-82-38\nDelivery address: 115 Warehouse Lane, Suite 114, Krasnoyarsk, Russia\nRoute: Ningbo, China -> Krasnoyarsk, Russia (road)\nCargo: home appliances, 2,190 kg, declared value 37,300 USD\nShipment date: 2026-10-23\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-6041876",
+    "kind": "card",
+    "customer_id": "C056",
+    "tracking": "CS26-6041876",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6041876\nCustomer: Sole proprietor: Irina White, Tax ID 102027588425\nContact phone: 8-950-294-68-49\nDelivery address: 114 North Avenue, Apt 31, Kazan, Russia\nRoute: Ningbo, China -> Kazan, Russia (rail)\nCargo: children's toys, 770 kg, declared value 4,700 USD\nShipment date: 2026-03-09\nStatus: delivered on time"
+  },
+  {
+    "id": "T2214",
+    "kind": "ticket",
+    "customer_id": "C042",
+    "tracking": "CS26-4278117",
+    "text": "Support ticket 2214, 2026-06-08\nCustomer: I am contacting you about shipment CS26-4278117. My name is Alice Clark; our business is automotive spare parts. The route is Guangzhou, China -> Moscow, Russia. The cargo is automotive spare parts, 500 kg, declared value 9,500 USD. My phone number is +7 (903) 410-59-57.\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "P02",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo service estimates: air shipments are usually planned for 3-7 days. Rail shipments from China to major Russian or Kazakhstan hubs are planned for 18-30 days. Actual time depends on route, border conditions and customs processing."
+  },
+  {
+    "id": "T2566",
+    "kind": "ticket",
+    "customer_id": "C053",
+    "tracking": "CS26-2777050",
+    "text": "Support ticket 2566, 2026-04-27\nCustomer: I am contacting you about shipment CS26-2777050. My name is Irene Ivanov; our business is sports equipment. The route is Qingdao, China -> Barnaul, Russia. The cargo is sports equipment, 900 kg, declared value 7,900 USD. My phone number is 8-999-549-10-02.\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-0628578",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-0628578",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0628578\nCustomer: Sole proprietor: Diana Davis, Tax ID 484219933083\nContact phone: +7 (926) 903-58-38\nDelivery address: 13 Market Street, Apt 106, Yekaterinburg, Russia\nRoute: Qingdao, China -> Yekaterinburg, Russia (rail)\nCargo: LED lighting, 410 kg, declared value 9,900 USD\nShipment date: 2026-06-10\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1186",
+    "kind": "ticket",
+    "customer_id": "C007",
+    "tracking": "CS26-9033725",
+    "text": "Support ticket 1186, 2026-04-24\nCustomer: I am contacting you about shipment CS26-9033725. My name is John Moore; our business is smartphones and accessories. The route is Qingdao, China -> Barnaul, Russia. The cargo is smartphones and accessories, 250 kg, declared value 31,600 USD. My phone number is +7 (926) 447-62-57.\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-7202871",
+    "kind": "card",
+    "customer_id": "C056",
+    "tracking": "CS26-7202871",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7202871\nCustomer: Sole proprietor: Irina White, Tax ID 102027588425\nContact phone: +79502946849\nDelivery address: 114 North Avenue, Apt 31, Kazan, Russia\nRoute: Shanghai, China -> Kazan, Russia (rail)\nCargo: children's toys, 130 kg, declared value 1,000 USD\nShipment date: 2026-10-21\nStatus: delayed 11 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2351868",
+    "kind": "card",
+    "customer_id": "C003",
+    "tracking": "CS26-2351868",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2351868\nCustomer: Sole proprietor: Michael Hill, Tax ID 031051834738\nContact phone: 8-701-119-10-66\nDelivery address: 101 River Road, Apt 122, Almaty, Kazakhstan\nRoute: Ningbo, China -> Almaty, Kazakhstan (rail)\nCargo: cosmetics, 200 kg, declared value 6,800 USD\nShipment date: 2026-02-15\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-4960015",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-4960015",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4960015\nCustomer: Sole proprietor: Julia Sokolov, Tax ID 277584161692\nContact phone: +77755688090\nDelivery address: 14 Industrial Road, Apt 21, Pavlodar, Kazakhstan\nRoute: Shanghai, China -> Pavlodar, Kazakhstan (rail)\nCargo: LED lighting, 430 kg, declared value 11,100 USD\nShipment date: 2026-03-23\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1974",
+    "kind": "ticket",
+    "customer_id": "C032",
+    "tracking": "CS26-9096126",
+    "text": "Support ticket 1974, 2026-04-01\nCustomer: This is Victoria Allen from Pioneer Components. We sell smartphones and accessories in Vladivostok, Russia. Could you check tracking number CS26-9096126? The shipment contains smartphones and accessories, weighs 110 kg and was sent on 2026-03-26 from Guangzhou, China.\nSupport: Shipment CS26-9096126 is delayed because shipment was selected for customs inspection. The estimated delay is 4 days. Contact phone: +7 905 043 47 53."
+  },
+  {
+    "id": "K-CS26-8468772",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-8468772",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8468772\nCustomer: Customer company: Golden Gate Imports, Tax ID 632870831727, contact person: Richard Kuznetsov\nContact phone: +7 903 178 82 38\nDelivery address: 115 Warehouse Lane, Suite 114, Krasnoyarsk, Russia\nRoute: Shanghai, China -> Krasnoyarsk, Russia (rail)\nCargo: home appliances, 3,000 kg, declared value 37,400 USD\nShipment date: 2026-03-24\nStatus: delivered on time"
+  },
+  {
+    "id": "T2548",
+    "kind": "ticket",
+    "customer_id": "C051",
+    "tracking": "CS26-7446596",
+    "text": "Support ticket 2548, 2026-04-24\nCustomer: I am contacting you about shipment CS26-7446596. My name is Leah Volkov; our business is cosmetics. The route is Guangzhou, China -> Almaty, Kazakhstan. The cargo is cosmetics, 80 kg, declared value 3,000 USD. My phone number is 8-705-313-89-93.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "T2094",
+    "kind": "ticket",
+    "customer_id": "C036",
+    "tracking": "CS26-8060593",
+    "text": "Support ticket 2094, 2026-04-15\nCustomer: This is Lily Khan from the customer's business. We sell power tools in Almaty, Kazakhstan. Could you check tracking number CS26-8060593? The shipment contains power tools, weighs 1,070 kg and was sent on 2026-04-02 from Qingdao, China.\nSupport: Shipment CS26-8060593 is delayed because invoice weight does not match the measured weight. The estimated delay is 4 days. Contact phone: +7 778 864 87 51."
+  },
+  {
+    "id": "K-CS26-4476583",
+    "kind": "card",
+    "customer_id": "C001",
+    "tracking": "CS26-4476583",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4476583\nCustomer: Sole proprietor: Alex Jackson, Tax ID 564139537672\nContact phone: +7 (926) 053-85-52\nDelivery address: 96 River Road, Apt 144, Samara, Russia\nRoute: Qingdao, China -> Samara, Russia (road)\nCargo: sports equipment, 530 kg, declared value 3,700 USD\nShipment date: 2026-07-06\nStatus: delayed 14 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-9960063",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-9960063",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9960063\nCustomer: Sole proprietor: Sarah Phillips, Tax ID 064317139005\nContact phone: 8-914-601-75-48\nDelivery address: 73 Warehouse Lane, Apt 53, Moscow, Russia\nRoute: Qingdao, China -> Moscow, Russia (rail)\nCargo: smartphones and accessories, 180 kg, declared value 14,400 USD\nShipment date: 2026-10-02\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-5254384",
+    "kind": "card",
+    "customer_id": "C050",
+    "tracking": "CS26-5254384",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5254384\nCustomer: Sole proprietor: Martha Akhmetov, Tax ID 796603341918\nContact phone: +7 (701) 331-05-54\nDelivery address: 26 Industrial Road, Apt 118, Karaganda, Kazakhstan\nRoute: Shanghai, China -> Karaganda, Kazakhstan (rail)\nCargo: smartphones and accessories, 110 kg, declared value 7,800 USD\nShipment date: 2026-06-23\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-8479670",
+    "kind": "card",
+    "customer_id": "C058",
+    "tracking": "CS26-8479670",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8479670\nCustomer: Sole proprietor: Elena Petrov, Tax ID 836702410386\nContact phone: +7 905 344 25 90\nDelivery address: 96 Main Avenue, Apt 22, Samara, Russia\nRoute: Guangzhou, China -> Samara, Russia (rail)\nCargo: home appliances, 2,210 kg, declared value 19,300 USD\nShipment date: 2026-10-02\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1530497",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-1530497",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1530497\nCustomer: Sole proprietor: Anna Torres, Tax ID 766177115921\nContact phone: +79031020480\nDelivery address: 82 Garden Street, Apt 150, Yekaterinburg, Russia\nRoute: Yiwu, China -> Yekaterinburg, Russia (road)\nCargo: sports equipment, 210 kg, declared value 2,100 USD\nShipment date: 2026-06-26\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-6373495",
+    "kind": "card",
+    "customer_id": "C047",
+    "tracking": "CS26-6373495",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6373495\nCustomer: Customer company: Pacific Retail Group, Tax ID 604661839826, contact person: Amy Lewis\nContact phone: +79245443037\nDelivery address: 39 Park Lane, Suite 69, Vladivostok, Russia\nRoute: Qingdao, China -> Vladivostok, Russia (road)\nCargo: power tools, 940 kg, declared value 16,700 USD\nShipment date: 2026-07-27\nStatus: delivered on time"
+  },
+  {
+    "id": "T1716",
+    "kind": "ticket",
+    "customer_id": "C022",
+    "tracking": "CS26-5455706",
+    "text": "Support ticket 1716, 2026-09-07\nCustomer: This is Anna Torres from the customer's business. We sell sports equipment in Yekaterinburg, Russia. Could you check tracking number CS26-5455706? The shipment contains sports equipment, weighs 860 kg and was sent on 2026-08-17 from Yiwu, China.\nSupport: Shipment CS26-5455706 is delayed because invoice weight does not match the measured weight. The estimated delay is 15 days. Contact phone: +79031020480."
+  },
+  {
+    "id": "K-CS26-8821696",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-8821696",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8821696\nCustomer: Sole proprietor: Alina Wright, Tax ID 941013721510\nContact phone: 8-905-976-97-72\nDelivery address: 119 Central Avenue, Apt 147, Novosibirsk, Russia\nRoute: Shanghai, China -> Novosibirsk, Russia (rail)\nCargo: cosmetics, 370 kg, declared value 16,200 USD\nShipment date: 2026-07-26\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1340",
+    "kind": "ticket",
+    "customer_id": "C012",
+    "tracking": "CS26-4049282",
+    "text": "Support ticket 1340, 2026-05-10\nCustomer: Hello, my name is Christopher Omarov. I run a wholesale business in Almaty, Kazakhstan. Shipment CS26-4049282 from Qingdao, China to Almaty, Kazakhstan (road) contains LED lighting, 360 kg. It was sent on 2026-04-23 and has not arrived. Please contact me at +7 778 450 29 29 or christopher.omarov64@logistics.test.\nSupport: We checked shipment CS26-4049282. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 10 days."
+  },
+  {
+    "id": "K-CS26-5442241",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-5442241",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5442241\nCustomer: Sole proprietor: Maria Nelson, Tax ID 560494519832\nContact phone: +7 (905) 689-22-25\nDelivery address: 109 River Road, Apt 28, Tyumen, Russia\nRoute: Ningbo, China -> Tyumen, Russia (road)\nCargo: LED lighting, 410 kg, declared value 9,800 USD\nShipment date: 2026-01-05\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7713146",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-7713146",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7713146\nCustomer: Customer company: Prime Cargo Buyers, Tax ID 330923271937, contact person: Thomas Kassymov\nContact phone: +79030520596\nDelivery address: 48 Warehouse Lane, Suite 43, Novosibirsk, Russia\nRoute: Ningbo, China -> Novosibirsk, Russia (road)\nCargo: home appliances, 2,420 kg, declared value 23,600 USD\nShipment date: 2026-09-21\nStatus: delayed 15 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-5569946",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-5569946",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5569946\nCustomer: Sole proprietor: Mark Johnson, Tax ID 753396360576\nContact phone: +7 914 632 85 34\nDelivery address: 5 Main Avenue, Apt 33, Vladivostok, Russia\nRoute: Guangzhou, China -> Vladivostok, Russia (road)\nCargo: sports equipment, 1,180 kg, declared value 11,800 USD\nShipment date: 2026-09-15\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5174467",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-5174467",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5174467\nCustomer: Sole proprietor: Rebecca Adams, Tax ID 139837354033\nContact phone: 8-924-066-34-97\nDelivery address: 97 North Avenue, Apt 123, Yekaterinburg, Russia\nRoute: Qingdao, China -> Yekaterinburg, Russia (rail)\nCargo: clothing, 700 kg, declared value 16,300 USD\nShipment date: 2026-08-04\nStatus: delivered on time"
+  },
+  {
+    "id": "T1474",
+    "kind": "ticket",
+    "customer_id": "C016",
+    "tracking": "CS26-1970754",
+    "text": "Support ticket 1474, 2026-06-06\nCustomer: I am contacting you about shipment CS26-1970754. My name is Anthony Mitchell; our business is smartphones and accessories. The route is Shanghai, China -> Kazan, Russia. The cargo is smartphones and accessories, 60 kg, declared value 6,300 USD. My phone number is 8-950-921-43-76.\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-5534221",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-5534221",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5534221\nCustomer: Sole proprietor: Rebecca Adams, Tax ID 139837354033\nContact phone: +7 (924) 066-34-97\nDelivery address: 97 North Avenue, Apt 123, Yekaterinburg, Russia\nRoute: Qingdao, China -> Yekaterinburg, Russia (rail)\nCargo: clothing, 770 kg, declared value 17,300 USD\nShipment date: 2026-08-18\nStatus: delayed 8 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-5294819",
+    "kind": "card",
+    "customer_id": "C030",
+    "tracking": "CS26-5294819",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5294819\nCustomer: Customer company: Aral Trade House, Tax ID 153195205852, contact person: Laura Anderson\nContact phone: +79035991041\nDelivery address: 62 North Avenue, Suite 162, Voronezh, Russia\nRoute: Qingdao, China -> Voronezh, Russia (air)\nCargo: automotive spare parts, 2,730 kg, declared value 34,900 USD\nShipment date: 2026-09-16\nStatus: delayed 6 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-3882808",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-3882808",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3882808\nCustomer: Sole proprietor: Samantha Lee, Tax ID 252287280801\nContact phone: +7 999 773 14 27\nDelivery address: 1 Warehouse Lane, Apt 106, Yekaterinburg, Russia\nRoute: Ningbo, China -> Yekaterinburg, Russia (rail)\nCargo: automotive spare parts, 870 kg, declared value 7,100 USD\nShipment date: 2026-09-15\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-6296605",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-6296605",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6296605\nCustomer: Customer company: Prime Cargo Buyers, Tax ID 330923271937, contact person: Thomas Kassymov\nContact phone: +7 (903) 052-05-96\nDelivery address: 48 Warehouse Lane, Suite 43, Novosibirsk, Russia\nRoute: Shenzhen, China -> Novosibirsk, Russia (rail)\nCargo: home appliances, 1,210 kg, declared value 10,600 USD\nShipment date: 2026-04-04\nStatus: delayed 13 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1843",
+    "kind": "ticket",
+    "customer_id": "C027",
+    "tracking": "CS26-7103580",
+    "text": "Support ticket 1843, 2026-03-21\nCustomer: Hello, my name is Emily Campbell. I run a wholesale business in Krasnoyarsk, Russia. Shipment CS26-7103580 from Shanghai, China to Krasnoyarsk, Russia (road) contains sports equipment, 120 kg. It was sent on 2026-03-07 and has not arrived. Please contact me at +7 (924) 252-28-45 or emily.campbell49@logistics.test.\nSupport: We checked shipment CS26-7103580. The current issue is: shipment was selected for customs inspection. Estimated delay: 6 days."
+  },
+  {
+    "id": "T2207",
+    "kind": "ticket",
+    "customer_id": "C042",
+    "tracking": "CS26-2421820",
+    "text": "Support ticket 2207, 2026-07-26\nCustomer: I am contacting you about shipment CS26-2421820. My name is Alice Clark; our business is automotive spare parts. The route is Shanghai, China -> Moscow, Russia. The cargo is automotive spare parts, 390 kg, declared value 5,800 USD. My phone number is +7 (903) 410-59-57.\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-7339571",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-7339571",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7339571\nCustomer: Sole proprietor: Natalie Bekturov, Tax ID 706537947383\nContact phone: 8-924-277-72-86\nDelivery address: 107 Victory Avenue, Apt 50, Novosibirsk, Russia\nRoute: Shanghai, China -> Novosibirsk, Russia (rail)\nCargo: LED lighting, 190 kg, declared value 5,200 USD\nShipment date: 2026-06-01\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2383",
+    "kind": "ticket",
+    "customer_id": "C046",
+    "tracking": "CS26-3827527",
+    "text": "Support ticket 2383, 2026-11-01\nCustomer: This is Megan Popov from the customer's business. We sell power tools in Shymkent, Kazakhstan. Could you check tracking number CS26-3827527? The shipment contains power tools, weighs 1,060 kg and was sent on 2026-10-22 from Ningbo, China.\nSupport: Shipment CS26-3827527 is delayed because shipment is waiting in a border crossing queue. The estimated delay is 7 days. Contact phone: +7 (775) 234-79-81."
+  },
+  {
+    "id": "K-CS26-7132912",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-7132912",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7132912\nCustomer: Sole proprietor: Leah Volkov, Tax ID 579050723688\nContact phone: +7 (705) 313-89-93\nDelivery address: 88 Oak Street, Apt 126, Almaty, Kazakhstan\nRoute: Yiwu, China -> Almaty, Kazakhstan (rail)\nCargo: cosmetics, 180 kg, declared value 5,200 USD\nShipment date: 2026-01-15\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2670",
+    "kind": "ticket",
+    "customer_id": "C054",
+    "tracking": "CS26-9450458",
+    "text": "Support ticket 2670, 2026-07-05\nCustomer: I am contacting you about shipment CS26-9450458. My name is Lena Carter; our business is smartphones and accessories. The route is Qingdao, China -> Shymkent, Kazakhstan. The cargo is smartphones and accessories, 220 kg, declared value 16,400 USD. My phone number is +7 775 221 75 31.\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "T1906",
+    "kind": "ticket",
+    "customer_id": "C029",
+    "tracking": "CS26-8993490",
+    "text": "Support ticket 1906, 2026-03-23\nCustomer: This is Grace Smith from the customer's business. We sell clothing in Karaganda, Kazakhstan. Could you check tracking number CS26-8993490? The shipment contains clothing, weighs 700 kg and was sent on 2026-03-10 from Ningbo, China.\nSupport: Shipment CS26-8993490 is delayed because shipment is waiting in a border crossing queue. The estimated delay is 8 days. Contact phone: 8-705-064-26-20."
+  },
+  {
+    "id": "K-CS26-5075395",
+    "kind": "card",
+    "customer_id": "C005",
+    "tracking": "CS26-5075395",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5075395\nCustomer: Customer company: Everest Trading, Tax ID 534624751079, contact person: James King\nContact phone: +77473426900\nDelivery address: 69 Green Street, Suite 55, Astana, Kazakhstan\nRoute: Shenzhen, China -> Astana, Kazakhstan (road)\nCargo: sports equipment, 1,130 kg, declared value 13,400 USD\nShipment date: 2026-01-22\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-3546989",
+    "kind": "card",
+    "customer_id": "C045",
+    "tracking": "CS26-3546989",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3546989\nCustomer: Sole proprietor: Clara Walker, Tax ID 666870021765\nContact phone: +7 701 156 86 78\nDelivery address: 68 Victory Avenue, Apt 236, Karaganda, Kazakhstan\nRoute: Shenzhen, China -> Karaganda, Kazakhstan (air)\nCargo: children's toys, 770 kg, declared value 6,400 USD\nShipment date: 2026-01-03\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1889",
+    "kind": "ticket",
+    "customer_id": "C028",
+    "tracking": "CS26-8655523",
+    "text": "Support ticket 1889, 2026-03-18\nCustomer: Hello, my name is Natalie Bekturov. I run a wholesale business in Novosibirsk, Russia. Shipment CS26-8655523 from Ningbo, China to Novosibirsk, Russia (road) contains LED lighting, 230 kg. It was sent on 2026-03-09 and has not arrived. Please contact me at +7 (924) 277-72-86 or natalie.bekturov40@customer.test.\nSupport: We checked shipment CS26-8655523. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 5 days."
+  },
+  {
+    "id": "K-CS26-0447065",
+    "kind": "card",
+    "customer_id": "C036",
+    "tracking": "CS26-0447065",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0447065\nCustomer: Sole proprietor: Lily Khan, Tax ID 259526949588\nContact phone: +7 778 864 87 51\nDelivery address: 73 North Avenue, Apt 77, Almaty, Kazakhstan\nRoute: Yiwu, China -> Almaty, Kazakhstan (road)\nCargo: power tools, 770 kg, declared value 18,900 USD\nShipment date: 2026-10-19\nStatus: delayed 12 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1770",
+    "kind": "ticket",
+    "customer_id": "C024",
+    "tracking": "CS26-7225192",
+    "text": "Support ticket 1770, 2026-05-10\nCustomer: I am contacting you about shipment CS26-7225192. My name is Emma Young; our business is home appliances. The route is Qingdao, China -> Karaganda, Kazakhstan. The cargo is home appliances, 2,140 kg, declared value 28,500 USD. My phone number is +7 775 814 80 51.\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "K-CS26-7446596",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-7446596",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7446596\nCustomer: Sole proprietor: Leah Volkov, Tax ID 579050723688\nContact phone: +7 (705) 313-89-93\nDelivery address: 88 Oak Street, Apt 126, Almaty, Kazakhstan\nRoute: Guangzhou, China -> Almaty, Kazakhstan (rail)\nCargo: cosmetics, 80 kg, declared value 3,000 USD\nShipment date: 2026-04-10\nStatus: delayed 11 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2350",
+    "kind": "ticket",
+    "customer_id": "C045",
+    "tracking": "CS26-2419132",
+    "text": "Support ticket 2350, 2026-05-22\nCustomer: Hello, my name is Clara Walker. I run a wholesale business in Karaganda, Kazakhstan. Shipment CS26-2419132 from Ningbo, China to Karaganda, Kazakhstan (road) contains children's toys, 550 kg. It was sent on 2026-05-06 and has not arrived. Please contact me at +7 701 156 86 78 or clara.walker73@example.com.\nSupport: We checked shipment CS26-2419132. The current issue is: invoice weight does not match the measured weight. Estimated delay: 9 days."
+  },
+  {
+    "id": "K-CS26-8833734",
+    "kind": "card",
+    "customer_id": "C027",
+    "tracking": "CS26-8833734",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8833734\nCustomer: Customer company: Atlas Distribution, Tax ID 519254629148, contact person: Emily Campbell\nContact phone: +7 924 252 28 45\nDelivery address: 17 Sunrise Street, Suite 172, Krasnoyarsk, Russia\nRoute: Guangzhou, China -> Krasnoyarsk, Russia (rail)\nCargo: sports equipment, 530 kg, declared value 7,400 USD\nShipment date: 2026-10-05\nStatus: delayed 5 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1996",
+    "kind": "ticket",
+    "customer_id": "C033",
+    "tracking": "CS26-8950276",
+    "text": "Support ticket 1996, 2026-10-28\nCustomer: I am contacting you about shipment CS26-8950276. My name is Elizabeth Sanchez; our business is children's toys. The route is Ningbo, China -> Almaty, Kazakhstan. The cargo is children's toys, 260 kg, declared value 2,400 USD. My phone number is +7 775 964 52 30.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "T1234",
+    "kind": "ticket",
+    "customer_id": "C009",
+    "tracking": "CS26-4348512",
+    "text": "Support ticket 1234, 2026-09-28\nCustomer: This is Richard Kuznetsov from Golden Gate Imports. We sell home appliances in Krasnoyarsk, Russia. Could you check tracking number CS26-4348512? The shipment contains home appliances, weighs 1,610 kg and was sent on 2026-09-16 from Shenzhen, China.\nSupport: Shipment CS26-4348512 is delayed because invoice weight does not match the measured weight. The estimated delay is 10 days. Contact phone: 8-903-178-82-38."
+  },
+  {
+    "id": "K-CS26-8235577",
+    "kind": "card",
+    "customer_id": "C013",
+    "tracking": "CS26-8235577",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8235577\nCustomer: Customer company: Caspian Goods, Tax ID 182337498941, contact person: Andrew Aliyev\nContact phone: +79265294016\nDelivery address: 47 River Road, Suite 46, Yekaterinburg, Russia\nRoute: Guangzhou, China -> Yekaterinburg, Russia (rail)\nCargo: furniture, 360 kg, declared value 2,100 USD\nShipment date: 2026-08-16\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1970754",
+    "kind": "card",
+    "customer_id": "C016",
+    "tracking": "CS26-1970754",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1970754\nCustomer: Customer company: Eastern Link, Tax ID 247710932480, contact person: Anthony Mitchell\nContact phone: 8-950-921-43-76\nDelivery address: 29 Green Street, Suite 216, Kazan, Russia\nRoute: Shanghai, China -> Kazan, Russia (road)\nCargo: smartphones and accessories, 60 kg, declared value 6,300 USD\nShipment date: 2026-05-17\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-5851946",
+    "kind": "card",
+    "customer_id": "C037",
+    "tracking": "CS26-5851946",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5851946\nCustomer: Sole proprietor: Helen Evans, Tax ID 636897028385\nContact phone: 8-983-254-05-94\nDelivery address: 49 Lake Road, Apt 81, Novosibirsk, Russia\nRoute: Shanghai, China -> Novosibirsk, Russia (road)\nCargo: automotive spare parts, 1,500 kg, declared value 17,200 USD\nShipment date: 2026-10-22\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1417",
+    "kind": "ticket",
+    "customer_id": "C014",
+    "tracking": "CS26-9895027",
+    "text": "Support ticket 1417, 2026-09-19\nCustomer: This is Matthew Bekov from Steppe Market Ltd. We sell furniture in Shymkent, Kazakhstan. Could you check tracking number CS26-9895027? The shipment contains furniture, weighs 1,310 kg and was sent on 2026-09-08 from Shenzhen, China.\nSupport: Shipment CS26-9895027 is delayed because packaging was damaged during handling. The estimated delay is 5 days. Contact phone: +7 (778) 509-75-14."
+  },
+  {
+    "id": "K-CS26-4609384",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-4609384",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4609384\nCustomer: Sole proprietor: Samantha Lee, Tax ID 252287280801\nContact phone: +7 (999) 773-14-27\nDelivery address: 1 Warehouse Lane, Apt 106, Yekaterinburg, Russia\nRoute: Guangzhou, China -> Yekaterinburg, Russia (road)\nCargo: automotive spare parts, 1,560 kg, declared value 12,800 USD\nShipment date: 2026-07-26\nStatus: delivered on time"
+  },
+  {
+    "id": "T2631",
+    "kind": "ticket",
+    "customer_id": "C054",
+    "tracking": "CS26-3446807",
+    "text": "Support ticket 2631, 2026-07-30\nCustomer: Hello, my name is Lena Carter. I run a wholesale business in Shymkent, Kazakhstan. Shipment CS26-3446807 from Guangzhou, China to Shymkent, Kazakhstan (road) contains smartphones and accessories, 180 kg. It was sent on 2026-07-10 and has not arrived. Please contact me at +7 (775) 221-75-31 or lena.carter97@mail.test.\nSupport: We checked shipment CS26-3446807. The current issue is: packaging was damaged during handling. Estimated delay: 10 days."
+  },
+  {
+    "id": "K-CS26-9460859",
+    "kind": "card",
+    "customer_id": "C040",
+    "tracking": "CS26-9460859",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9460859\nCustomer: Sole proprietor: Kate Robinson, Tax ID 687833918785\nContact phone: +7 778 626 83 84\nDelivery address: 107 Market Street, Apt 141, Almaty, Kazakhstan\nRoute: Shenzhen, China -> Almaty, Kazakhstan (rail)\nCargo: sports equipment, 690 kg, declared value 8,300 USD\nShipment date: 2026-05-24\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-9103209",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-9103209",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9103209\nCustomer: Sole proprietor: Joshua Baker, Tax ID 877190659401\nContact phone: 8-950-839-65-29\nDelivery address: 87 Warehouse Lane, Apt 211, Yekaterinburg, Russia\nRoute: Qingdao, China -> Yekaterinburg, Russia (rail)\nCargo: furniture, 570 kg, declared value 2,200 USD\nShipment date: 2026-06-20\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-7096887",
+    "kind": "card",
+    "customer_id": "C004",
+    "tracking": "CS26-7096887",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7096887\nCustomer: Sole proprietor: David Green, Tax ID 132677360260\nContact phone: +7 914 024 75 95\nDelivery address: 101 Victory Avenue, Apt 201, Moscow, Russia\nRoute: Ningbo, China -> Moscow, Russia (road)\nCargo: power tools, 1,340 kg, declared value 18,800 USD\nShipment date: 2026-05-07\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1947320",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-1947320",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1947320\nCustomer: Sole proprietor: Eva Sadykov, Tax ID 101438889937\nContact phone: +77717221845\nDelivery address: 99 Main Avenue, Apt 174, Karaganda, Kazakhstan\nRoute: Ningbo, China -> Karaganda, Kazakhstan (road)\nCargo: home appliances, 920 kg, declared value 10,600 USD\nShipment date: 2026-06-15\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-0514340",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-0514340",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0514340\nCustomer: Sole proprietor: Maria Nelson, Tax ID 560494519832\nContact phone: 8-905-689-22-25\nDelivery address: 109 River Road, Apt 28, Tyumen, Russia\nRoute: Shenzhen, China -> Tyumen, Russia (rail)\nCargo: LED lighting, 380 kg, declared value 6,900 USD\nShipment date: 2026-07-15\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1737",
+    "kind": "ticket",
+    "customer_id": "C023",
+    "tracking": "CS26-0514340",
+    "text": "Support ticket 1737, 2026-07-30\nCustomer: I am contacting you about shipment CS26-0514340. My name is Maria Nelson; our business is LED lighting. The route is Shenzhen, China -> Tyumen, Russia. The cargo is LED lighting, 380 kg, declared value 6,900 USD. My phone number is 8-905-689-22-25.\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-4195951",
+    "kind": "card",
+    "customer_id": "C018",
+    "tracking": "CS26-4195951",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4195951\nCustomer: Customer company: Orion Wholesale, Tax ID 623869222196, contact person: Steven Zhaksylykov\nContact phone: +7 (960) 628-87-89\nDelivery address: 117 Main Avenue, Suite 150, Vladivostok, Russia\nRoute: Guangzhou, China -> Vladivostok, Russia (rail)\nCargo: automotive spare parts, 1,640 kg, declared value 17,000 USD\nShipment date: 2026-07-28\nStatus: delayed 9 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8580255",
+    "kind": "card",
+    "customer_id": "C007",
+    "tracking": "CS26-8580255",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8580255\nCustomer: Sole proprietor: John Moore, Tax ID 216073375433\nContact phone: +7 926 447 62 57\nDelivery address: 43 Oak Street, Apt 72, Barnaul, Russia\nRoute: Yiwu, China -> Barnaul, Russia (rail)\nCargo: smartphones and accessories, 300 kg, declared value 33,600 USD\nShipment date: 2026-05-02\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-7575834",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-7575834",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7575834\nCustomer: Sole proprietor: Anna Torres, Tax ID 766177115921\nContact phone: +7 (903) 102-04-80\nDelivery address: 82 Garden Street, Apt 150, Yekaterinburg, Russia\nRoute: Yiwu, China -> Yekaterinburg, Russia (road)\nCargo: sports equipment, 620 kg, declared value 5,600 USD\nShipment date: 2026-08-13\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1993318",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-1993318",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1993318\nCustomer: Sole proprietor: Chloe Wilson, Tax ID 774701687339\nContact phone: 8-999-863-56-49\nDelivery address: 37 Market Street, Apt 127, Vladivostok, Russia\nRoute: Guangzhou, China -> Vladivostok, Russia (sea)\nCargo: home appliances, 690 kg, declared value 8,200 USD\nShipment date: 2026-06-18\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-6264956",
+    "kind": "card",
+    "customer_id": "C002",
+    "tracking": "CS26-6264956",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6264956\nCustomer: Sole proprietor: Daniel Brown, Tax ID 148932528809\nContact phone: +7 916 851 74 85\nDelivery address: 15 Market Street, Apt 238, Yekaterinburg, Russia\nRoute: Yiwu, China -> Yekaterinburg, Russia (rail)\nCargo: LED lighting, 380 kg, declared value 8,300 USD\nShipment date: 2026-04-08\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1723",
+    "kind": "ticket",
+    "customer_id": "C022",
+    "tracking": "CS26-7575834",
+    "text": "Support ticket 1723, 2026-08-26\nCustomer: This is Anna Torres from the customer's business. We sell sports equipment in Yekaterinburg, Russia. Could you check tracking number CS26-7575834? The shipment contains sports equipment, weighs 620 kg and was sent on 2026-08-13 from Yiwu, China.\nSupport: Shipment CS26-7575834 is delayed because shipment is waiting in a border crossing queue. The estimated delay is 8 days. Contact phone: +7 903 102 04 80."
+  },
+  {
+    "id": "K-CS26-4107776",
+    "kind": "card",
+    "customer_id": "C008",
+    "tracking": "CS26-4107776",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4107776\nCustomer: Sole proprietor: William Thomas, Tax ID 846564823662\nContact phone: 8-702-503-85-71\nDelivery address: 71 Oak Street, Apt 214, Astana, Kazakhstan\nRoute: Shanghai, China -> Astana, Kazakhstan (air)\nCargo: children's toys, 140 kg, declared value 1,100 USD\nShipment date: 2026-10-07\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-8961107",
+    "kind": "card",
+    "customer_id": "C010",
+    "tracking": "CS26-8961107",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8961107\nCustomer: Sole proprietor: Joseph Jones, Tax ID 688937346706\nContact phone: 8-747-654-28-90\nDelivery address: 22 North Avenue, Apt 216, Almaty, Kazakhstan\nRoute: Guangzhou, China -> Almaty, Kazakhstan (rail)\nCargo: power tools, 1,100 kg, declared value 21,700 USD\nShipment date: 2026-01-03\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-6166651",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-6166651",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6166651\nCustomer: Sole proprietor: Maria Nelson, Tax ID 560494519832\nContact phone: 8-905-689-22-25\nDelivery address: 109 River Road, Apt 28, Tyumen, Russia\nRoute: Ningbo, China -> Tyumen, Russia (rail)\nCargo: LED lighting, 220 kg, declared value 5,200 USD\nShipment date: 2026-07-28\nStatus: delayed 12 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-9895027",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-9895027",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9895027\nCustomer: Customer company: Steppe Market Ltd, Tax ID 131869993867, contact person: Matthew Bekov\nContact phone: 8-778-509-75-14\nDelivery address: 76 Sunrise Street, Suite 110, Shymkent, Kazakhstan\nRoute: Shenzhen, China -> Shymkent, Kazakhstan (road)\nCargo: furniture, 1,310 kg, declared value 6,700 USD\nShipment date: 2026-09-08\nStatus: delayed 5 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-1795437",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-1795437",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1795437\nCustomer: Sole proprietor: Samantha Lee, Tax ID 252287280801\nContact phone: +7 (999) 773-14-27\nDelivery address: 1 Warehouse Lane, Apt 106, Yekaterinburg, Russia\nRoute: Shenzhen, China -> Yekaterinburg, Russia (air)\nCargo: automotive spare parts, 2,780 kg, declared value 27,200 USD\nShipment date: 2026-04-20\nStatus: delayed 7 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-4841933",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-4841933",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4841933\nCustomer: Sole proprietor: Chloe Wilson, Tax ID 774701687339\nContact phone: +79998635649\nDelivery address: 37 Market Street, Apt 127, Vladivostok, Russia\nRoute: Ningbo, China -> Vladivostok, Russia (sea)\nCargo: home appliances, 2,780 kg, declared value 34,800 USD\nShipment date: 2026-09-09\nStatus: delivered on time"
+  },
+  {
+    "id": "T1054",
+    "kind": "ticket",
+    "customer_id": "C002",
+    "tracking": "CS26-3553384",
+    "text": "Support ticket 1054, 2026-05-08\nCustomer: I am contacting you about shipment CS26-3553384. My name is Daniel Brown; our business is LED lighting. The route is Qingdao, China -> Yekaterinburg, Russia. The cargo is LED lighting, 530 kg, declared value 13,800 USD. My phone number is +79168517485.\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-4893511",
+    "kind": "card",
+    "customer_id": "C058",
+    "tracking": "CS26-4893511",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4893511\nCustomer: Sole proprietor: Elena Petrov, Tax ID 836702410386\nContact phone: +7 905 344 25 90\nDelivery address: 96 Main Avenue, Apt 22, Samara, Russia\nRoute: Shenzhen, China -> Samara, Russia (rail)\nCargo: home appliances, 1,810 kg, declared value 31,200 USD\nShipment date: 2026-07-23\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-0128967",
+    "kind": "card",
+    "customer_id": "C024",
+    "tracking": "CS26-0128967",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0128967\nCustomer: Customer company: Eastline Partners, Tax ID 976438156149, contact person: Emma Young\nContact phone: +77758148051\nDelivery address: 29 Market Street, Suite 102, Karaganda, Kazakhstan\nRoute: Yiwu, China -> Karaganda, Kazakhstan (rail)\nCargo: home appliances, 1,280 kg, declared value 20,100 USD\nShipment date: 2026-05-10\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-2777050",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-2777050",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2777050\nCustomer: Customer company: Meridian Retail, Tax ID 901751863637, contact person: Irene Ivanov\nContact phone: +7 (999) 549-10-02\nDelivery address: 37 Sunrise Street, Suite 87, Barnaul, Russia\nRoute: Qingdao, China -> Barnaul, Russia (rail)\nCargo: sports equipment, 900 kg, declared value 7,900 USD\nShipment date: 2026-04-14\nStatus: delayed 4 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-3339637",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-3339637",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3339637\nCustomer: Sole proprietor: Chloe Wilson, Tax ID 774701687339\nContact phone: +7 (999) 863-56-49\nDelivery address: 37 Market Street, Apt 127, Vladivostok, Russia\nRoute: Shenzhen, China -> Vladivostok, Russia (rail)\nCargo: home appliances, 2,250 kg, declared value 29,300 USD\nShipment date: 2026-01-02\nStatus: delayed 15 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1657",
+    "kind": "ticket",
+    "customer_id": "C021",
+    "tracking": "CS26-3475523",
+    "text": "Support ticket 1657, 2026-07-06\nCustomer: I am contacting you about shipment CS26-3475523. My name is Sarah Phillips; our business is smartphones and accessories. The route is Ningbo, China -> Moscow, Russia. The cargo is smartphones and accessories, 280 kg, declared value 38,700 USD. My phone number is +7 914 601 75 48.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "T1393",
+    "kind": "ticket",
+    "customer_id": "C013",
+    "tracking": "CS26-8961299",
+    "text": "Support ticket 1393, 2026-10-03\nCustomer: Hello, my name is Andrew Aliyev. I run a wholesale business in Yekaterinburg, Russia. Shipment CS26-8961299 from Guangzhou, China to Yekaterinburg, Russia (rail) contains furniture, 530 kg. It was sent on 2026-09-10 and has not arrived. Please contact me at 8-926-529-40-16 or andrew.aliyev25@logistics.test.\nSupport: We checked shipment CS26-8961299. The current issue is: packaging was damaged during handling. Estimated delay: 13 days."
+  },
+  {
+    "id": "T2283",
+    "kind": "ticket",
+    "customer_id": "C044",
+    "tracking": "CS26-3882808",
+    "text": "Support ticket 2283, 2026-10-03\nCustomer: This is Samantha Lee from the customer's business. We sell automotive spare parts in Yekaterinburg, Russia. Could you check tracking number CS26-3882808? The shipment contains automotive spare parts, weighs 870 kg and was sent on 2026-09-15 from Ningbo, China.\nSupport: Shipment CS26-3882808 is delayed because shipment is waiting in a border crossing queue. The estimated delay is 13 days. Contact phone: +7 999 773 14 27."
+  },
+  {
+    "id": "K-CS26-3346315",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-3346315",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3346315\nCustomer: Sole proprietor: Diana Davis, Tax ID 484219933083\nContact phone: +7 926 903 58 38\nDelivery address: 13 Market Street, Apt 106, Yekaterinburg, Russia\nRoute: Ningbo, China -> Yekaterinburg, Russia (road)\nCargo: LED lighting, 230 kg, declared value 4,600 USD\nShipment date: 2026-01-25\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-3800761",
+    "kind": "card",
+    "customer_id": "C027",
+    "tracking": "CS26-3800761",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3800761\nCustomer: Customer company: Atlas Distribution, Tax ID 519254629148, contact person: Emily Campbell\nContact phone: +79242522845\nDelivery address: 17 Sunrise Street, Suite 172, Krasnoyarsk, Russia\nRoute: Qingdao, China -> Krasnoyarsk, Russia (air)\nCargo: sports equipment, 290 kg, declared value 1,900 USD\nShipment date: 2026-02-17\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-4695180",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-4695180",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4695180\nCustomer: Sole proprietor: Alina Wright, Tax ID 941013721510\nContact phone: +7 905 976 97 72\nDelivery address: 119 Central Avenue, Apt 147, Novosibirsk, Russia\nRoute: Shenzhen, China -> Novosibirsk, Russia (rail)\nCargo: cosmetics, 120 kg, declared value 2,500 USD\nShipment date: 2026-10-20\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6849452",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-6849452",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6849452\nCustomer: Sole proprietor: Alice Clark, Tax ID 067383028439\nContact phone: +7 (903) 410-59-57\nDelivery address: 39 River Road, Apt 225, Moscow, Russia\nRoute: Guangzhou, China -> Moscow, Russia (rail)\nCargo: automotive spare parts, 2,020 kg, declared value 20,600 USD\nShipment date: 2026-09-16\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-5905327",
+    "kind": "card",
+    "customer_id": "C050",
+    "tracking": "CS26-5905327",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5905327\nCustomer: Sole proprietor: Martha Akhmetov, Tax ID 796603341918\nContact phone: +7 701 331 05 54\nDelivery address: 26 Industrial Road, Apt 118, Karaganda, Kazakhstan\nRoute: Qingdao, China -> Karaganda, Kazakhstan (road)\nCargo: smartphones and accessories, 210 kg, declared value 15,900 USD\nShipment date: 2026-05-20\nStatus: delayed 5 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1031",
+    "kind": "ticket",
+    "customer_id": "C001",
+    "tracking": "CS26-4476583",
+    "text": "Support ticket 1031, 2026-07-26\nCustomer: Hello, my name is Alex Jackson. I run a wholesale business in Samara, Russia. Shipment CS26-4476583 from Qingdao, China to Samara, Russia (road) contains sports equipment, 530 kg. It was sent on 2026-07-06 and has not arrived. Please contact me at +7 (926) 053-85-52 or alex.jackson34@mail.test.\nSupport: We checked shipment CS26-4476583. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 14 days."
+  },
+  {
+    "id": "K-CS26-7344365",
+    "kind": "card",
+    "customer_id": "C026",
+    "tracking": "CS26-7344365",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7344365\nCustomer: Sole proprietor: Sofia Iskakov, Tax ID 147700541199\nContact phone: +79608511700\nDelivery address: 75 Main Avenue, Apt 142, Khabarovsk, Russia\nRoute: Shenzhen, China -> Khabarovsk, Russia (air)\nCargo: children's toys, 720 kg, declared value 6,200 USD\nShipment date: 2026-03-12\nStatus: delayed 9 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2419132",
+    "kind": "card",
+    "customer_id": "C045",
+    "tracking": "CS26-2419132",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2419132\nCustomer: Sole proprietor: Clara Walker, Tax ID 666870021765\nContact phone: 8-701-156-86-78\nDelivery address: 68 Victory Avenue, Apt 236, Karaganda, Kazakhstan\nRoute: Ningbo, China -> Karaganda, Kazakhstan (road)\nCargo: children's toys, 550 kg, declared value 6,300 USD\nShipment date: 2026-05-06\nStatus: delayed 9 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-7167236",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-7167236",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7167236\nCustomer: Sole proprietor: Alice Clark, Tax ID 067383028439\nContact phone: +7 903 410 59 57\nDelivery address: 39 River Road, Apt 225, Moscow, Russia\nRoute: Qingdao, China -> Moscow, Russia (road)\nCargo: automotive spare parts, 340 kg, declared value 6,700 USD\nShipment date: 2026-07-26\nStatus: delayed 9 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8106820",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-8106820",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8106820\nCustomer: Sole proprietor: Samantha Lee, Tax ID 252287280801\nContact phone: 8-999-773-14-27\nDelivery address: 1 Warehouse Lane, Apt 106, Yekaterinburg, Russia\nRoute: Ningbo, China -> Yekaterinburg, Russia (road)\nCargo: automotive spare parts, 180 kg, declared value 1,500 USD\nShipment date: 2026-09-14\nStatus: delayed 14 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7852574",
+    "kind": "card",
+    "customer_id": "C001",
+    "tracking": "CS26-7852574",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7852574\nCustomer: Sole proprietor: Alex Jackson, Tax ID 564139537672\nContact phone: +79260538552\nDelivery address: 96 River Road, Apt 144, Samara, Russia\nRoute: Qingdao, China -> Samara, Russia (road)\nCargo: sports equipment, 800 kg, declared value 11,000 USD\nShipment date: 2026-01-22\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-4382463",
+    "kind": "card",
+    "customer_id": "C007",
+    "tracking": "CS26-4382463",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4382463\nCustomer: Sole proprietor: John Moore, Tax ID 216073375433\nContact phone: +7 926 447 62 57\nDelivery address: 43 Oak Street, Apt 72, Barnaul, Russia\nRoute: Shenzhen, China -> Barnaul, Russia (rail)\nCargo: smartphones and accessories, 100 kg, declared value 6,300 USD\nShipment date: 2026-10-14\nStatus: delayed 9 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-2421820",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-2421820",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2421820\nCustomer: Sole proprietor: Alice Clark, Tax ID 067383028439\nContact phone: +79034105957\nDelivery address: 39 River Road, Apt 225, Moscow, Russia\nRoute: Shanghai, China -> Moscow, Russia (road)\nCargo: automotive spare parts, 390 kg, declared value 5,800 USD\nShipment date: 2026-07-18\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2574265",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-2574265",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2574265\nCustomer: Sole proprietor: Julia Sokolov, Tax ID 277584161692\nContact phone: +7 775 568 80 90\nDelivery address: 14 Industrial Road, Apt 21, Pavlodar, Kazakhstan\nRoute: Shenzhen, China -> Pavlodar, Kazakhstan (road)\nCargo: LED lighting, 280 kg, declared value 5,800 USD\nShipment date: 2026-02-19\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1639",
+    "kind": "ticket",
+    "customer_id": "C020",
+    "tracking": "CS26-2345069",
+    "text": "Support ticket 1639, 2026-08-12\nCustomer: I am contacting you about shipment CS26-2345069. My name is Kevin Parker; our business is cosmetics. The route is Ningbo, China -> Krasnoyarsk, Russia. The cargo is cosmetics, 50 kg, declared value 1,500 USD. My phone number is +79509807290.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-4035998",
+    "kind": "card",
+    "customer_id": "C029",
+    "tracking": "CS26-4035998",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4035998\nCustomer: Sole proprietor: Grace Smith, Tax ID 472779010432\nContact phone: +77050642620\nDelivery address: 100 Green Street, Apt 74, Karaganda, Kazakhstan\nRoute: Yiwu, China -> Karaganda, Kazakhstan (road)\nCargo: clothing, 280 kg, declared value 5,600 USD\nShipment date: 2026-02-17\nStatus: delivered on time"
+  },
+  {
+    "id": "P03",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: A customs inspection can add several days to a shipment. The operations team contacts the customer if additional documents are requested."
+  },
+  {
+    "id": "K-CS26-7159911",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-7159911",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7159911\nCustomer: Sole proprietor: Anna Torres, Tax ID 766177115921\nContact phone: 8-903-102-04-80\nDelivery address: 82 Garden Street, Apt 150, Yekaterinburg, Russia\nRoute: Yiwu, China -> Yekaterinburg, Russia (rail)\nCargo: sports equipment, 420 kg, declared value 3,900 USD\nShipment date: 2026-03-22\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-0018225",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-0018225",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-0018225\nCustomer: Customer company: Meridian Retail, Tax ID 901751863637, contact person: Irene Ivanov\nContact phone: +7 999 549 10 02\nDelivery address: 37 Sunrise Street, Suite 87, Barnaul, Russia\nRoute: Yiwu, China -> Barnaul, Russia (rail)\nCargo: sports equipment, 190 kg, declared value 1,400 USD\nShipment date: 2026-04-17\nStatus: delayed 3 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1328",
+    "kind": "ticket",
+    "customer_id": "C011",
+    "tracking": "CS26-1921542",
+    "text": "Support ticket 1328, 2026-03-07\nCustomer: Hello, my name is Thomas Kassymov. I run a wholesale business in Novosibirsk, Russia. Shipment CS26-1921542 from Shenzhen, China to Novosibirsk, Russia (road) contains home appliances, 1,030 kg. It was sent on 2026-02-19 and has not arrived. Please contact me at 8-903-052-05-96 or thomas.kassymov90@logistics.test.\nSupport: We checked shipment CS26-1921542. The current issue is: required conformity document is missing. Estimated delay: 12 days."
+  },
+  {
+    "id": "K-CS26-9340543",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-9340543",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9340543\nCustomer: Sole proprietor: Maria Nelson, Tax ID 560494519832\nContact phone: +79056892225\nDelivery address: 109 River Road, Apt 28, Tyumen, Russia\nRoute: Qingdao, China -> Tyumen, Russia (rail)\nCargo: LED lighting, 470 kg, declared value 12,900 USD\nShipment date: 2026-05-01\nStatus: delayed 15 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5941939",
+    "kind": "card",
+    "customer_id": "C024",
+    "tracking": "CS26-5941939",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5941939\nCustomer: Customer company: Eastline Partners, Tax ID 976438156149, contact person: Emma Young\nContact phone: +7 775 814 80 51\nDelivery address: 29 Market Street, Suite 102, Karaganda, Kazakhstan\nRoute: Ningbo, China -> Karaganda, Kazakhstan (rail)\nCargo: home appliances, 410 kg, declared value 5,100 USD\nShipment date: 2026-08-03\nStatus: delivered on time"
+  },
+  {
+    "id": "T2126",
+    "kind": "ticket",
+    "customer_id": "C038",
+    "tracking": "CS26-0628578",
+    "text": "Support ticket 2126, 2026-06-29\nCustomer: This is Diana Davis from the customer's business. We sell LED lighting in Yekaterinburg, Russia. Could you check tracking number CS26-0628578? The shipment contains LED lighting, weighs 410 kg and was sent on 2026-06-10 from Qingdao, China.\nSupport: Shipment CS26-0628578 is delayed because shipment is waiting in a border crossing queue. The estimated delay is 11 days. Contact phone: 8-926-903-58-38."
+  },
+  {
+    "id": "K-CS26-1651177",
+    "kind": "card",
+    "customer_id": "C003",
+    "tracking": "CS26-1651177",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1651177\nCustomer: Sole proprietor: Michael Hill, Tax ID 031051834738\nContact phone: +7 701 119 10 66\nDelivery address: 101 River Road, Apt 122, Almaty, Kazakhstan\nRoute: Ningbo, China -> Almaty, Kazakhstan (rail)\nCargo: cosmetics, 240 kg, declared value 10,600 USD\nShipment date: 2026-02-08\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-7609207",
+    "kind": "card",
+    "customer_id": "C034",
+    "tracking": "CS26-7609207",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7609207\nCustomer: Customer company: Vector Trade Group, Tax ID 010943969078, contact person: Mia Edwards\nContact phone: +77780691125\nDelivery address: 32 Main Avenue, Suite 207, Aktobe, Kazakhstan\nRoute: Shenzhen, China -> Aktobe, Kazakhstan (rail)\nCargo: cosmetics, 60 kg, declared value 1,500 USD\nShipment date: 2026-07-16\nStatus: delayed 12 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1921542",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-1921542",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1921542\nCustomer: Customer company: Prime Cargo Buyers, Tax ID 330923271937, contact person: Thomas Kassymov\nContact phone: +7 (903) 052-05-96\nDelivery address: 48 Warehouse Lane, Suite 43, Novosibirsk, Russia\nRoute: Shenzhen, China -> Novosibirsk, Russia (road)\nCargo: home appliances, 1,030 kg, declared value 18,200 USD\nShipment date: 2026-02-19\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-6536772",
+    "kind": "card",
+    "customer_id": "C046",
+    "tracking": "CS26-6536772",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6536772\nCustomer: Sole proprietor: Megan Popov, Tax ID 185016315999\nContact phone: +7 (775) 234-79-81\nDelivery address: 82 Market Street, Apt 70, Shymkent, Kazakhstan\nRoute: Shenzhen, China -> Shymkent, Kazakhstan (rail)\nCargo: power tools, 370 kg, declared value 4,900 USD\nShipment date: 2026-05-15\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-7630712",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-7630712",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7630712\nCustomer: Sole proprietor: Joshua Baker, Tax ID 877190659401\nContact phone: 8-950-839-65-29\nDelivery address: 87 Warehouse Lane, Apt 211, Yekaterinburg, Russia\nRoute: Yiwu, China -> Yekaterinburg, Russia (rail)\nCargo: furniture, 1,590 kg, declared value 7,300 USD\nShipment date: 2026-07-28\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-5008935",
+    "kind": "card",
+    "customer_id": "C016",
+    "tracking": "CS26-5008935",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5008935\nCustomer: Customer company: Eastern Link, Tax ID 247710932480, contact person: Anthony Mitchell\nContact phone: +7 950 921 43 76\nDelivery address: 29 Green Street, Suite 216, Kazan, Russia\nRoute: Ningbo, China -> Kazan, Russia (road)\nCargo: smartphones and accessories, 200 kg, declared value 30,000 USD\nShipment date: 2026-08-28\nStatus: delayed 10 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5891254",
+    "kind": "card",
+    "customer_id": "C007",
+    "tracking": "CS26-5891254",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5891254\nCustomer: Sole proprietor: John Moore, Tax ID 216073375433\nContact phone: +79264476257\nDelivery address: 43 Oak Street, Apt 72, Barnaul, Russia\nRoute: Yiwu, China -> Barnaul, Russia (road)\nCargo: smartphones and accessories, 140 kg, declared value 17,000 USD\nShipment date: 2026-09-11\nStatus: delivered on time"
+  },
+  {
+    "id": "T1429",
+    "kind": "ticket",
+    "customer_id": "C015",
+    "tracking": "CS26-0674975",
+    "text": "Support ticket 1429, 2026-08-25\nCustomer: This is Joshua Baker from the customer's business. We sell furniture in Yekaterinburg, Russia. Could you check tracking number CS26-0674975? The shipment contains furniture, weighs 1,190 kg and was sent on 2026-08-09 from Ningbo, China.\nSupport: Shipment CS26-0674975 is delayed because required conformity document is missing. The estimated delay is 9 days. Contact phone: 8-950-839-65-29."
+  },
+  {
+    "id": "T2139",
+    "kind": "ticket",
+    "customer_id": "C040",
+    "tracking": "CS26-9608339",
+    "text": "Support ticket 2139, 2026-10-01\nCustomer: This is Kate Robinson from the customer's business. We sell sports equipment in Almaty, Kazakhstan. Could you check tracking number CS26-9608339? The shipment contains sports equipment, weighs 310 kg and was sent on 2026-09-15 from Guangzhou, China.\nSupport: Shipment CS26-9608339 is delayed because required conformity document is missing. The estimated delay is 14 days. Contact phone: +77786268384."
+  },
+  {
+    "id": "K-CS26-9590807",
+    "kind": "card",
+    "customer_id": "C026",
+    "tracking": "CS26-9590807",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9590807\nCustomer: Sole proprietor: Sofia Iskakov, Tax ID 147700541199\nContact phone: +7 960 851 17 00\nDelivery address: 75 Main Avenue, Apt 142, Khabarovsk, Russia\nRoute: Shanghai, China -> Khabarovsk, Russia (rail)\nCargo: children's toys, 460 kg, declared value 4,200 USD\nShipment date: 2026-09-05\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-2589751",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-2589751",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2589751\nCustomer: Sole proprietor: Mark Johnson, Tax ID 753396360576\nContact phone: +7 (914) 632-85-34\nDelivery address: 5 Main Avenue, Apt 33, Vladivostok, Russia\nRoute: Qingdao, China -> Vladivostok, Russia (sea)\nCargo: sports equipment, 1,100 kg, declared value 16,200 USD\nShipment date: 2026-06-20\nStatus: delayed 4 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-5512415",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-5512415",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5512415\nCustomer: Sole proprietor: Mark Johnson, Tax ID 753396360576\nContact phone: 8-914-632-85-34\nDelivery address: 5 Main Avenue, Apt 33, Vladivostok, Russia\nRoute: Shanghai, China -> Vladivostok, Russia (road)\nCargo: sports equipment, 1,190 kg, declared value 12,900 USD\nShipment date: 2026-06-21\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1989",
+    "kind": "ticket",
+    "customer_id": "C032",
+    "tracking": "CS26-3371891",
+    "text": "Support ticket 1989, 2026-02-01\nCustomer: I am contacting you about shipment CS26-3371891. My name is Victoria Allen; our business is smartphones and accessories. The route is Shenzhen, China -> Vladivostok, Russia. The cargo is smartphones and accessories, 90 kg, declared value 11,800 USD. My phone number is 8-905-043-47-53.\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "T1602",
+    "kind": "ticket",
+    "customer_id": "C019",
+    "tracking": "CS26-1512187",
+    "text": "Support ticket 1602, 2026-03-17\nCustomer: Hello, my name is Paul Taylor. I run a wholesale business in Astana, Kazakhstan. Shipment CS26-1512187 from Ningbo, China to Astana, Kazakhstan (air) contains automotive spare parts, 1,770 kg. It was sent on 2026-03-07 and has not arrived. Please contact me at 8-747-036-80-85 or paul.taylor82@mail.test.\nSupport: We checked shipment CS26-1512187. The current issue is: required conformity document is missing. Estimated delay: 8 days."
+  },
+  {
+    "id": "K-CS26-9783594",
+    "kind": "card",
+    "customer_id": "C040",
+    "tracking": "CS26-9783594",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9783594\nCustomer: Sole proprietor: Kate Robinson, Tax ID 687833918785\nContact phone: +7 778 626 83 84\nDelivery address: 107 Market Street, Apt 141, Almaty, Kazakhstan\nRoute: Shanghai, China -> Almaty, Kazakhstan (rail)\nCargo: sports equipment, 750 kg, declared value 7,500 USD\nShipment date: 2026-01-15\nStatus: delayed 10 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1494",
+    "kind": "ticket",
+    "customer_id": "C017",
+    "tracking": "CS26-1651601",
+    "text": "Support ticket 1494, 2026-08-12\nCustomer: I am contacting you about shipment CS26-1651601. My name is Mark Johnson; our business is sports equipment. The route is Yiwu, China -> Vladivostok, Russia. The cargo is sports equipment, 1,000 kg, declared value 13,900 USD. My phone number is 8-914-632-85-34.\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-5064462",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-5064462",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5064462\nCustomer: Customer company: Meridian Retail, Tax ID 901751863637, contact person: Irene Ivanov\nContact phone: +79995491002\nDelivery address: 37 Sunrise Street, Suite 87, Barnaul, Russia\nRoute: Qingdao, China -> Barnaul, Russia (rail)\nCargo: sports equipment, 450 kg, declared value 3,100 USD\nShipment date: 2026-06-09\nStatus: delayed 13 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-3619565",
+    "kind": "card",
+    "customer_id": "C055",
+    "tracking": "CS26-3619565",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3619565\nCustomer: Customer company: Silk Road Supplies, Tax ID 805526965827, contact person: Tanya Harris\nContact phone: 8-924-119-13-83\nDelivery address: 76 Market Street, Suite 18, Krasnoyarsk, Russia\nRoute: Qingdao, China -> Krasnoyarsk, Russia (rail)\nCargo: children's toys, 120 kg, declared value 1,400 USD\nShipment date: 2026-07-17\nStatus: delayed 11 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6907345",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-6907345",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6907345\nCustomer: Sole proprietor: Lena Carter, Tax ID 713611155426\nContact phone: +7 (775) 221-75-31\nDelivery address: 87 Station Road, Apt 37, Shymkent, Kazakhstan\nRoute: Yiwu, China -> Shymkent, Kazakhstan (road)\nCargo: smartphones and accessories, 160 kg, declared value 22,000 USD\nShipment date: 2026-02-04\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2455",
+    "kind": "ticket",
+    "customer_id": "C049",
+    "tracking": "CS26-1930810",
+    "text": "Support ticket 2455, 2026-04-12\nCustomer: This is Eva Sadykov from the customer's business. We sell home appliances in Karaganda, Kazakhstan. Could you check tracking number CS26-1930810? The shipment contains home appliances, weighs 1,950 kg and was sent on 2026-03-24 from Guangzhou, China.\nSupport: Shipment CS26-1930810 is delayed because shipment was selected for customs inspection. The estimated delay is 11 days. Contact phone: 8-771-722-18-45."
+  },
+  {
+    "id": "K-CS26-6912082",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-6912082",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6912082\nCustomer: Sole proprietor: Alina Wright, Tax ID 941013721510\nContact phone: +7 (905) 976-97-72\nDelivery address: 119 Central Avenue, Apt 147, Novosibirsk, Russia\nRoute: Guangzhou, China -> Novosibirsk, Russia (road)\nCargo: cosmetics, 330 kg, declared value 7,200 USD\nShipment date: 2026-05-13\nStatus: delayed 13 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2692",
+    "kind": "ticket",
+    "customer_id": "C055",
+    "tracking": "CS26-1109227",
+    "text": "Support ticket 2692, 2026-04-16\nCustomer: I am contacting you about shipment CS26-1109227. My name is Tanya Harris; our business is children's toys. The route is Shanghai, China -> Krasnoyarsk, Russia. The cargo is children's toys, 600 kg, declared value 6,100 USD. My phone number is 8-924-119-13-83.\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-7895137",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-7895137",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7895137\nCustomer: Sole proprietor: Chloe Wilson, Tax ID 774701687339\nContact phone: +79998635649\nDelivery address: 37 Market Street, Apt 127, Vladivostok, Russia\nRoute: Qingdao, China -> Vladivostok, Russia (sea)\nCargo: home appliances, 240 kg, declared value 4,000 USD\nShipment date: 2026-07-05\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-9284454",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-9284454",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9284454\nCustomer: Sole proprietor: Lena Carter, Tax ID 713611155426\nContact phone: +7 (775) 221-75-31\nDelivery address: 87 Station Road, Apt 37, Shymkent, Kazakhstan\nRoute: Shenzhen, China -> Shymkent, Kazakhstan (road)\nCargo: smartphones and accessories, 250 kg, declared value 28,700 USD\nShipment date: 2026-01-28\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-9096526",
+    "kind": "card",
+    "customer_id": "C004",
+    "tracking": "CS26-9096526",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9096526\nCustomer: Sole proprietor: David Green, Tax ID 132677360260\nContact phone: +7 914 024 75 95\nDelivery address: 101 Victory Avenue, Apt 201, Moscow, Russia\nRoute: Ningbo, China -> Moscow, Russia (rail)\nCargo: power tools, 900 kg, declared value 11,500 USD\nShipment date: 2026-10-16\nStatus: delayed 5 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8289908",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-8289908",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8289908\nCustomer: Sole proprietor: Olivia Orlov, Tax ID 160529751613\nContact phone: +7 983 485 72 59\nDelivery address: 11 Lake Road, Apt 102, Kazan, Russia\nRoute: Ningbo, China -> Kazan, Russia (rail)\nCargo: furniture, 3,180 kg, declared value 21,600 USD\nShipment date: 2026-08-22\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-3827527",
+    "kind": "card",
+    "customer_id": "C046",
+    "tracking": "CS26-3827527",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3827527\nCustomer: Sole proprietor: Megan Popov, Tax ID 185016315999\nContact phone: +7 (775) 234-79-81\nDelivery address: 82 Market Street, Apt 70, Shymkent, Kazakhstan\nRoute: Ningbo, China -> Shymkent, Kazakhstan (rail)\nCargo: power tools, 1,060 kg, declared value 18,700 USD\nShipment date: 2026-10-22\nStatus: delayed 7 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-4651899",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-4651899",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4651899\nCustomer: Sole proprietor: Sarah Phillips, Tax ID 064317139005\nContact phone: 8-914-601-75-48\nDelivery address: 73 Warehouse Lane, Apt 53, Moscow, Russia\nRoute: Yiwu, China -> Moscow, Russia (road)\nCargo: smartphones and accessories, 60 kg, declared value 8,900 USD\nShipment date: 2026-09-09\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-6136730",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-6136730",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6136730\nCustomer: Sole proprietor: Chloe Wilson, Tax ID 774701687339\nContact phone: +79998635649\nDelivery address: 37 Market Street, Apt 127, Vladivostok, Russia\nRoute: Shenzhen, China -> Vladivostok, Russia (road)\nCargo: home appliances, 2,070 kg, declared value 17,500 USD\nShipment date: 2026-01-19\nStatus: delayed 11 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-1969410",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-1969410",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1969410\nCustomer: Sole proprietor: Leah Volkov, Tax ID 579050723688\nContact phone: +7 (705) 313-89-93\nDelivery address: 88 Oak Street, Apt 126, Almaty, Kazakhstan\nRoute: Qingdao, China -> Almaty, Kazakhstan (road)\nCargo: cosmetics, 180 kg, declared value 4,700 USD\nShipment date: 2026-10-23\nStatus: delayed 12 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1572",
+    "kind": "ticket",
+    "customer_id": "C019",
+    "tracking": "CS26-6667458",
+    "text": "Support ticket 1572, 2026-07-18\nCustomer: I am contacting you about shipment CS26-6667458. My name is Paul Taylor; our business is automotive spare parts. The route is Yiwu, China -> Astana, Kazakhstan. The cargo is automotive spare parts, 2,950 kg, declared value 36,500 USD. My phone number is +77470368085.\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-2518002",
+    "kind": "card",
+    "customer_id": "C056",
+    "tracking": "CS26-2518002",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2518002\nCustomer: Sole proprietor: Irina White, Tax ID 102027588425\nContact phone: +7 (950) 294-68-49\nDelivery address: 114 North Avenue, Apt 31, Kazan, Russia\nRoute: Shanghai, China -> Kazan, Russia (rail)\nCargo: children's toys, 90 kg, declared value 1,000 USD\nShipment date: 2026-07-08\nStatus: delayed 14 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6426265",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-6426265",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6426265\nCustomer: Customer company: Golden Gate Imports, Tax ID 632870831727, contact person: Richard Kuznetsov\nContact phone: 8-903-178-82-38\nDelivery address: 115 Warehouse Lane, Suite 114, Krasnoyarsk, Russia\nRoute: Shanghai, China -> Krasnoyarsk, Russia (road)\nCargo: home appliances, 1,290 kg, declared value 11,100 USD\nShipment date: 2026-07-11\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8872505",
+    "kind": "card",
+    "customer_id": "C041",
+    "tracking": "CS26-8872505",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8872505\nCustomer: Sole proprietor: Rachel Stewart, Tax ID 518017046226\nContact phone: +79037108462\nDelivery address: 112 Main Avenue, Apt 235, Omsk, Russia\nRoute: Qingdao, China -> Omsk, Russia (rail)\nCargo: cosmetics, 170 kg, declared value 7,700 USD\nShipment date: 2026-01-10\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2896693",
+    "kind": "card",
+    "customer_id": "C032",
+    "tracking": "CS26-2896693",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2896693\nCustomer: Customer company: Pioneer Components, Tax ID 278681447394, contact person: Victoria Allen\nContact phone: +7 905 043 47 53\nDelivery address: 16 River Road, Suite 35, Vladivostok, Russia\nRoute: Yiwu, China -> Vladivostok, Russia (road)\nCargo: smartphones and accessories, 160 kg, declared value 24,000 USD\nShipment date: 2026-06-22\nStatus: delayed 11 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-3553384",
+    "kind": "card",
+    "customer_id": "C002",
+    "tracking": "CS26-3553384",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3553384\nCustomer: Sole proprietor: Daniel Brown, Tax ID 148932528809\nContact phone: +7 916 851 74 85\nDelivery address: 15 Market Street, Apt 238, Yekaterinburg, Russia\nRoute: Qingdao, China -> Yekaterinburg, Russia (air)\nCargo: LED lighting, 530 kg, declared value 13,800 USD\nShipment date: 2026-04-23\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2723",
+    "kind": "ticket",
+    "customer_id": "C057",
+    "tracking": "CS26-3278644",
+    "text": "Support ticket 2723, 2026-04-16\nCustomer: This is Mila Kim from the customer's business. We sell LED lighting in Vladivostok, Russia. Could you check tracking number CS26-3278644? The shipment contains LED lighting, weighs 390 kg and was sent on 2026-04-05 from Shanghai, China.\nSupport: Shipment CS26-3278644 is delayed because required conformity document is missing. The estimated delay is 3 days. Contact phone: +7 (924) 625-46-83."
+  },
+  {
+    "id": "K-CS26-7736811",
+    "kind": "card",
+    "customer_id": "C018",
+    "tracking": "CS26-7736811",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7736811\nCustomer: Customer company: Orion Wholesale, Tax ID 623869222196, contact person: Steven Zhaksylykov\nContact phone: +7 (960) 628-87-89\nDelivery address: 117 Main Avenue, Suite 150, Vladivostok, Russia\nRoute: Shenzhen, China -> Vladivostok, Russia (rail)\nCargo: automotive spare parts, 2,450 kg, declared value 27,100 USD\nShipment date: 2026-01-26\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1736473",
+    "kind": "card",
+    "customer_id": "C026",
+    "tracking": "CS26-1736473",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1736473\nCustomer: Sole proprietor: Sofia Iskakov, Tax ID 147700541199\nContact phone: +79608511700\nDelivery address: 75 Main Avenue, Apt 142, Khabarovsk, Russia\nRoute: Yiwu, China -> Khabarovsk, Russia (road)\nCargo: children's toys, 480 kg, declared value 5,700 USD\nShipment date: 2026-02-17\nStatus: delayed 6 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-3533779",
+    "kind": "card",
+    "customer_id": "C005",
+    "tracking": "CS26-3533779",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-3533779\nCustomer: Customer company: Everest Trading, Tax ID 534624751079, contact person: James King\nContact phone: +7 (747) 342-69-00\nDelivery address: 69 Green Street, Suite 55, Astana, Kazakhstan\nRoute: Yiwu, China -> Astana, Kazakhstan (road)\nCargo: sports equipment, 360 kg, declared value 4,400 USD\nShipment date: 2026-05-17\nStatus: delayed 4 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-6442986",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-6442986",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6442986\nCustomer: Sole proprietor: Lena Carter, Tax ID 713611155426\nContact phone: 8-775-221-75-31\nDelivery address: 87 Station Road, Apt 37, Shymkent, Kazakhstan\nRoute: Yiwu, China -> Shymkent, Kazakhstan (rail)\nCargo: smartphones and accessories, 150 kg, declared value 13,200 USD\nShipment date: 2026-03-08\nStatus: delayed 6 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-1919549",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-1919549",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1919549\nCustomer: Sole proprietor: Anna Torres, Tax ID 766177115921\nContact phone: +7 903 102 04 80\nDelivery address: 82 Garden Street, Apt 150, Yekaterinburg, Russia\nRoute: Shanghai, China -> Yekaterinburg, Russia (road)\nCargo: sports equipment, 930 kg, declared value 12,900 USD\nShipment date: 2026-09-24\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-5199374",
+    "kind": "card",
+    "customer_id": "C055",
+    "tracking": "CS26-5199374",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5199374\nCustomer: Customer company: Silk Road Supplies, Tax ID 805526965827, contact person: Tanya Harris\nContact phone: +79241191383\nDelivery address: 76 Market Street, Suite 18, Krasnoyarsk, Russia\nRoute: Ningbo, China -> Krasnoyarsk, Russia (rail)\nCargo: children's toys, 310 kg, declared value 3,700 USD\nShipment date: 2026-03-18\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-1198058",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-1198058",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1198058\nCustomer: Customer company: Steppe Market Ltd, Tax ID 131869993867, contact person: Matthew Bekov\nContact phone: +7 (778) 509-75-14\nDelivery address: 76 Sunrise Street, Suite 110, Shymkent, Kazakhstan\nRoute: Shanghai, China -> Shymkent, Kazakhstan (rail)\nCargo: furniture, 4,350 kg, declared value 19,700 USD\nShipment date: 2026-10-10\nStatus: delayed 14 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-5183902",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-5183902",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5183902\nCustomer: Sole proprietor: Maria Nelson, Tax ID 560494519832\nContact phone: +79056892225\nDelivery address: 109 River Road, Apt 28, Tyumen, Russia\nRoute: Yiwu, China -> Tyumen, Russia (air)\nCargo: LED lighting, 270 kg, declared value 4,100 USD\nShipment date: 2026-03-19\nStatus: delayed 5 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T2785",
+    "kind": "ticket",
+    "customer_id": "C059",
+    "tracking": "CS26-5013715",
+    "text": "Support ticket 2785, 2026-08-10\nCustomer: I am contacting you about shipment CS26-5013715. My name is Oksana Morris; our business is home appliances. The route is Qingdao, China -> Moscow, Russia. The cargo is home appliances, 1,090 kg, declared value 9,100 USD. My phone number is +7 (999) 781-91-07.\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-2222252",
+    "kind": "card",
+    "customer_id": "C005",
+    "tracking": "CS26-2222252",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2222252\nCustomer: Customer company: Everest Trading, Tax ID 534624751079, contact person: James King\nContact phone: +7 747 342 69 00\nDelivery address: 69 Green Street, Suite 55, Astana, Kazakhstan\nRoute: Ningbo, China -> Astana, Kazakhstan (air)\nCargo: sports equipment, 180 kg, declared value 2,500 USD\nShipment date: 2026-06-10\nStatus: delayed 14 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1126",
+    "kind": "ticket",
+    "customer_id": "C004",
+    "tracking": "CS26-0954280",
+    "text": "Support ticket 1126, 2026-03-06\nCustomer: This is David Green from the customer's business. We sell power tools in Moscow, Russia. Could you check tracking number CS26-0954280? The shipment contains power tools, weighs 300 kg and was sent on 2026-02-20 from Guangzhou, China.\nSupport: Shipment CS26-0954280 is delayed because required conformity document is missing. The estimated delay is 9 days. Contact phone: +7 914 024 75 95."
+  },
+  {
+    "id": "K-CS26-8961299",
+    "kind": "card",
+    "customer_id": "C013",
+    "tracking": "CS26-8961299",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8961299\nCustomer: Customer company: Caspian Goods, Tax ID 182337498941, contact person: Andrew Aliyev\nContact phone: +79265294016\nDelivery address: 47 River Road, Suite 46, Yekaterinburg, Russia\nRoute: Guangzhou, China -> Yekaterinburg, Russia (rail)\nCargo: furniture, 530 kg, declared value 4,200 USD\nShipment date: 2026-09-10\nStatus: delayed 13 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-9422943",
+    "kind": "card",
+    "customer_id": "C034",
+    "tracking": "CS26-9422943",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9422943\nCustomer: Customer company: Vector Trade Group, Tax ID 010943969078, contact person: Mia Edwards\nContact phone: +77780691125\nDelivery address: 32 Main Avenue, Suite 207, Aktobe, Kazakhstan\nRoute: Yiwu, China -> Aktobe, Kazakhstan (rail)\nCargo: cosmetics, 180 kg, declared value 6,100 USD\nShipment date: 2026-05-15\nStatus: delayed 3 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1015",
+    "kind": "ticket",
+    "customer_id": "C001",
+    "tracking": "CS26-7852574",
+    "text": "Support ticket 1015, 2026-02-06\nCustomer: Hello, my name is Alex Jackson. I run a wholesale business in Samara, Russia. Shipment CS26-7852574 from Qingdao, China to Samara, Russia (road) contains sports equipment, 800 kg. It was sent on 2026-01-22 and has not arrived. Please contact me at +7 (926) 053-85-52 or alex.jackson34@mail.test.\nSupport: We checked shipment CS26-7852574. The current issue is: packaging was damaged during handling. Estimated delay: 11 days."
+  },
+  {
+    "id": "T1233",
+    "kind": "ticket",
+    "customer_id": "C009",
+    "tracking": "CS26-1299954",
+    "text": "Support ticket 1233, 2026-07-01\nCustomer: Hello, my name is Richard Kuznetsov. I run a wholesale business in Krasnoyarsk, Russia. Shipment CS26-1299954 from Guangzhou, China to Krasnoyarsk, Russia (road) contains home appliances, 1,400 kg. It was sent on 2026-06-18 and has not arrived. Please contact me at +79031788238 or richard.kuznetsov86@logistics.test.\nSupport: We checked shipment CS26-1299954. The current issue is: required conformity document is missing. Estimated delay: 6 days."
+  },
+  {
+    "id": "K-CS26-8318184",
+    "kind": "card",
+    "customer_id": "C047",
+    "tracking": "CS26-8318184",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8318184\nCustomer: Customer company: Pacific Retail Group, Tax ID 604661839826, contact person: Amy Lewis\nContact phone: 8-924-544-30-37\nDelivery address: 39 Park Lane, Suite 69, Vladivostok, Russia\nRoute: Shanghai, China -> Vladivostok, Russia (rail)\nCargo: power tools, 600 kg, declared value 10,800 USD\nShipment date: 2026-03-10\nStatus: delayed 8 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "P07",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: Batteries and other restricted goods may need special transport documents and packaging. The operations team checks the carrier requirements."
+  },
+  {
+    "id": "K-CS26-8978365",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-8978365",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8978365\nCustomer: Sole proprietor: Diana Davis, Tax ID 484219933083\nContact phone: +7 926 903 58 38\nDelivery address: 13 Market Street, Apt 106, Yekaterinburg, Russia\nRoute: Guangzhou, China -> Yekaterinburg, Russia (road)\nCargo: LED lighting, 590 kg, declared value 17,100 USD\nShipment date: 2026-03-14\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-2910830",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-2910830",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2910830\nCustomer: Sole proprietor: Olivia Orlov, Tax ID 160529751613\nContact phone: +7 983 485 72 59\nDelivery address: 11 Lake Road, Apt 102, Kazan, Russia\nRoute: Qingdao, China -> Kazan, Russia (road)\nCargo: furniture, 4,190 kg, declared value 28,500 USD\nShipment date: 2026-02-06\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-2586094",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-2586094",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2586094\nCustomer: Customer company: Brightway Imports, Tax ID 752654793564, contact person: Isabella Morozov\nContact phone: +7 (960) 336-97-28\nDelivery address: 120 Green Street, Suite 145, Voronezh, Russia\nRoute: Ningbo, China -> Voronezh, Russia (road)\nCargo: clothing, 530 kg, declared value 5,900 USD\nShipment date: 2026-10-16\nStatus: delayed 11 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T2098",
+    "kind": "ticket",
+    "customer_id": "C037",
+    "tracking": "CS26-9363140",
+    "text": "Support ticket 2098, 2026-05-05\nCustomer: This is Helen Evans from the customer's business. We sell automotive spare parts in Novosibirsk, Russia. Could you check tracking number CS26-9363140? The shipment contains automotive spare parts, weighs 1,620 kg and was sent on 2026-04-23 from Shenzhen, China.\nSupport: Shipment CS26-9363140 is delayed because packaging was damaged during handling. The estimated delay is 10 days. Contact phone: 8-983-254-05-94."
+  },
+  {
+    "id": "K-CS26-4494430",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-4494430",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4494430\nCustomer: Sole proprietor: Leah Volkov, Tax ID 579050723688\nContact phone: 8-705-313-89-93\nDelivery address: 88 Oak Street, Apt 126, Almaty, Kazakhstan\nRoute: Ningbo, China -> Almaty, Kazakhstan (road)\nCargo: cosmetics, 260 kg, declared value 9,400 USD\nShipment date: 2026-01-25\nStatus: delayed 6 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-2453557",
+    "kind": "card",
+    "customer_id": "C052",
+    "tracking": "CS26-2453557",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2453557\nCustomer: Customer company: Blue River Commerce, Tax ID 309584982544, contact person: Zoe Williams\nContact phone: 8-705-346-65-02\nDelivery address: 66 Sunrise Street, Suite 231, Karaganda, Kazakhstan\nRoute: Qingdao, China -> Karaganda, Kazakhstan (road)\nCargo: smartphones and accessories, 280 kg, declared value 23,000 USD\nShipment date: 2026-07-16\nStatus: delayed 7 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7876742",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-7876742",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7876742\nCustomer: Sole proprietor: Rebecca Adams, Tax ID 139837354033\nContact phone: 8-924-066-34-97\nDelivery address: 97 North Avenue, Apt 123, Yekaterinburg, Russia\nRoute: Ningbo, China -> Yekaterinburg, Russia (road)\nCargo: clothing, 450 kg, declared value 10,700 USD\nShipment date: 2026-06-11\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2313029",
+    "kind": "card",
+    "customer_id": "C050",
+    "tracking": "CS26-2313029",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-2313029\nCustomer: Sole proprietor: Martha Akhmetov, Tax ID 796603341918\nContact phone: 8-701-331-05-54\nDelivery address: 26 Industrial Road, Apt 118, Karaganda, Kazakhstan\nRoute: Guangzhou, China -> Karaganda, Kazakhstan (road)\nCargo: smartphones and accessories, 150 kg, declared value 11,500 USD\nShipment date: 2026-09-23\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-7351320",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-7351320",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-7351320\nCustomer: Sole proprietor: Julia Sokolov, Tax ID 277584161692\nContact phone: +77755688090\nDelivery address: 14 Industrial Road, Apt 21, Pavlodar, Kazakhstan\nRoute: Ningbo, China -> Pavlodar, Kazakhstan (rail)\nCargo: LED lighting, 90 kg, declared value 1,700 USD\nShipment date: 2026-06-12\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1269",
+    "kind": "ticket",
+    "customer_id": "C010",
+    "tracking": "CS26-3048907",
+    "text": "Support ticket 1269, 2026-08-26\nCustomer: This is Joseph Jones from the customer's business. We sell power tools in Almaty, Kazakhstan. Could you check tracking number CS26-3048907? The shipment contains power tools, weighs 1,070 kg and was sent on 2026-08-11 from Shanghai, China.\nSupport: Shipment CS26-3048907 is delayed because shipment was selected for customs inspection. The estimated delay is 7 days. Contact phone: +7 (747) 654-28-90."
+  },
+  {
+    "id": "K-CS26-6274032",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-6274032",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6274032\nCustomer: Sole proprietor: Natalie Bekturov, Tax ID 706537947383\nContact phone: +7 (924) 277-72-86\nDelivery address: 107 Victory Avenue, Apt 50, Novosibirsk, Russia\nRoute: Qingdao, China -> Novosibirsk, Russia (rail)\nCargo: LED lighting, 100 kg, declared value 2,100 USD\nShipment date: 2026-01-11\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-4892153",
+    "kind": "card",
+    "customer_id": "C057",
+    "tracking": "CS26-4892153",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4892153\nCustomer: Sole proprietor: Mila Kim, Tax ID 180238061744\nContact phone: +79246254683\nDelivery address: 59 Lake Road, Apt 3, Vladivostok, Russia\nRoute: Shanghai, China -> Vladivostok, Russia (rail)\nCargo: LED lighting, 240 kg, declared value 6,300 USD\nShipment date: 2026-04-15\nStatus: delayed 15 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8396422",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-8396422",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8396422\nCustomer: Sole proprietor: Eva Sadykov, Tax ID 101438889937\nContact phone: +7 (771) 722-18-45\nDelivery address: 99 Main Avenue, Apt 174, Karaganda, Kazakhstan\nRoute: Yiwu, China -> Karaganda, Kazakhstan (rail)\nCargo: home appliances, 320 kg, declared value 4,100 USD\nShipment date: 2026-05-14\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-9454126",
+    "kind": "card",
+    "customer_id": "C045",
+    "tracking": "CS26-9454126",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-9454126\nCustomer: Sole proprietor: Clara Walker, Tax ID 666870021765\nContact phone: +77011568678\nDelivery address: 68 Victory Avenue, Apt 236, Karaganda, Kazakhstan\nRoute: Ningbo, China -> Karaganda, Kazakhstan (road)\nCargo: children's toys, 270 kg, declared value 3,100 USD\nShipment date: 2026-06-01\nStatus: delivered on time"
+  },
+  {
+    "id": "T1441",
+    "kind": "ticket",
+    "customer_id": "C015",
+    "tracking": "CS26-8249789",
+    "text": "Support ticket 1441, 2026-06-28\nCustomer: This is Joshua Baker from the customer's business. We sell furniture in Yekaterinburg, Russia. Could you check tracking number CS26-8249789? The shipment contains furniture, weighs 2,700 kg and was sent on 2026-06-11 from Guangzhou, China.\nSupport: Shipment CS26-8249789 is delayed because packaging was damaged during handling. The estimated delay is 8 days. Contact phone: +7 (950) 839-65-29."
+  },
+  {
+    "id": "T1333",
+    "kind": "ticket",
+    "customer_id": "C011",
+    "tracking": "CS26-7713146",
+    "text": "Support ticket 1333, 2026-10-16\nCustomer: This is Thomas Kassymov from Prime Cargo Buyers. We sell home appliances in Novosibirsk, Russia. Could you check tracking number CS26-7713146? The shipment contains home appliances, weighs 2,420 kg and was sent on 2026-09-21 from Ningbo, China.\nSupport: Shipment CS26-7713146 is delayed because shipment was selected for customs inspection. The estimated delay is 15 days. Contact phone: +7 (903) 052-05-96."
+  },
+  {
+    "id": "T1945",
+    "kind": "ticket",
+    "customer_id": "C030",
+    "tracking": "CS26-4800144",
+    "text": "Support ticket 1945, 2026-06-25\nCustomer: I am contacting you about shipment CS26-4800144. My name is Laura Anderson; our business is automotive spare parts. The route is Shenzhen, China -> Voronezh, Russia. The cargo is automotive spare parts, 340 kg, declared value 6,300 USD. My phone number is +79035991041.\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-5422534",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-5422534",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-5422534\nCustomer: Sole proprietor: Olivia Orlov, Tax ID 160529751613\nContact phone: +7 (983) 485-72-59\nDelivery address: 11 Lake Road, Apt 102, Kazan, Russia\nRoute: Qingdao, China -> Kazan, Russia (road)\nCargo: furniture, 3,510 kg, declared value 16,100 USD\nShipment date: 2026-08-03\nStatus: delayed 7 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1109227",
+    "kind": "card",
+    "customer_id": "C055",
+    "tracking": "CS26-1109227",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1109227\nCustomer: Customer company: Silk Road Supplies, Tax ID 805526965827, contact person: Tanya Harris\nContact phone: +7 (924) 119-13-83\nDelivery address: 76 Market Street, Suite 18, Krasnoyarsk, Russia\nRoute: Shanghai, China -> Krasnoyarsk, Russia (rail)\nCargo: children's toys, 600 kg, declared value 6,100 USD\nShipment date: 2026-04-02\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1508",
+    "kind": "ticket",
+    "customer_id": "C018",
+    "tracking": "CS26-7736811",
+    "text": "Support ticket 1508, 2026-02-13\nCustomer: Hello, my name is Steven Zhaksylykov. I run a wholesale business in Vladivostok, Russia. Shipment CS26-7736811 from Shenzhen, China to Vladivostok, Russia (rail) contains automotive spare parts, 2,450 kg. It was sent on 2026-01-26 and has not arrived. Please contact me at +7 960 628 87 89 or steven.zhaksylykov80@mail.test.\nSupport: We checked shipment CS26-7736811. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 13 days."
+  },
+  {
+    "id": "K-CS26-1651601",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-1651601",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1651601\nCustomer: Sole proprietor: Mark Johnson, Tax ID 753396360576\nContact phone: 8-914-632-85-34\nDelivery address: 5 Main Avenue, Apt 33, Vladivostok, Russia\nRoute: Yiwu, China -> Vladivostok, Russia (road)\nCargo: sports equipment, 1,000 kg, declared value 13,900 USD\nShipment date: 2026-08-06\nStatus: delayed 3 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-8906224",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-8906224",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-8906224\nCustomer: Sole proprietor: Paul Taylor, Tax ID 640909743953\nContact phone: +77470368085\nDelivery address: 33 Garden Street, Apt 174, Astana, Kazakhstan\nRoute: Shenzhen, China -> Astana, Kazakhstan (road)\nCargo: automotive spare parts, 1,490 kg, declared value 26,800 USD\nShipment date: 2026-05-27\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1934976",
+    "kind": "card",
+    "customer_id": "C056",
+    "tracking": "CS26-1934976",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1934976\nCustomer: Sole proprietor: Irina White, Tax ID 102027588425\nContact phone: +7 (950) 294-68-49\nDelivery address: 114 North Avenue, Apt 31, Kazan, Russia\nRoute: Shenzhen, China -> Kazan, Russia (rail)\nCargo: children's toys, 700 kg, declared value 3,500 USD\nShipment date: 2026-01-08\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2466",
+    "kind": "ticket",
+    "customer_id": "C049",
+    "tracking": "CS26-2686631",
+    "text": "Support ticket 2466, 2026-05-04\nCustomer: I am contacting you about shipment CS26-2686631. My name is Eva Sadykov; our business is home appliances. The route is Guangzhou, China -> Karaganda, Kazakhstan. The cargo is home appliances, 2,380 kg, declared value 41,900 USD. My phone number is +7 771 722 18 45.\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "T1880",
+    "kind": "ticket",
+    "customer_id": "C027",
+    "tracking": "CS26-8833734",
+    "text": "Support ticket 1880, 2026-10-15\nCustomer: I am contacting you about shipment CS26-8833734. My name is Emily Campbell; our business is sports equipment. The route is Guangzhou, China -> Krasnoyarsk, Russia. The cargo is sports equipment, 530 kg, declared value 7,400 USD. My phone number is +7 924 252 28 45.\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "K-CS26-1930810",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-1930810",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-1930810\nCustomer: Sole proprietor: Eva Sadykov, Tax ID 101438889937\nContact phone: +7 771 722 18 45\nDelivery address: 99 Main Avenue, Apt 174, Karaganda, Kazakhstan\nRoute: Guangzhou, China -> Karaganda, Kazakhstan (rail)\nCargo: home appliances, 1,950 kg, declared value 28,200 USD\nShipment date: 2026-03-24\nStatus: delayed 11 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6858012",
+    "kind": "card",
+    "customer_id": "C026",
+    "tracking": "CS26-6858012",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-6858012\nCustomer: Sole proprietor: Sofia Iskakov, Tax ID 147700541199\nContact phone: 8-960-851-17-00\nDelivery address: 75 Main Avenue, Apt 142, Khabarovsk, Russia\nRoute: Ningbo, China -> Khabarovsk, Russia (road)\nCargo: children's toys, 110 kg, declared value 1,200 USD\nShipment date: 2026-06-03\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4134741",
+    "kind": "card",
+    "customer_id": "C046",
+    "tracking": "CS26-4134741",
+    "text": "ChinaShipments Logistics - Shipment Card CS26-4134741\nCustomer: Sole proprietor: Megan Popov, Tax ID 185016315999\nContact phone: +7 (775) 234-79-81\nDelivery address: 82 Market Street, Apt 70, Shymkent, Kazakhstan\nRoute: Guangzhou, China -> Shymkent, Kazakhstan (road)\nCargo: power tools, 310 kg, declared value 4,800 USD\nShipment date: 2026-07-23\nStatus: delivered on time"
+  },
+  {
+    "id": "T2595",
+    "kind": "ticket",
+    "customer_id": "C053",
+    "tracking": "CS26-2084353",
+    "text": "Support ticket 2595, 2026-01-22\nCustomer: This is Irene Ivanov from Meridian Retail. We sell sports equipment in Barnaul, Russia. Could you check tracking number CS26-2084353? The shipment contains sports equipment, weighs 300 kg and was sent on 2026-01-14 from Qingdao, China.\nSupport: Shipment CS26-2084353 is delayed because shipment was selected for customs inspection. The estimated delay is 5 days. Contact phone: 8-999-549-10-02."
+  }
+]

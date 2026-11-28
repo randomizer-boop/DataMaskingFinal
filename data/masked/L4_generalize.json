@@ -1,0 +1,2424 @@
+[
+  {
+    "id": "T2414",
+    "kind": "ticket",
+    "customer_id": "C047",
+    "tracking": "CS26-1061446",
+    "text": "Support ticket 2414, September 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is industrial goods. The route is Shenzhen, China -> Russian Far East, Russia. The cargo is industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-1299954",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-1299954",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Guangzhou, China -> Siberia, Russia (road)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7210624",
+    "kind": "card",
+    "customer_id": "C006",
+    "tracking": "CS26-7210624",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: January 2026\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-5336123",
+    "kind": "card",
+    "customer_id": "C058",
+    "tracking": "CS26-5336123",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Ningbo, China -> Volga Region, Russia (rail)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-8644974",
+    "kind": "card",
+    "customer_id": "C039",
+    "tracking": "CS26-8644974",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1346371",
+    "kind": "card",
+    "customer_id": "C041",
+    "tracking": "CS26-1346371",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Ningbo, China -> Siberia, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-8655523",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-8655523",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Ningbo, China -> Siberia, Russia (road)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: March 2026\nStatus: delayed 5 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-6667458",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-6667458",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> North Kazakhstan, Kazakhstan (air)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: July 2026\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4164624",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-4164624",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Qingdao, China -> Central Russia, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 13 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-0602286",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-0602286",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shanghai, China -> Russian Far East, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: May 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-8944387",
+    "kind": "card",
+    "customer_id": "C037",
+    "tracking": "CS26-8944387",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Guangzhou, China -> Siberia, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: May 2026\nStatus: delayed 7 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2753",
+    "kind": "ticket",
+    "customer_id": "C058",
+    "tracking": "CS26-8479670",
+    "text": "Support ticket 2753, October 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Volga Region, Russia. Shipment [TRACKING] from Guangzhou, China to Volga Region, Russia (rail) contains electronics, over 2,000 kg. It was sent on October 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 6 days."
+  },
+  {
+    "id": "K-CS26-4375250",
+    "kind": "card",
+    "customer_id": "C039",
+    "tracking": "CS26-4375250",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 3 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-8131572",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-8131572",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shenzhen, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-4843084",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-4843084",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 4 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-0954280",
+    "kind": "card",
+    "customer_id": "C004",
+    "tracking": "CS26-0954280",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Guangzhou, China -> Central Russia, Russia (air)\nCargo: industrial goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1223",
+    "kind": "ticket",
+    "customer_id": "C007",
+    "tracking": "CS26-8580255",
+    "text": "Support ticket 1223, May 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Siberia, Russia. Shipment [TRACKING] from Yiwu, China to Siberia, Russia (rail) contains electronics, 100-500 kg. It was sent on May 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: packaging was damaged during handling. Estimated delay: 11 days."
+  },
+  {
+    "id": "T2042",
+    "kind": "ticket",
+    "customer_id": "C035",
+    "tracking": "CS26-6136730",
+    "text": "Support ticket 2042, February 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Shenzhen, China -> Russian Far East, Russia. The cargo is electronics, over 2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "K-CS26-1724590",
+    "kind": "card",
+    "customer_id": "C006",
+    "tracking": "CS26-1724590",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "P08",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: If the invoice weight differs from the measured weight, the shipment may be held for review and a corrected invoice may be requested."
+  },
+  {
+    "id": "T2831",
+    "kind": "ticket",
+    "customer_id": "C060",
+    "tracking": "CS26-8821696",
+    "text": "Support ticket 2831, August 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Siberia, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 100-500 kg and was sent on July 2026 from Shanghai, China.\nSupport: Shipment [TRACKING] is delayed because packaging was damaged during handling. The estimated delay is 11 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-4191831",
+    "kind": "card",
+    "customer_id": "C059",
+    "tracking": "CS26-4191831",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Guangzhou, China -> Central Russia, Russia (rail)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 5 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-0674975",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-0674975",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-3475523",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-3475523",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Ningbo, China -> Central Russia, Russia (road)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: June 2026\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-1010496",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-1010496",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> South Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4800144",
+    "kind": "card",
+    "customer_id": "C030",
+    "tracking": "CS26-4800144",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Shenzhen, China -> Central Russia, Russia (rail)\nCargo: industrial goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2084353",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-2084353",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (air)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: January 2026\nStatus: delayed 5 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2152",
+    "kind": "ticket",
+    "customer_id": "C041",
+    "tracking": "CS26-1893218",
+    "text": "Support ticket 2152, January 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Siberia, Russia. Shipment [TRACKING] from Yiwu, China to Siberia, Russia (rail) contains consumer goods, 100-500 kg. It was sent on January 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment was selected for customs inspection. Estimated delay: 12 days."
+  },
+  {
+    "id": "K-CS26-1893218",
+    "kind": "card",
+    "customer_id": "C041",
+    "tracking": "CS26-1893218",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Yiwu, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 12 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4634662",
+    "kind": "card",
+    "customer_id": "C016",
+    "tracking": "CS26-4634662",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Shenzhen, China -> Volga Region, Russia (road)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1940",
+    "kind": "ticket",
+    "customer_id": "C029",
+    "tracking": "CS26-8825812",
+    "text": "Support ticket 1940, August 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Central Kazakhstan, Kazakhstan. Shipment [TRACKING] from Qingdao, China to Central Kazakhstan, Kazakhstan (road) contains consumer goods, 500-2,000 kg. It was sent on July 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 9 days."
+  },
+  {
+    "id": "K-CS26-1582524",
+    "kind": "card",
+    "customer_id": "C003",
+    "tracking": "CS26-1582524",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-0879109",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-0879109",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Shenzhen, China -> Central Russia, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-9608339",
+    "kind": "card",
+    "customer_id": "C040",
+    "tracking": "CS26-9608339",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 6[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> South Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: September 2026\nStatus: delayed 14 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2410360",
+    "kind": "card",
+    "customer_id": "C034",
+    "tracking": "CS26-2410360",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], West Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> West Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 11 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2634980",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-2634980",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 10 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8825812",
+    "kind": "card",
+    "customer_id": "C029",
+    "tracking": "CS26-8825812",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 9 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1406",
+    "kind": "ticket",
+    "customer_id": "C014",
+    "tracking": "CS26-1198058",
+    "text": "Support ticket 1406, October 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in South Kazakhstan, Kazakhstan. Shipment [TRACKING] from Shanghai, China to South Kazakhstan, Kazakhstan (rail) contains consumer goods, over 2,000 kg. It was sent on October 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 14 days."
+  },
+  {
+    "id": "K-CS26-4765539",
+    "kind": "card",
+    "customer_id": "C033",
+    "tracking": "CS26-4765539",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> South Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: September 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1451",
+    "kind": "ticket",
+    "customer_id": "C016",
+    "tracking": "CS26-5008935",
+    "text": "Support ticket 1451, September 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Ningbo, China -> Volga Region, Russia. The cargo is electronics, 100-500 kg, declared value 20,000-50,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-7922533",
+    "kind": "card",
+    "customer_id": "C016",
+    "tracking": "CS26-7922533",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Guangzhou, China -> Volga Region, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 4 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-3048907",
+    "kind": "card",
+    "customer_id": "C010",
+    "tracking": "CS26-3048907",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 6[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-8950276",
+    "kind": "card",
+    "customer_id": "C033",
+    "tracking": "CS26-8950276",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: October 2026\nStatus: delayed 14 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-9807725",
+    "kind": "card",
+    "customer_id": "C001",
+    "tracking": "CS26-9807725",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Yiwu, China -> Volga Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 15 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2167",
+    "kind": "ticket",
+    "customer_id": "C041",
+    "tracking": "CS26-8872505",
+    "text": "Support ticket 2167, January 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Siberia, Russia. Shipment [TRACKING] from Qingdao, China to Siberia, Russia (rail) contains consumer goods, 100-500 kg. It was sent on January 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 11 days."
+  },
+  {
+    "id": "K-CS26-2044276",
+    "kind": "card",
+    "customer_id": "C029",
+    "tracking": "CS26-2044276",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2191007",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-2191007",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5682698",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-5682698",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> North Kazakhstan, Kazakhstan (road)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: March 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1566777",
+    "kind": "card",
+    "customer_id": "C008",
+    "tracking": "CS26-1566777",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> North Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: April 2026\nStatus: delayed 3 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-3446807",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-3446807",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> South Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-2030966",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-2030966",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Ningbo, China -> Siberia, Russia (road)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8102153",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-8102153",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 15 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-8060593",
+    "kind": "card",
+    "customer_id": "C036",
+    "tracking": "CS26-8060593",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 4 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-3278644",
+    "kind": "card",
+    "customer_id": "C057",
+    "tracking": "CS26-3278644",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 1[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shanghai, China -> Russian Far East, Russia (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-4868949",
+    "kind": "card",
+    "customer_id": "C034",
+    "tracking": "CS26-4868949",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], West Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> West Kazakhstan, Kazakhstan (air)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 14 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-8608154",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-8608154",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> North Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T2224",
+    "kind": "ticket",
+    "customer_id": "C043",
+    "tracking": "CS26-5534221",
+    "text": "Support ticket 2224, August 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Ural Region, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 500-2,000 kg and was sent on August 2026 from Qingdao, China.\nSupport: Shipment [TRACKING] is delayed because packaging was damaged during handling. The estimated delay is 8 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-9033725",
+    "kind": "card",
+    "customer_id": "C007",
+    "tracking": "CS26-9033725",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (road)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: April 2026\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-3371891",
+    "kind": "card",
+    "customer_id": "C032",
+    "tracking": "CS26-3371891",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shenzhen, China -> Russian Far East, Russia (road)\nCargo: electronics, under 100 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 10 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-2726327",
+    "kind": "card",
+    "customer_id": "C006",
+    "tracking": "CS26-2726327",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> Central Kazakhstan, Kazakhstan (air)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 15 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-3909053",
+    "kind": "card",
+    "customer_id": "C057",
+    "tracking": "CS26-3909053",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 1[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Qingdao, China -> Russian Far East, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2134",
+    "kind": "ticket",
+    "customer_id": "C040",
+    "tracking": "CS26-9783594",
+    "text": "Support ticket 2134, February 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in South Kazakhstan, Kazakhstan. Shipment [TRACKING] from Shanghai, China to South Kazakhstan, Kazakhstan (rail) contains consumer goods, 500-2,000 kg. It was sent on January 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: required conformity document is missing. Estimated delay: 10 days."
+  },
+  {
+    "id": "K-CS26-6180018",
+    "kind": "card",
+    "customer_id": "C036",
+    "tracking": "CS26-6180018",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: industrial goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1160289",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-1160289",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Shenzhen, China -> Central Russia, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-9096126",
+    "kind": "card",
+    "customer_id": "C032",
+    "tracking": "CS26-9096126",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Guangzhou, China -> Russian Far East, Russia (sea)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4017343",
+    "kind": "card",
+    "customer_id": "C002",
+    "tracking": "CS26-4017343",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delayed 15 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2011",
+    "kind": "ticket",
+    "customer_id": "C034",
+    "tracking": "CS26-9422943",
+    "text": "Support ticket 2011, May 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell consumer goods in West Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 100-500 kg and was sent on May 2026 from Yiwu, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 3 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "T1136",
+    "kind": "ticket",
+    "customer_id": "C005",
+    "tracking": "CS26-3533779",
+    "text": "Support ticket 1136, May 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in North Kazakhstan, Kazakhstan. Shipment [TRACKING] from Yiwu, China to North Kazakhstan, Kazakhstan (road) contains consumer goods, 100-500 kg. It was sent on May 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 4 days."
+  },
+  {
+    "id": "T2860",
+    "kind": "ticket",
+    "customer_id": "C060",
+    "tracking": "CS26-4695180",
+    "text": "Support ticket 2860, November 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Siberia, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 100-500 kg and was sent on October 2026 from Shenzhen, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 10 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-6969792",
+    "kind": "card",
+    "customer_id": "C055",
+    "tracking": "CS26-6969792",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shenzhen, China -> Siberia, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value under 5,000 USD\nShipment date: September 2026\nStatus: delayed 4 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1949",
+    "kind": "ticket",
+    "customer_id": "C031",
+    "tracking": "CS26-5914963",
+    "text": "Support ticket 1949, January 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Shanghai, China -> North Kazakhstan, Kazakhstan. The cargo is electronics, 100-500 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "T1800",
+    "kind": "ticket",
+    "customer_id": "C025",
+    "tracking": "CS26-5696087",
+    "text": "Support ticket 1800, September 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Ningbo, China -> Volga Region, Russia. The cargo is consumer goods, over 2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-6905438",
+    "kind": "card",
+    "customer_id": "C052",
+    "tracking": "CS26-6905438",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> Central Kazakhstan, Kazakhstan (air)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1841",
+    "kind": "ticket",
+    "customer_id": "C026",
+    "tracking": "CS26-1736473",
+    "text": "Support ticket 1841, March 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Russian Far East, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 100-500 kg and was sent on February 2026 from Yiwu, China.\nSupport: Shipment [TRACKING] is delayed because packaging was damaged during handling. The estimated delay is 6 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-2686631",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-2686631",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: April 2026\nStatus: delayed 5 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-4813613",
+    "kind": "card",
+    "customer_id": "C008",
+    "tracking": "CS26-4813613",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> North Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-7103580",
+    "kind": "card",
+    "customer_id": "C027",
+    "tracking": "CS26-7103580",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: March 2026\nStatus: delayed 6 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2560",
+    "kind": "ticket",
+    "customer_id": "C052",
+    "tracking": "CS26-6949543",
+    "text": "Support ticket 2560, March 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell electronics in Central Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs under 100 kg and was sent on February 2026 from Shenzhen, China.\nSupport: Shipment [TRACKING] is delayed because shipment is waiting in a border crossing queue. The estimated delay is 14 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-8692311",
+    "kind": "card",
+    "customer_id": "C033",
+    "tracking": "CS26-8692311",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: April 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1696",
+    "kind": "ticket",
+    "customer_id": "C021",
+    "tracking": "CS26-9960063",
+    "text": "Support ticket 1696, October 2026\nCustomer: This is [PERSON] from the customer's business. We sell electronics in Central Russia, Russia. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs 100-500 kg and was sent on October 2026 from Qingdao, China.\nSupport: Shipment [TRACKING] is delayed because packaging was damaged during handling. The estimated delay is 11 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "T2067",
+    "kind": "ticket",
+    "customer_id": "C035",
+    "tracking": "CS26-3339637",
+    "text": "Support ticket 2067, January 2026\nCustomer: This is [PERSON] from the customer's business. We sell electronics in Russian Far East, Russia. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs over 2,000 kg and was sent on January 2026 from Shenzhen, China.\nSupport: Shipment [TRACKING] is delayed because required conformity document is missing. The estimated delay is 15 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-8993490",
+    "kind": "card",
+    "customer_id": "C029",
+    "tracking": "CS26-8993490",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-4235884",
+    "kind": "card",
+    "customer_id": "C013",
+    "tracking": "CS26-4235884",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID 1[PHONE], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (air)\nCargo: consumer goods, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1367",
+    "kind": "ticket",
+    "customer_id": "C012",
+    "tracking": "CS26-5709938",
+    "text": "Support ticket 1367, June 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Guangzhou, China -> South Kazakhstan, Kazakhstan. The cargo is electronics, 100-500 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "P01",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: A shipment file normally contains a commercial invoice, packing list and transport document. Additional certificates or declarations may be required depending on the product and destination. Check the current rules before shipping."
+  },
+  {
+    "id": "P06",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: Optional cargo insurance is calculated as a percentage of the declared value. The exact rate and coverage must be confirmed in the shipment contract."
+  },
+  {
+    "id": "K-CS26-8937326",
+    "kind": "card",
+    "customer_id": "C002",
+    "tracking": "CS26-8937326",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (road)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: September 2026\nStatus: delayed 9 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-0432519",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-0432519",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Guangzhou, China -> Central Russia, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6191135",
+    "kind": "card",
+    "customer_id": "C012",
+    "tracking": "CS26-6191135",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-7519121",
+    "kind": "card",
+    "customer_id": "C012",
+    "tracking": "CS26-7519121",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> South Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delayed 12 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4388133",
+    "kind": "card",
+    "customer_id": "C039",
+    "tracking": "CS26-4388133",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> South Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: February 2026\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6949543",
+    "kind": "card",
+    "customer_id": "C052",
+    "tracking": "CS26-6949543",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, under 100 kg, declared value under 5,000 USD\nShipment date: February 2026\nStatus: delayed 14 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2457461",
+    "kind": "card",
+    "customer_id": "C037",
+    "tracking": "CS26-2457461",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: February 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-8249789",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-8249789",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Guangzhou, China -> Ural Region, Russia (air)\nCargo: consumer goods, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 8 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-2345069",
+    "kind": "card",
+    "customer_id": "C020",
+    "tracking": "CS26-2345069",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Ningbo, China -> Siberia, Russia (rail)\nCargo: consumer goods, under 100 kg, declared value under 5,000 USD\nShipment date: August 2026\nStatus: delayed 5 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7225192",
+    "kind": "card",
+    "customer_id": "C024",
+    "tracking": "CS26-7225192",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: April 2026\nStatus: delayed 15 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-9154137",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-9154137",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Shenzhen, China -> Central Russia, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 14 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6658817",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-6658817",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Qingdao, China -> Ural Region, Russia (rail)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: April 2026\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4049282",
+    "kind": "card",
+    "customer_id": "C012",
+    "tracking": "CS26-4049282",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> South Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 10 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1630140",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-1630140",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> North Kazakhstan, Kazakhstan (air)\nCargo: industrial goods, 100-500 kg, declared value under 5,000 USD\nShipment date: August 2026\nStatus: delayed 5 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-5914963",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-5914963",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> North Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 8 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T2127",
+    "kind": "ticket",
+    "customer_id": "C039",
+    "tracking": "CS26-4388133",
+    "text": "Support ticket 2127, March 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in South Kazakhstan, Kazakhstan. Shipment [TRACKING] from Shanghai, China to South Kazakhstan, Kazakhstan (road) contains consumer goods, 100-500 kg. It was sent on February 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment was selected for customs inspection. Estimated delay: 13 days."
+  },
+  {
+    "id": "K-CS26-9450458",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-9450458",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 5 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-5709938",
+    "kind": "card",
+    "customer_id": "C012",
+    "tracking": "CS26-5709938",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 4 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-1061446",
+    "kind": "card",
+    "customer_id": "C047",
+    "tracking": "CS26-1061446",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shenzhen, China -> Russian Far East, Russia (sea)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1306",
+    "kind": "ticket",
+    "customer_id": "C010",
+    "tracking": "CS26-8961107",
+    "text": "Support ticket 1306, January 2026\nCustomer: This is [PERSON] from the customer's business. We sell industrial goods in South Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains industrial goods, weighs 500-2,000 kg and was sent on January 2026 from Guangzhou, China.\nSupport: Shipment [TRACKING] is delayed because packaging was damaged during handling. The estimated delay is 10 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "P04",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: Border queues may affect road and rail schedules for shipments entering Russia or Kazakhstan. Customers should be informed when a route changes."
+  },
+  {
+    "id": "K-CS26-3607450",
+    "kind": "card",
+    "customer_id": "C059",
+    "tracking": "CS26-3607450",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Yiwu, China -> Central Russia, Russia (road)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-9170395",
+    "kind": "card",
+    "customer_id": "C018",
+    "tracking": "CS26-9170395",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shanghai, China -> Russian Far East, Russia (sea)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: October 2026\nStatus: delayed 14 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-4348512",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-4348512",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shenzhen, China -> Siberia, Russia (road)\nCargo: electronics, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: September 2026\nStatus: delayed 10 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1228",
+    "kind": "ticket",
+    "customer_id": "C008",
+    "tracking": "CS26-1566777",
+    "text": "Support ticket 1228, May 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in North Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 100-500 kg and was sent on April 2026 from Yiwu, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 3 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-7925622",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-7925622",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 4[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Shanghai, China -> Ural Region, Russia (rail)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delayed 10 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-9255099",
+    "kind": "card",
+    "customer_id": "C032",
+    "tracking": "CS26-9255099",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Qingdao, China -> Russian Far East, Russia (sea)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: May 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1145",
+    "kind": "ticket",
+    "customer_id": "C006",
+    "tracking": "CS26-2726327",
+    "text": "Support ticket 1145, July 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Shenzhen, China -> Central Kazakhstan, Kazakhstan. The cargo is consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-5455706",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-5455706",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 15 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-3431161",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-3431161",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Qingdao, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2390",
+    "kind": "ticket",
+    "customer_id": "C047",
+    "tracking": "CS26-8318184",
+    "text": "Support ticket 2390, March 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell industrial goods in Russian Far East, Russia. Could you check tracking number [TRACKING]? The shipment contains industrial goods, weighs 500-2,000 kg and was sent on March 2026 from Shanghai, China.\nSupport: Shipment [TRACKING] is delayed because required conformity document is missing. The estimated delay is 8 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-6906258",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-6906258",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-7017921",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-7017921",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Yiwu, China -> Central Russia, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delayed 4 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1177",
+    "kind": "ticket",
+    "customer_id": "C006",
+    "tracking": "CS26-7210624",
+    "text": "Support ticket 1177, February 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Guangzhou, China -> Central Kazakhstan, Kazakhstan. The cargo is consumer goods, 100-500 kg, declared value under 5,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-5696087",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-5696087",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Ningbo, China -> Volga Region, Russia (rail)\nCargo: consumer goods, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2480",
+    "kind": "ticket",
+    "customer_id": "C050",
+    "tracking": "CS26-5905327",
+    "text": "Support ticket 2480, May 2026\nCustomer: This is [PERSON] from the customer's business. We sell electronics in Central Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs 100-500 kg and was sent on May 2026 from Qingdao, China.\nSupport: Shipment [TRACKING] is delayed because invoice weight does not match the measured weight. The estimated delay is 5 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-6847048",
+    "kind": "card",
+    "customer_id": "C020",
+    "tracking": "CS26-6847048",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Guangzhou, China -> Siberia, Russia (air)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8745141",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-8745141",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Guangzhou, China -> Central Russia, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T2478",
+    "kind": "ticket",
+    "customer_id": "C050",
+    "tracking": "CS26-5254384",
+    "text": "Support ticket 2478, July 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Shanghai, China -> Central Kazakhstan, Kazakhstan. The cargo is electronics, 100-500 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-8430894",
+    "kind": "card",
+    "customer_id": "C039",
+    "tracking": "CS26-8430894",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> South Kazakhstan, Kazakhstan (air)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 5 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-4278117",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-4278117",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Guangzhou, China -> Central Russia, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1058651",
+    "kind": "card",
+    "customer_id": "C030",
+    "tracking": "CS26-1058651",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Yiwu, China -> Central Russia, Russia (road)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: April 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-9570049",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-9570049",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Guangzhou, China -> Siberia, Russia (air)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2321942",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-2321942",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (road)\nCargo: electronics, under 100 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1737893",
+    "kind": "card",
+    "customer_id": "C005",
+    "tracking": "CS26-1737893",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> North Kazakhstan, Kazakhstan (air)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: February 2026\nStatus: delayed 7 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1802",
+    "kind": "ticket",
+    "customer_id": "C026",
+    "tracking": "CS26-6858012",
+    "text": "Support ticket 1802, June 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Russian Far East, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 100-500 kg and was sent on June 2026 from Ningbo, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 13 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "P05",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: A damage claim should include photos, shipment details and a signed delivery note. The customer should contact support as soon as the damage is found."
+  },
+  {
+    "id": "K-CS26-4886520",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-4886520",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 15 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-1512187",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-1512187",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> North Kazakhstan, Kazakhstan (air)\nCargo: industrial goods, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: March 2026\nStatus: delayed 8 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-0609681",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-0609681",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 4[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Shenzhen, China -> Ural Region, Russia (air)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T2437",
+    "kind": "ticket",
+    "customer_id": "C048",
+    "tracking": "CS26-2586094",
+    "text": "Support ticket 2437, November 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Ningbo, China -> Central Russia, Russia. The cargo is consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "K-CS26-5013715",
+    "kind": "card",
+    "customer_id": "C059",
+    "tracking": "CS26-5013715",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Qingdao, China -> Central Russia, Russia (rail)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2549",
+    "kind": "ticket",
+    "customer_id": "C052",
+    "tracking": "CS26-2453557",
+    "text": "Support ticket 2549, July 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell electronics in Central Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs 100-500 kg and was sent on July 2026 from Qingdao, China.\nSupport: Shipment [TRACKING] is delayed because required conformity document is missing. The estimated delay is 7 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "T2319",
+    "kind": "ticket",
+    "customer_id": "C045",
+    "tracking": "CS26-3546989",
+    "text": "Support ticket 2319, January 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Shenzhen, China -> Central Kazakhstan, Kazakhstan. The cargo is consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-7072684",
+    "kind": "card",
+    "customer_id": "C010",
+    "tracking": "CS26-7072684",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 6[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: industrial goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-5861544",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-5861544",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Shenzhen, China -> Volga Region, Russia (rail)\nCargo: consumer goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: March 2026\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5724909",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-5724909",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (rail)\nCargo: electronics, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: February 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-8576076",
+    "kind": "card",
+    "customer_id": "C008",
+    "tracking": "CS26-8576076",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> North Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: May 2026\nStatus: delayed 8 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-6626978",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-6626978",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Guangzhou, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-2448176",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-2448176",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Guangzhou, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1086",
+    "kind": "ticket",
+    "customer_id": "C003",
+    "tracking": "CS26-1651177",
+    "text": "Support ticket 1086, February 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in South Kazakhstan, Kazakhstan. Shipment [TRACKING] from Ningbo, China to South Kazakhstan, Kazakhstan (rail) contains consumer goods, 100-500 kg. It was sent on February 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment was selected for customs inspection. Estimated delay: 10 days."
+  },
+  {
+    "id": "K-CS26-0790481",
+    "kind": "card",
+    "customer_id": "C001",
+    "tracking": "CS26-0790481",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Shanghai, China -> Volga Region, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-9363140",
+    "kind": "card",
+    "customer_id": "C037",
+    "tracking": "CS26-9363140",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shenzhen, China -> Siberia, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: April 2026\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-6520395",
+    "kind": "card",
+    "customer_id": "C020",
+    "tracking": "CS26-6520395",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 12 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T2714",
+    "kind": "ticket",
+    "customer_id": "C056",
+    "tracking": "CS26-7202871",
+    "text": "Support ticket 2714, November 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Shanghai, China -> Volga Region, Russia. The cargo is consumer goods, 100-500 kg, declared value under 5,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "T2251",
+    "kind": "ticket",
+    "customer_id": "C043",
+    "tracking": "CS26-2448176",
+    "text": "Support ticket 2251, November 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Guangzhou, China -> Ural Region, Russia. The cargo is consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-7115687",
+    "kind": "card",
+    "customer_id": "C041",
+    "tracking": "CS26-7115687",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delayed 15 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2813",
+    "kind": "ticket",
+    "customer_id": "C059",
+    "tracking": "CS26-3607450",
+    "text": "Support ticket 2813, May 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Yiwu, China -> Central Russia, Russia. The cargo is electronics, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-2223098",
+    "kind": "card",
+    "customer_id": "C046",
+    "tracking": "CS26-2223098",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 1[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: September 2026\nStatus: delayed 4 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2514",
+    "kind": "ticket",
+    "customer_id": "C051",
+    "tracking": "CS26-4494430",
+    "text": "Support ticket 2514, February 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Ningbo, China -> South Kazakhstan, Kazakhstan. The cargo is consumer goods, 100-500 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-2011363",
+    "kind": "card",
+    "customer_id": "C004",
+    "tracking": "CS26-2011363",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Qingdao, China -> Central Russia, Russia (air)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1536",
+    "kind": "ticket",
+    "customer_id": "C018",
+    "tracking": "CS26-4195951",
+    "text": "Support ticket 1536, August 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Russian Far East, Russia. Shipment [TRACKING] from Guangzhou, China to Russian Far East, Russia (rail) contains industrial goods, 500-2,000 kg. It was sent on July 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 9 days."
+  },
+  {
+    "id": "K-CS26-8212178",
+    "kind": "card",
+    "customer_id": "C050",
+    "tracking": "CS26-8212178",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-3470105",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-3470105",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Ningbo, China -> Siberia, Russia (road)\nCargo: electronics, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: October 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-6041876",
+    "kind": "card",
+    "customer_id": "C056",
+    "tracking": "CS26-6041876",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Ningbo, China -> Volga Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value under 5,000 USD\nShipment date: March 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T2214",
+    "kind": "ticket",
+    "customer_id": "C042",
+    "tracking": "CS26-4278117",
+    "text": "Support ticket 2214, June 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is industrial goods. The route is Guangzhou, China -> Central Russia, Russia. The cargo is industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "P02",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo service estimates: air shipments are usually planned for 3-7 days. Rail shipments from China to major Russian or Kazakhstan hubs are planned for 18-30 days. Actual time depends on route, border conditions and customs processing."
+  },
+  {
+    "id": "T2566",
+    "kind": "ticket",
+    "customer_id": "C053",
+    "tracking": "CS26-2777050",
+    "text": "Support ticket 2566, April 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Qingdao, China -> Siberia, Russia. The cargo is consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-0628578",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-0628578",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 4[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Qingdao, China -> Ural Region, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1186",
+    "kind": "ticket",
+    "customer_id": "C007",
+    "tracking": "CS26-9033725",
+    "text": "Support ticket 1186, April 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Qingdao, China -> Siberia, Russia. The cargo is electronics, 100-500 kg, declared value 20,000-50,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-7202871",
+    "kind": "card",
+    "customer_id": "C056",
+    "tracking": "CS26-7202871",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Shanghai, China -> Volga Region, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: October 2026\nStatus: delayed 11 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-2351868",
+    "kind": "card",
+    "customer_id": "C003",
+    "tracking": "CS26-2351868",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-4960015",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-4960015",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> North Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1974",
+    "kind": "ticket",
+    "customer_id": "C032",
+    "tracking": "CS26-9096126",
+    "text": "Support ticket 1974, April 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell electronics in Russian Far East, Russia. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs 100-500 kg and was sent on March 2026 from Guangzhou, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 4 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-8468772",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-8468772",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (rail)\nCargo: electronics, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: March 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T2548",
+    "kind": "ticket",
+    "customer_id": "C051",
+    "tracking": "CS26-7446596",
+    "text": "Support ticket 2548, April 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Guangzhou, China -> South Kazakhstan, Kazakhstan. The cargo is consumer goods, under 100 kg, declared value under 5,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "T2094",
+    "kind": "ticket",
+    "customer_id": "C036",
+    "tracking": "CS26-8060593",
+    "text": "Support ticket 2094, April 2026\nCustomer: This is [PERSON] from the customer's business. We sell industrial goods in South Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains industrial goods, weighs 500-2,000 kg and was sent on April 2026 from Qingdao, China.\nSupport: Shipment [TRACKING] is delayed because invoice weight does not match the measured weight. The estimated delay is 4 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-4476583",
+    "kind": "card",
+    "customer_id": "C001",
+    "tracking": "CS26-4476583",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Qingdao, China -> Volga Region, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delayed 14 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-9960063",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-9960063",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Qingdao, China -> Central Russia, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-5254384",
+    "kind": "card",
+    "customer_id": "C050",
+    "tracking": "CS26-5254384",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-8479670",
+    "kind": "card",
+    "customer_id": "C058",
+    "tracking": "CS26-8479670",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Guangzhou, China -> Volga Region, Russia (rail)\nCargo: electronics, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1530497",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-1530497",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-6373495",
+    "kind": "card",
+    "customer_id": "C047",
+    "tracking": "CS26-6373495",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Qingdao, China -> Russian Far East, Russia (road)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1716",
+    "kind": "ticket",
+    "customer_id": "C022",
+    "tracking": "CS26-5455706",
+    "text": "Support ticket 1716, September 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Ural Region, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 500-2,000 kg and was sent on August 2026 from Yiwu, China.\nSupport: Shipment [TRACKING] is delayed because invoice weight does not match the measured weight. The estimated delay is 15 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-8821696",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-8821696",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1340",
+    "kind": "ticket",
+    "customer_id": "C012",
+    "tracking": "CS26-4049282",
+    "text": "Support ticket 1340, May 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in South Kazakhstan, Kazakhstan. Shipment [TRACKING] from Qingdao, China to South Kazakhstan, Kazakhstan (road) contains electronics, 100-500 kg. It was sent on April 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 10 days."
+  },
+  {
+    "id": "K-CS26-5442241",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-5442241",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7713146",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-7713146",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Ningbo, China -> Siberia, Russia (road)\nCargo: electronics, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: September 2026\nStatus: delayed 15 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-5569946",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-5569946",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Guangzhou, China -> Russian Far East, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5174467",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-5174467",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Qingdao, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1474",
+    "kind": "ticket",
+    "customer_id": "C016",
+    "tracking": "CS26-1970754",
+    "text": "Support ticket 1474, June 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Shanghai, China -> Volga Region, Russia. The cargo is electronics, under 100 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-5534221",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-5534221",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Qingdao, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 8 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-5294819",
+    "kind": "card",
+    "customer_id": "C030",
+    "tracking": "CS26-5294819",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Qingdao, China -> Central Russia, Russia (air)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: September 2026\nStatus: delayed 6 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-3882808",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-3882808",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-6296605",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-6296605",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shenzhen, China -> Siberia, Russia (rail)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 13 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1843",
+    "kind": "ticket",
+    "customer_id": "C027",
+    "tracking": "CS26-7103580",
+    "text": "Support ticket 1843, March 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Siberia, Russia. Shipment [TRACKING] from Shanghai, China to Siberia, Russia (road) contains consumer goods, 100-500 kg. It was sent on March 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment was selected for customs inspection. Estimated delay: 6 days."
+  },
+  {
+    "id": "T2207",
+    "kind": "ticket",
+    "customer_id": "C042",
+    "tracking": "CS26-2421820",
+    "text": "Support ticket 2207, July 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is industrial goods. The route is Shanghai, China -> Central Russia, Russia. The cargo is industrial goods, 100-500 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-7339571",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-7339571",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T2383",
+    "kind": "ticket",
+    "customer_id": "C046",
+    "tracking": "CS26-3827527",
+    "text": "Support ticket 2383, November 2026\nCustomer: This is [PERSON] from the customer's business. We sell industrial goods in South Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains industrial goods, weighs 500-2,000 kg and was sent on October 2026 from Ningbo, China.\nSupport: Shipment [TRACKING] is delayed because shipment is waiting in a border crossing queue. The estimated delay is 7 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-7132912",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-7132912",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2670",
+    "kind": "ticket",
+    "customer_id": "C054",
+    "tracking": "CS26-9450458",
+    "text": "Support ticket 2670, July 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Qingdao, China -> South Kazakhstan, Kazakhstan. The cargo is electronics, 100-500 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "T1906",
+    "kind": "ticket",
+    "customer_id": "C029",
+    "tracking": "CS26-8993490",
+    "text": "Support ticket 1906, March 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Central Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 500-2,000 kg and was sent on March 2026 from Ningbo, China.\nSupport: Shipment [TRACKING] is delayed because shipment is waiting in a border crossing queue. The estimated delay is 8 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-5075395",
+    "kind": "card",
+    "customer_id": "C005",
+    "tracking": "CS26-5075395",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> North Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-3546989",
+    "kind": "card",
+    "customer_id": "C045",
+    "tracking": "CS26-3546989",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> Central Kazakhstan, Kazakhstan (air)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1889",
+    "kind": "ticket",
+    "customer_id": "C028",
+    "tracking": "CS26-8655523",
+    "text": "Support ticket 1889, March 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Siberia, Russia. Shipment [TRACKING] from Ningbo, China to Siberia, Russia (road) contains electronics, 100-500 kg. It was sent on March 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 5 days."
+  },
+  {
+    "id": "K-CS26-0447065",
+    "kind": "card",
+    "customer_id": "C036",
+    "tracking": "CS26-0447065",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> South Kazakhstan, Kazakhstan (road)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 12 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1770",
+    "kind": "ticket",
+    "customer_id": "C024",
+    "tracking": "CS26-7225192",
+    "text": "Support ticket 1770, May 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Qingdao, China -> Central Kazakhstan, Kazakhstan. The cargo is electronics, over 2,000 kg, declared value 20,000-50,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "K-CS26-7446596",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-7446596",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, under 100 kg, declared value under 5,000 USD\nShipment date: April 2026\nStatus: delayed 11 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2350",
+    "kind": "ticket",
+    "customer_id": "C045",
+    "tracking": "CS26-2419132",
+    "text": "Support ticket 2350, May 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Central Kazakhstan, Kazakhstan. Shipment [TRACKING] from Ningbo, China to Central Kazakhstan, Kazakhstan (road) contains consumer goods, 500-2,000 kg. It was sent on May 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: invoice weight does not match the measured weight. Estimated delay: 9 days."
+  },
+  {
+    "id": "K-CS26-8833734",
+    "kind": "card",
+    "customer_id": "C027",
+    "tracking": "CS26-8833734",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Guangzhou, China -> Siberia, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 5 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1996",
+    "kind": "ticket",
+    "customer_id": "C033",
+    "tracking": "CS26-8950276",
+    "text": "Support ticket 1996, October 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Ningbo, China -> South Kazakhstan, Kazakhstan. The cargo is consumer goods, 100-500 kg, declared value under 5,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "T1234",
+    "kind": "ticket",
+    "customer_id": "C009",
+    "tracking": "CS26-4348512",
+    "text": "Support ticket 1234, September 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell electronics in Siberia, Russia. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs 500-2,000 kg and was sent on September 2026 from Shenzhen, China.\nSupport: Shipment [TRACKING] is delayed because invoice weight does not match the measured weight. The estimated delay is 10 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-8235577",
+    "kind": "card",
+    "customer_id": "C013",
+    "tracking": "CS26-8235577",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID 1[PHONE], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Guangzhou, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: August 2026\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1970754",
+    "kind": "card",
+    "customer_id": "C016",
+    "tracking": "CS26-1970754",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Shanghai, China -> Volga Region, Russia (road)\nCargo: electronics, under 100 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-5851946",
+    "kind": "card",
+    "customer_id": "C037",
+    "tracking": "CS26-5851946",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (road)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1417",
+    "kind": "ticket",
+    "customer_id": "C014",
+    "tracking": "CS26-9895027",
+    "text": "Support ticket 1417, September 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell consumer goods in South Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 500-2,000 kg and was sent on September 2026 from Shenzhen, China.\nSupport: Shipment [TRACKING] is delayed because packaging was damaged during handling. The estimated delay is 5 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-4609384",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-4609384",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Guangzhou, China -> Ural Region, Russia (road)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T2631",
+    "kind": "ticket",
+    "customer_id": "C054",
+    "tracking": "CS26-3446807",
+    "text": "Support ticket 2631, July 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in South Kazakhstan, Kazakhstan. Shipment [TRACKING] from Guangzhou, China to South Kazakhstan, Kazakhstan (road) contains electronics, 100-500 kg. It was sent on July 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: packaging was damaged during handling. Estimated delay: 10 days."
+  },
+  {
+    "id": "K-CS26-9460859",
+    "kind": "card",
+    "customer_id": "C040",
+    "tracking": "CS26-9460859",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 6[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 3 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-9103209",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-9103209",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Qingdao, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-7096887",
+    "kind": "card",
+    "customer_id": "C004",
+    "tracking": "CS26-7096887",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Ningbo, China -> Central Russia, Russia (road)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1947320",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-1947320",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-0514340",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-0514340",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Shenzhen, China -> Ural Region, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1737",
+    "kind": "ticket",
+    "customer_id": "C023",
+    "tracking": "CS26-0514340",
+    "text": "Support ticket 1737, July 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Shenzhen, China -> Ural Region, Russia. The cargo is electronics, 100-500 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-4195951",
+    "kind": "card",
+    "customer_id": "C018",
+    "tracking": "CS26-4195951",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Guangzhou, China -> Russian Far East, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 9 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8580255",
+    "kind": "card",
+    "customer_id": "C007",
+    "tracking": "CS26-8580255",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Yiwu, China -> Siberia, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: May 2026\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-7575834",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-7575834",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 8 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1993318",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-1993318",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Guangzhou, China -> Russian Far East, Russia (sea)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-6264956",
+    "kind": "card",
+    "customer_id": "C002",
+    "tracking": "CS26-6264956",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1723",
+    "kind": "ticket",
+    "customer_id": "C022",
+    "tracking": "CS26-7575834",
+    "text": "Support ticket 1723, August 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Ural Region, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 500-2,000 kg and was sent on August 2026 from Yiwu, China.\nSupport: Shipment [TRACKING] is delayed because shipment is waiting in a border crossing queue. The estimated delay is 8 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-4107776",
+    "kind": "card",
+    "customer_id": "C008",
+    "tracking": "CS26-4107776",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> North Kazakhstan, Kazakhstan (air)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: October 2026\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-8961107",
+    "kind": "card",
+    "customer_id": "C010",
+    "tracking": "CS26-8961107",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 6[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: January 2026\nStatus: delayed 10 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-6166651",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-6166651",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 12 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-9895027",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-9895027",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> South Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delayed 5 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-1795437",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-1795437",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Shenzhen, China -> Ural Region, Russia (air)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: April 2026\nStatus: delayed 7 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-4841933",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-4841933",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Ningbo, China -> Russian Far East, Russia (sea)\nCargo: electronics, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1054",
+    "kind": "ticket",
+    "customer_id": "C002",
+    "tracking": "CS26-3553384",
+    "text": "Support ticket 1054, May 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Qingdao, China -> Ural Region, Russia. The cargo is electronics, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-4893511",
+    "kind": "card",
+    "customer_id": "C058",
+    "tracking": "CS26-4893511",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Shenzhen, China -> Volga Region, Russia (rail)\nCargo: electronics, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: July 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-0128967",
+    "kind": "card",
+    "customer_id": "C024",
+    "tracking": "CS26-0128967",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: May 2026\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-2777050",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-2777050",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 4 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-3339637",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-3339637",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shenzhen, China -> Russian Far East, Russia (rail)\nCargo: electronics, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: January 2026\nStatus: delayed 15 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1657",
+    "kind": "ticket",
+    "customer_id": "C021",
+    "tracking": "CS26-3475523",
+    "text": "Support ticket 1657, July 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Ningbo, China -> Central Russia, Russia. The cargo is electronics, 100-500 kg, declared value 20,000-50,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "T1393",
+    "kind": "ticket",
+    "customer_id": "C013",
+    "tracking": "CS26-8961299",
+    "text": "Support ticket 1393, October 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Ural Region, Russia. Shipment [TRACKING] from Guangzhou, China to Ural Region, Russia (rail) contains consumer goods, 500-2,000 kg. It was sent on September 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: packaging was damaged during handling. Estimated delay: 13 days."
+  },
+  {
+    "id": "T2283",
+    "kind": "ticket",
+    "customer_id": "C044",
+    "tracking": "CS26-3882808",
+    "text": "Support ticket 2283, October 2026\nCustomer: This is [PERSON] from the customer's business. We sell industrial goods in Ural Region, Russia. Could you check tracking number [TRACKING]? The shipment contains industrial goods, weighs 500-2,000 kg and was sent on September 2026 from Ningbo, China.\nSupport: Shipment [TRACKING] is delayed because shipment is waiting in a border crossing queue. The estimated delay is 13 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-3346315",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-3346315",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 4[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (road)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: January 2026\nStatus: delayed 6 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-3800761",
+    "kind": "card",
+    "customer_id": "C027",
+    "tracking": "CS26-3800761",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (air)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: February 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-4695180",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-4695180",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shenzhen, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: October 2026\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6849452",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-6849452",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Guangzhou, China -> Central Russia, Russia (rail)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: September 2026\nStatus: delayed 7 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-5905327",
+    "kind": "card",
+    "customer_id": "C050",
+    "tracking": "CS26-5905327",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 5 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T1031",
+    "kind": "ticket",
+    "customer_id": "C001",
+    "tracking": "CS26-4476583",
+    "text": "Support ticket 1031, July 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Volga Region, Russia. Shipment [TRACKING] from Qingdao, China to Volga Region, Russia (road) contains consumer goods, 500-2,000 kg. It was sent on July 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 14 days."
+  },
+  {
+    "id": "K-CS26-7344365",
+    "kind": "card",
+    "customer_id": "C026",
+    "tracking": "CS26-7344365",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shenzhen, China -> Russian Far East, Russia (air)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 9 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2419132",
+    "kind": "card",
+    "customer_id": "C045",
+    "tracking": "CS26-2419132",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 9 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-7167236",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-7167236",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Qingdao, China -> Central Russia, Russia (road)\nCargo: industrial goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 9 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8106820",
+    "kind": "card",
+    "customer_id": "C044",
+    "tracking": "CS26-8106820",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (road)\nCargo: industrial goods, 100-500 kg, declared value under 5,000 USD\nShipment date: September 2026\nStatus: delayed 14 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7852574",
+    "kind": "card",
+    "customer_id": "C001",
+    "tracking": "CS26-7852574",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Qingdao, China -> Volga Region, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-4382463",
+    "kind": "card",
+    "customer_id": "C007",
+    "tracking": "CS26-4382463",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shenzhen, China -> Siberia, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 9 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-2421820",
+    "kind": "card",
+    "customer_id": "C042",
+    "tracking": "CS26-2421820",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Shanghai, China -> Central Russia, Russia (road)\nCargo: industrial goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2574265",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-2574265",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> North Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1639",
+    "kind": "ticket",
+    "customer_id": "C020",
+    "tracking": "CS26-2345069",
+    "text": "Support ticket 1639, August 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Ningbo, China -> Siberia, Russia. The cargo is consumer goods, under 100 kg, declared value under 5,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-4035998",
+    "kind": "card",
+    "customer_id": "C029",
+    "tracking": "CS26-4035998",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "P03",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: A customs inspection can add several days to a shipment. The operations team contacts the customer if additional documents are requested."
+  },
+  {
+    "id": "K-CS26-7159911",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-7159911",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: March 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-0018225",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-0018225",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Yiwu, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: April 2026\nStatus: delayed 3 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1328",
+    "kind": "ticket",
+    "customer_id": "C011",
+    "tracking": "CS26-1921542",
+    "text": "Support ticket 1328, March 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Siberia, Russia. Shipment [TRACKING] from Shenzhen, China to Siberia, Russia (road) contains electronics, 500-2,000 kg. It was sent on February 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: required conformity document is missing. Estimated delay: 12 days."
+  },
+  {
+    "id": "K-CS26-9340543",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-9340543",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Qingdao, China -> Ural Region, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 15 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5941939",
+    "kind": "card",
+    "customer_id": "C024",
+    "tracking": "CS26-5941939",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T2126",
+    "kind": "ticket",
+    "customer_id": "C038",
+    "tracking": "CS26-0628578",
+    "text": "Support ticket 2126, June 2026\nCustomer: This is [PERSON] from the customer's business. We sell electronics in Ural Region, Russia. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs 100-500 kg and was sent on June 2026 from Qingdao, China.\nSupport: Shipment [TRACKING] is delayed because shipment is waiting in a border crossing queue. The estimated delay is 11 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-1651177",
+    "kind": "card",
+    "customer_id": "C003",
+    "tracking": "CS26-1651177",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delayed 10 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-7609207",
+    "kind": "card",
+    "customer_id": "C034",
+    "tracking": "CS26-7609207",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], West Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> West Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, under 100 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delayed 12 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1921542",
+    "kind": "card",
+    "customer_id": "C011",
+    "tracking": "CS26-1921542",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shenzhen, China -> Siberia, Russia (road)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-6536772",
+    "kind": "card",
+    "customer_id": "C046",
+    "tracking": "CS26-6536772",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 1[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: industrial goods, 100-500 kg, declared value under 5,000 USD\nShipment date: May 2026\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-7630712",
+    "kind": "card",
+    "customer_id": "C015",
+    "tracking": "CS26-7630712",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-5008935",
+    "kind": "card",
+    "customer_id": "C016",
+    "tracking": "CS26-5008935",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Ningbo, China -> Volga Region, Russia (road)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: August 2026\nStatus: delayed 10 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-5891254",
+    "kind": "card",
+    "customer_id": "C007",
+    "tracking": "CS26-5891254",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Yiwu, China -> Siberia, Russia (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1429",
+    "kind": "ticket",
+    "customer_id": "C015",
+    "tracking": "CS26-0674975",
+    "text": "Support ticket 1429, August 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Ural Region, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 500-2,000 kg and was sent on August 2026 from Ningbo, China.\nSupport: Shipment [TRACKING] is delayed because required conformity document is missing. The estimated delay is 9 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "T2139",
+    "kind": "ticket",
+    "customer_id": "C040",
+    "tracking": "CS26-9608339",
+    "text": "Support ticket 2139, October 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in South Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 100-500 kg and was sent on September 2026 from Guangzhou, China.\nSupport: Shipment [TRACKING] is delayed because required conformity document is missing. The estimated delay is 14 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-9590807",
+    "kind": "card",
+    "customer_id": "C026",
+    "tracking": "CS26-9590807",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shanghai, China -> Russian Far East, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-2589751",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-2589751",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Qingdao, China -> Russian Far East, Russia (sea)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 4 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-5512415",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-5512415",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shanghai, China -> Russian Far East, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 11 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T1989",
+    "kind": "ticket",
+    "customer_id": "C032",
+    "tracking": "CS26-3371891",
+    "text": "Support ticket 1989, February 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Shenzhen, China -> Russian Far East, Russia. The cargo is electronics, under 100 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "T1602",
+    "kind": "ticket",
+    "customer_id": "C019",
+    "tracking": "CS26-1512187",
+    "text": "Support ticket 1602, March 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in North Kazakhstan, Kazakhstan. Shipment [TRACKING] from Ningbo, China to North Kazakhstan, Kazakhstan (air) contains industrial goods, 500-2,000 kg. It was sent on March 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: required conformity document is missing. Estimated delay: 8 days."
+  },
+  {
+    "id": "K-CS26-9783594",
+    "kind": "card",
+    "customer_id": "C040",
+    "tracking": "CS26-9783594",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 6[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 10 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1494",
+    "kind": "ticket",
+    "customer_id": "C017",
+    "tracking": "CS26-1651601",
+    "text": "Support ticket 1494, August 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Yiwu, China -> Russian Far East, Russia. The cargo is consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: packaging was damaged during handling."
+  },
+  {
+    "id": "K-CS26-5064462",
+    "kind": "card",
+    "customer_id": "C053",
+    "tracking": "CS26-5064462",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delayed 13 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-3619565",
+    "kind": "card",
+    "customer_id": "C055",
+    "tracking": "CS26-3619565",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delayed 11 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6907345",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-6907345",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> South Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: February 2026\nStatus: delayed 12 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2455",
+    "kind": "ticket",
+    "customer_id": "C049",
+    "tracking": "CS26-1930810",
+    "text": "Support ticket 2455, April 2026\nCustomer: This is [PERSON] from the customer's business. We sell electronics in Central Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs 500-2,000 kg and was sent on March 2026 from Guangzhou, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 11 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-6912082",
+    "kind": "card",
+    "customer_id": "C060",
+    "tracking": "CS26-6912082",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Guangzhou, China -> Siberia, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 13 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2692",
+    "kind": "ticket",
+    "customer_id": "C055",
+    "tracking": "CS26-1109227",
+    "text": "Support ticket 2692, April 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Shanghai, China -> Siberia, Russia. The cargo is consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-7895137",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-7895137",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Qingdao, China -> Russian Far East, Russia (sea)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-9284454",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-9284454",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> South Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: January 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-9096526",
+    "kind": "card",
+    "customer_id": "C004",
+    "tracking": "CS26-9096526",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Ningbo, China -> Central Russia, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 5 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8289908",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-8289908",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Ningbo, China -> Volga Region, Russia (rail)\nCargo: consumer goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: August 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-3827527",
+    "kind": "card",
+    "customer_id": "C046",
+    "tracking": "CS26-3827527",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 1[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 7 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-4651899",
+    "kind": "card",
+    "customer_id": "C021",
+    "tracking": "CS26-4651899",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Yiwu, China -> Central Russia, Russia (road)\nCargo: electronics, under 100 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-6136730",
+    "kind": "card",
+    "customer_id": "C035",
+    "tracking": "CS26-6136730",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shenzhen, China -> Russian Far East, Russia (road)\nCargo: electronics, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 11 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "K-CS26-1969410",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-1969410",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> South Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: October 2026\nStatus: delayed 12 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1572",
+    "kind": "ticket",
+    "customer_id": "C019",
+    "tracking": "CS26-6667458",
+    "text": "Support ticket 1572, July 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is industrial goods. The route is Yiwu, China -> North Kazakhstan, Kazakhstan. The cargo is industrial goods, over 2,000 kg, declared value 20,000-50,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment was selected for customs inspection."
+  },
+  {
+    "id": "K-CS26-2518002",
+    "kind": "card",
+    "customer_id": "C056",
+    "tracking": "CS26-2518002",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Shanghai, China -> Volga Region, Russia (rail)\nCargo: consumer goods, under 100 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delayed 14 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6426265",
+    "kind": "card",
+    "customer_id": "C009",
+    "tracking": "CS26-6426265",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (road)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: July 2026\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8872505",
+    "kind": "card",
+    "customer_id": "C041",
+    "tracking": "CS26-8872505",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 11 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2896693",
+    "kind": "card",
+    "customer_id": "C032",
+    "tracking": "CS26-2896693",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Yiwu, China -> Russian Far East, Russia (road)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: June 2026\nStatus: delayed 11 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-3553384",
+    "kind": "card",
+    "customer_id": "C002",
+    "tracking": "CS26-3553384",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Qingdao, China -> Ural Region, Russia (air)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T2723",
+    "kind": "ticket",
+    "customer_id": "C057",
+    "tracking": "CS26-3278644",
+    "text": "Support ticket 2723, April 2026\nCustomer: This is [PERSON] from the customer's business. We sell electronics in Russian Far East, Russia. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs 100-500 kg and was sent on April 2026 from Shanghai, China.\nSupport: Shipment [TRACKING] is delayed because required conformity document is missing. The estimated delay is 3 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-7736811",
+    "kind": "card",
+    "customer_id": "C018",
+    "tracking": "CS26-7736811",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shenzhen, China -> Russian Far East, Russia (rail)\nCargo: industrial goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: January 2026\nStatus: delayed 13 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1736473",
+    "kind": "card",
+    "customer_id": "C026",
+    "tracking": "CS26-1736473",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Yiwu, China -> Russian Far East, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: February 2026\nStatus: delayed 6 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-3533779",
+    "kind": "card",
+    "customer_id": "C005",
+    "tracking": "CS26-3533779",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> North Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: May 2026\nStatus: delayed 4 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-6442986",
+    "kind": "card",
+    "customer_id": "C054",
+    "tracking": "CS26-6442986",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 6 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-1919549",
+    "kind": "card",
+    "customer_id": "C022",
+    "tracking": "CS26-1919549",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Shanghai, China -> Ural Region, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-5199374",
+    "kind": "card",
+    "customer_id": "C055",
+    "tracking": "CS26-5199374",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Ningbo, China -> Siberia, Russia (rail)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: March 2026\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-1198058",
+    "kind": "card",
+    "customer_id": "C014",
+    "tracking": "CS26-1198058",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Shanghai, China -> South Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 14 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-5183902",
+    "kind": "card",
+    "customer_id": "C023",
+    "tracking": "CS26-5183902",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Yiwu, China -> Ural Region, Russia (air)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: March 2026\nStatus: delayed 5 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "T2785",
+    "kind": "ticket",
+    "customer_id": "C059",
+    "tracking": "CS26-5013715",
+    "text": "Support ticket 2785, August 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Qingdao, China -> Central Russia, Russia. The cargo is electronics, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "K-CS26-2222252",
+    "kind": "card",
+    "customer_id": "C005",
+    "tracking": "CS26-2222252",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> North Kazakhstan, Kazakhstan (air)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delayed 14 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T1126",
+    "kind": "ticket",
+    "customer_id": "C004",
+    "tracking": "CS26-0954280",
+    "text": "Support ticket 1126, March 2026\nCustomer: This is [PERSON] from the customer's business. We sell industrial goods in Central Russia, Russia. Could you check tracking number [TRACKING]? The shipment contains industrial goods, weighs 100-500 kg and was sent on February 2026 from Guangzhou, China.\nSupport: Shipment [TRACKING] is delayed because required conformity document is missing. The estimated delay is 9 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-8961299",
+    "kind": "card",
+    "customer_id": "C013",
+    "tracking": "CS26-8961299",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID 1[PHONE], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Guangzhou, China -> Ural Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value under 5,000 USD\nShipment date: September 2026\nStatus: delayed 13 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-9422943",
+    "kind": "card",
+    "customer_id": "C034",
+    "tracking": "CS26-9422943",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], West Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> West Kazakhstan, Kazakhstan (rail)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: May 2026\nStatus: delayed 3 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1015",
+    "kind": "ticket",
+    "customer_id": "C001",
+    "tracking": "CS26-7852574",
+    "text": "Support ticket 1015, February 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Volga Region, Russia. Shipment [TRACKING] from Qingdao, China to Volga Region, Russia (road) contains consumer goods, 500-2,000 kg. It was sent on January 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: packaging was damaged during handling. Estimated delay: 11 days."
+  },
+  {
+    "id": "T1233",
+    "kind": "ticket",
+    "customer_id": "C009",
+    "tracking": "CS26-1299954",
+    "text": "Support ticket 1233, July 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Siberia, Russia. Shipment [TRACKING] from Guangzhou, China to Siberia, Russia (road) contains electronics, 500-2,000 kg. It was sent on June 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: required conformity document is missing. Estimated delay: 6 days."
+  },
+  {
+    "id": "K-CS26-8318184",
+    "kind": "card",
+    "customer_id": "C047",
+    "tracking": "CS26-8318184",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shanghai, China -> Russian Far East, Russia (rail)\nCargo: industrial goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delayed 8 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "P07",
+    "kind": "policy",
+    "customer_id": null,
+    "tracking": null,
+    "text": "ChinaShipments Logistics demo policy: Batteries and other restricted goods may need special transport documents and packaging. The operations team checks the carrier requirements."
+  },
+  {
+    "id": "K-CS26-8978365",
+    "kind": "card",
+    "customer_id": "C038",
+    "tracking": "CS26-8978365",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 4[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Guangzhou, China -> Ural Region, Russia (road)\nCargo: electronics, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: March 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-2910830",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-2910830",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Qingdao, China -> Volga Region, Russia (road)\nCargo: consumer goods, over 2,000 kg, declared value 20,000-50,000 USD\nShipment date: February 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-2586094",
+    "kind": "card",
+    "customer_id": "C048",
+    "tracking": "CS26-2586094",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Russia, Russia\nRoute: Ningbo, China -> Central Russia, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: October 2026\nStatus: delayed 11 days, reason: invoice weight does not match the measured weight"
+  },
+  {
+    "id": "T2098",
+    "kind": "ticket",
+    "customer_id": "C037",
+    "tracking": "CS26-9363140",
+    "text": "Support ticket 2098, May 2026\nCustomer: This is [PERSON] from the customer's business. We sell industrial goods in Siberia, Russia. Could you check tracking number [TRACKING]? The shipment contains industrial goods, weighs 500-2,000 kg and was sent on April 2026 from Shenzhen, China.\nSupport: Shipment [TRACKING] is delayed because packaging was damaged during handling. The estimated delay is 10 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-4494430",
+    "kind": "card",
+    "customer_id": "C051",
+    "tracking": "CS26-4494430",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> South Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: January 2026\nStatus: delayed 6 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-2453557",
+    "kind": "card",
+    "customer_id": "C052",
+    "tracking": "CS26-2453557",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Qingdao, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 20,000-50,000 USD\nShipment date: July 2026\nStatus: delayed 7 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "K-CS26-7876742",
+    "kind": "card",
+    "customer_id": "C043",
+    "tracking": "CS26-7876742",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Ural Region, Russia\nRoute: Ningbo, China -> Ural Region, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: June 2026\nStatus: delayed 6 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-2313029",
+    "kind": "card",
+    "customer_id": "C050",
+    "tracking": "CS26-2313029",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: September 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-7351320",
+    "kind": "card",
+    "customer_id": "C031",
+    "tracking": "CS26-7351320",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> North Kazakhstan, Kazakhstan (rail)\nCargo: electronics, under 100 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delayed 3 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "T1269",
+    "kind": "ticket",
+    "customer_id": "C010",
+    "tracking": "CS26-3048907",
+    "text": "Support ticket 1269, August 2026\nCustomer: This is [PERSON] from the customer's business. We sell industrial goods in South Kazakhstan, Kazakhstan. Could you check tracking number [TRACKING]? The shipment contains industrial goods, weighs 500-2,000 kg and was sent on August 2026 from Shanghai, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 7 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "K-CS26-6274032",
+    "kind": "card",
+    "customer_id": "C028",
+    "tracking": "CS26-6274032",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Qingdao, China -> Siberia, Russia (rail)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: January 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-4892153",
+    "kind": "card",
+    "customer_id": "C057",
+    "tracking": "CS26-4892153",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 1[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Shanghai, China -> Russian Far East, Russia (rail)\nCargo: electronics, 100-500 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 15 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-8396422",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-8396422",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Yiwu, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 100-500 kg, declared value under 5,000 USD\nShipment date: May 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-9454126",
+    "kind": "card",
+    "customer_id": "C045",
+    "tracking": "CS26-9454126",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Ningbo, China -> Central Kazakhstan, Kazakhstan (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T1441",
+    "kind": "ticket",
+    "customer_id": "C015",
+    "tracking": "CS26-8249789",
+    "text": "Support ticket 1441, June 2026\nCustomer: This is [PERSON] from the customer's business. We sell consumer goods in Ural Region, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs over 2,000 kg and was sent on June 2026 from Guangzhou, China.\nSupport: Shipment [TRACKING] is delayed because packaging was damaged during handling. The estimated delay is 8 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "T1333",
+    "kind": "ticket",
+    "customer_id": "C011",
+    "tracking": "CS26-7713146",
+    "text": "Support ticket 1333, October 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell electronics in Siberia, Russia. Could you check tracking number [TRACKING]? The shipment contains electronics, weighs over 2,000 kg and was sent on September 2026 from Ningbo, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 15 days. Contact phone: [PHONE]."
+  },
+  {
+    "id": "T1945",
+    "kind": "ticket",
+    "customer_id": "C030",
+    "tracking": "CS26-4800144",
+    "text": "Support ticket 1945, June 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is industrial goods. The route is Shenzhen, China -> Central Russia, Russia. The cargo is industrial goods, 100-500 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: required conformity document is missing."
+  },
+  {
+    "id": "K-CS26-5422534",
+    "kind": "card",
+    "customer_id": "C025",
+    "tracking": "CS26-5422534",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Qingdao, China -> Volga Region, Russia (road)\nCargo: consumer goods, over 2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 7 days, reason: shipment is waiting in a border crossing queue"
+  },
+  {
+    "id": "K-CS26-1109227",
+    "kind": "card",
+    "customer_id": "C055",
+    "tracking": "CS26-1109227",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Customer company: [ORGANIZATION], Tax ID [TAX_ID], contact person: [PERSON]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Siberia, Russia\nRoute: Shanghai, China -> Siberia, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: April 2026\nStatus: delayed 4 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "T1508",
+    "kind": "ticket",
+    "customer_id": "C018",
+    "tracking": "CS26-7736811",
+    "text": "Support ticket 1508, February 2026\nCustomer: Hello, my name is [PERSON]. I run a wholesale business in Russian Far East, Russia. Shipment [TRACKING] from Shenzhen, China to Russian Far East, Russia (rail) contains industrial goods, over 2,000 kg. It was sent on January 2026 and has not arrived. Please contact me at [PHONE] or [EMAIL].\nSupport: We checked shipment [TRACKING]. The current issue is: shipment is waiting in a border crossing queue. Estimated delay: 13 days."
+  },
+  {
+    "id": "K-CS26-1651601",
+    "kind": "card",
+    "customer_id": "C017",
+    "tracking": "CS26-1651601",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Yiwu, China -> Russian Far East, Russia (road)\nCargo: consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD\nShipment date: August 2026\nStatus: delayed 3 days, reason: packaging was damaged during handling"
+  },
+  {
+    "id": "K-CS26-8906224",
+    "kind": "card",
+    "customer_id": "C019",
+    "tracking": "CS26-8906224",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], North Kazakhstan, Kazakhstan\nRoute: Shenzhen, China -> North Kazakhstan, Kazakhstan (road)\nCargo: industrial goods, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: May 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "K-CS26-1934976",
+    "kind": "card",
+    "customer_id": "C056",
+    "tracking": "CS26-1934976",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Volga Region, Russia\nRoute: Shenzhen, China -> Volga Region, Russia (rail)\nCargo: consumer goods, 500-2,000 kg, declared value under 5,000 USD\nShipment date: January 2026\nStatus: delayed 9 days, reason: required conformity document is missing"
+  },
+  {
+    "id": "T2466",
+    "kind": "ticket",
+    "customer_id": "C049",
+    "tracking": "CS26-2686631",
+    "text": "Support ticket 2466, May 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is electronics. The route is Guangzhou, China -> Central Kazakhstan, Kazakhstan. The cargo is electronics, over 2,000 kg, declared value 20,000-50,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: shipment is waiting in a border crossing queue."
+  },
+  {
+    "id": "T1880",
+    "kind": "ticket",
+    "customer_id": "C027",
+    "tracking": "CS26-8833734",
+    "text": "Support ticket 1880, October 2026\nCustomer: I am contacting you about shipment [TRACKING]. My name is [PERSON]; our business is consumer goods. The route is Guangzhou, China -> Siberia, Russia. The cargo is consumer goods, 500-2,000 kg, declared value 5,000-20,000 USD. My phone number is [PHONE].\nSupport: We found the shipment record. Reason for delay: invoice weight does not match the measured weight."
+  },
+  {
+    "id": "K-CS26-1930810",
+    "kind": "card",
+    "customer_id": "C049",
+    "tracking": "CS26-1930810",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Central Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> Central Kazakhstan, Kazakhstan (rail)\nCargo: electronics, 500-2,000 kg, declared value 20,000-50,000 USD\nShipment date: March 2026\nStatus: delayed 11 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-6858012",
+    "kind": "card",
+    "customer_id": "C026",
+    "tracking": "CS26-6858012",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID [TAX_ID]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], Russian Far East, Russia\nRoute: Ningbo, China -> Russian Far East, Russia (road)\nCargo: consumer goods, 100-500 kg, declared value under 5,000 USD\nShipment date: June 2026\nStatus: delayed 13 days, reason: shipment was selected for customs inspection"
+  },
+  {
+    "id": "K-CS26-4134741",
+    "kind": "card",
+    "customer_id": "C046",
+    "tracking": "CS26-4134741",
+    "text": "ChinaShipments Logistics - Shipment Card [TRACKING]\nCustomer: Sole proprietor: [PERSON], Tax ID 1[PHONE]\nContact phone: [PHONE]\nDelivery address: [ADDRESS], South Kazakhstan, Kazakhstan\nRoute: Guangzhou, China -> South Kazakhstan, Kazakhstan (road)\nCargo: industrial goods, 100-500 kg, declared value under 5,000 USD\nShipment date: July 2026\nStatus: delivered on time"
+  },
+  {
+    "id": "T2595",
+    "kind": "ticket",
+    "customer_id": "C053",
+    "tracking": "CS26-2084353",
+    "text": "Support ticket 2595, January 2026\nCustomer: This is [PERSON] from [ORGANIZATION]. We sell consumer goods in Siberia, Russia. Could you check tracking number [TRACKING]? The shipment contains consumer goods, weighs 100-500 kg and was sent on January 2026 from Qingdao, China.\nSupport: Shipment [TRACKING] is delayed because shipment was selected for customs inspection. The estimated delay is 5 days. Contact phone: [PHONE]."
+  }
+]

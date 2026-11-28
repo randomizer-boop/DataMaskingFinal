@@ -1,0 +1,542 @@
+[
+  {
+    "customer_id": "C016",
+    "public_profile": {
+      "full_name": "Anthony Mitchell",
+      "city": "Kazan",
+      "country": "Russia",
+      "desc": "wholesale of smartphones and accessories"
+    }
+  },
+  {
+    "customer_id": "C056",
+    "public_profile": {
+      "full_name": "Irina White",
+      "city": "Kazan",
+      "country": "Russia",
+      "desc": "wholesale of children's toys"
+    }
+  },
+  {
+    "customer_id": "C047",
+    "public_profile": {
+      "full_name": "Amy Lewis",
+      "city": "Vladivostok",
+      "country": "Russia",
+      "desc": "wholesale of power tools"
+    }
+  },
+  {
+    "customer_id": "C029",
+    "public_profile": {
+      "full_name": "Grace Smith",
+      "city": "Karaganda",
+      "country": "Kazakhstan",
+      "desc": "wholesale of clothing"
+    }
+  },
+  {
+    "customer_id": "C005",
+    "public_profile": {
+      "full_name": "James King",
+      "city": "Astana",
+      "country": "Kazakhstan",
+      "desc": "wholesale of sports equipment"
+    }
+  },
+  {
+    "customer_id": "C013",
+    "public_profile": {
+      "full_name": "Andrew Aliyev",
+      "city": "Yekaterinburg",
+      "country": "Russia",
+      "desc": "wholesale of furniture"
+    }
+  },
+  {
+    "customer_id": "C030",
+    "public_profile": {
+      "full_name": "Laura Anderson",
+      "city": "Voronezh",
+      "country": "Russia",
+      "desc": "wholesale of automotive spare parts"
+    }
+  },
+  {
+    "customer_id": "C002",
+    "public_profile": {
+      "full_name": "Daniel Brown",
+      "city": "Yekaterinburg",
+      "country": "Russia",
+      "desc": "wholesale of LED lighting"
+    }
+  },
+  {
+    "customer_id": "C046",
+    "public_profile": {
+      "full_name": "Megan Popov",
+      "city": "Shymkent",
+      "country": "Kazakhstan",
+      "desc": "wholesale of power tools"
+    }
+  },
+  {
+    "customer_id": "C052",
+    "public_profile": {
+      "full_name": "Zoe Williams",
+      "city": "Karaganda",
+      "country": "Kazakhstan",
+      "desc": "wholesale of smartphones and accessories"
+    }
+  },
+  {
+    "customer_id": "C060",
+    "public_profile": {
+      "full_name": "Alina Wright",
+      "city": "Novosibirsk",
+      "country": "Russia",
+      "desc": "wholesale of cosmetics"
+    }
+  },
+  {
+    "customer_id": "C012",
+    "public_profile": {
+      "full_name": "Christopher Omarov",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "desc": "wholesale of LED lighting"
+    }
+  },
+  {
+    "customer_id": "C032",
+    "public_profile": {
+      "full_name": "Victoria Allen",
+      "city": "Vladivostok",
+      "country": "Russia",
+      "desc": "wholesale of smartphones and accessories"
+    }
+  },
+  {
+    "customer_id": "C011",
+    "public_profile": {
+      "full_name": "Thomas Kassymov",
+      "city": "Novosibirsk",
+      "country": "Russia",
+      "desc": "wholesale of home appliances"
+    }
+  },
+  {
+    "customer_id": "C022",
+    "public_profile": {
+      "full_name": "Anna Torres",
+      "city": "Yekaterinburg",
+      "country": "Russia",
+      "desc": "wholesale of sports equipment"
+    }
+  },
+  {
+    "customer_id": "C026",
+    "public_profile": {
+      "full_name": "Sofia Iskakov",
+      "city": "Khabarovsk",
+      "country": "Russia",
+      "desc": "wholesale of children's toys"
+    }
+  },
+  {
+    "customer_id": "C004",
+    "public_profile": {
+      "full_name": "David Green",
+      "city": "Moscow",
+      "country": "Russia",
+      "desc": "wholesale of power tools"
+    }
+  },
+  {
+    "customer_id": "C033",
+    "public_profile": {
+      "full_name": "Elizabeth Sanchez",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "desc": "wholesale of children's toys"
+    }
+  },
+  {
+    "customer_id": "C019",
+    "public_profile": {
+      "full_name": "Paul Taylor",
+      "city": "Astana",
+      "country": "Kazakhstan",
+      "desc": "wholesale of automotive spare parts"
+    }
+  },
+  {
+    "customer_id": "C021",
+    "public_profile": {
+      "full_name": "Sarah Phillips",
+      "city": "Moscow",
+      "country": "Russia",
+      "desc": "wholesale of smartphones and accessories"
+    }
+  },
+  {
+    "customer_id": "C054",
+    "public_profile": {
+      "full_name": "Lena Carter",
+      "city": "Shymkent",
+      "country": "Kazakhstan",
+      "desc": "wholesale of smartphones and accessories"
+    }
+  },
+  {
+    "customer_id": "C036",
+    "public_profile": {
+      "full_name": "Lily Khan",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "desc": "wholesale of power tools"
+    }
+  },
+  {
+    "customer_id": "C051",
+    "public_profile": {
+      "full_name": "Leah Volkov",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "desc": "wholesale of cosmetics"
+    }
+  },
+  {
+    "customer_id": "C014",
+    "public_profile": {
+      "full_name": "Matthew Bekov",
+      "city": "Shymkent",
+      "country": "Kazakhstan",
+      "desc": "wholesale of furniture"
+    }
+  },
+  {
+    "customer_id": "C018",
+    "public_profile": {
+      "full_name": "Steven Zhaksylykov",
+      "city": "Vladivostok",
+      "country": "Russia",
+      "desc": "wholesale of automotive spare parts"
+    }
+  },
+  {
+    "customer_id": "C020",
+    "public_profile": {
+      "full_name": "Kevin Parker",
+      "city": "Krasnoyarsk",
+      "country": "Russia",
+      "desc": "wholesale of cosmetics"
+    }
+  },
+  {
+    "customer_id": "C010",
+    "public_profile": {
+      "full_name": "Joseph Jones",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "desc": "wholesale of power tools"
+    }
+  },
+  {
+    "customer_id": "C045",
+    "public_profile": {
+      "full_name": "Clara Walker",
+      "city": "Karaganda",
+      "country": "Kazakhstan",
+      "desc": "wholesale of children's toys"
+    }
+  },
+  {
+    "customer_id": "C055",
+    "public_profile": {
+      "full_name": "Tanya Harris",
+      "city": "Krasnoyarsk",
+      "country": "Russia",
+      "desc": "wholesale of children's toys"
+    }
+  },
+  {
+    "customer_id": "C008",
+    "public_profile": {
+      "full_name": "William Thomas",
+      "city": "Astana",
+      "country": "Kazakhstan",
+      "desc": "wholesale of children's toys"
+    }
+  },
+  {
+    "customer_id": "C040",
+    "public_profile": {
+      "full_name": "Kate Robinson",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "desc": "wholesale of sports equipment"
+    }
+  },
+  {
+    "customer_id": "C041",
+    "public_profile": {
+      "full_name": "Rachel Stewart",
+      "city": "Omsk",
+      "country": "Russia",
+      "desc": "wholesale of cosmetics"
+    }
+  },
+  {
+    "customer_id": "C017",
+    "public_profile": {
+      "full_name": "Mark Johnson",
+      "city": "Vladivostok",
+      "country": "Russia",
+      "desc": "wholesale of sports equipment"
+    }
+  },
+  {
+    "customer_id": "C057",
+    "public_profile": {
+      "full_name": "Mila Kim",
+      "city": "Vladivostok",
+      "country": "Russia",
+      "desc": "wholesale of LED lighting"
+    }
+  },
+  {
+    "customer_id": "C058",
+    "public_profile": {
+      "full_name": "Elena Petrov",
+      "city": "Samara",
+      "country": "Russia",
+      "desc": "wholesale of home appliances"
+    }
+  },
+  {
+    "customer_id": "C007",
+    "public_profile": {
+      "full_name": "John Moore",
+      "city": "Barnaul",
+      "country": "Russia",
+      "desc": "wholesale of smartphones and accessories"
+    }
+  },
+  {
+    "customer_id": "C037",
+    "public_profile": {
+      "full_name": "Helen Evans",
+      "city": "Novosibirsk",
+      "country": "Russia",
+      "desc": "wholesale of automotive spare parts"
+    }
+  },
+  {
+    "customer_id": "C038",
+    "public_profile": {
+      "full_name": "Diana Davis",
+      "city": "Yekaterinburg",
+      "country": "Russia",
+      "desc": "wholesale of LED lighting"
+    }
+  },
+  {
+    "customer_id": "C023",
+    "public_profile": {
+      "full_name": "Maria Nelson",
+      "city": "Tyumen",
+      "country": "Russia",
+      "desc": "wholesale of LED lighting"
+    }
+  },
+  {
+    "customer_id": "C025",
+    "public_profile": {
+      "full_name": "Olivia Orlov",
+      "city": "Kazan",
+      "country": "Russia",
+      "desc": "wholesale of furniture"
+    }
+  },
+  {
+    "customer_id": "C059",
+    "public_profile": {
+      "full_name": "Oksana Morris",
+      "city": "Moscow",
+      "country": "Russia",
+      "desc": "wholesale of home appliances"
+    }
+  },
+  {
+    "customer_id": "C015",
+    "public_profile": {
+      "full_name": "Joshua Baker",
+      "city": "Yekaterinburg",
+      "country": "Russia",
+      "desc": "wholesale of furniture"
+    }
+  },
+  {
+    "customer_id": "C049",
+    "public_profile": {
+      "full_name": "Eva Sadykov",
+      "city": "Karaganda",
+      "country": "Kazakhstan",
+      "desc": "wholesale of home appliances"
+    }
+  },
+  {
+    "customer_id": "C048",
+    "public_profile": {
+      "full_name": "Isabella Morozov",
+      "city": "Voronezh",
+      "country": "Russia",
+      "desc": "wholesale of clothing"
+    }
+  },
+  {
+    "customer_id": "C003",
+    "public_profile": {
+      "full_name": "Michael Hill",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "desc": "wholesale of cosmetics"
+    }
+  },
+  {
+    "customer_id": "C024",
+    "public_profile": {
+      "full_name": "Emma Young",
+      "city": "Karaganda",
+      "country": "Kazakhstan",
+      "desc": "wholesale of home appliances"
+    }
+  },
+  {
+    "customer_id": "C027",
+    "public_profile": {
+      "full_name": "Emily Campbell",
+      "city": "Krasnoyarsk",
+      "country": "Russia",
+      "desc": "wholesale of sports equipment"
+    }
+  },
+  {
+    "customer_id": "C034",
+    "public_profile": {
+      "full_name": "Mia Edwards",
+      "city": "Aktobe",
+      "country": "Kazakhstan",
+      "desc": "wholesale of cosmetics"
+    }
+  },
+  {
+    "customer_id": "C028",
+    "public_profile": {
+      "full_name": "Natalie Bekturov",
+      "city": "Novosibirsk",
+      "country": "Russia",
+      "desc": "wholesale of LED lighting"
+    }
+  },
+  {
+    "customer_id": "C042",
+    "public_profile": {
+      "full_name": "Alice Clark",
+      "city": "Moscow",
+      "country": "Russia",
+      "desc": "wholesale of automotive spare parts"
+    }
+  },
+  {
+    "customer_id": "C044",
+    "public_profile": {
+      "full_name": "Samantha Lee",
+      "city": "Yekaterinburg",
+      "country": "Russia",
+      "desc": "wholesale of automotive spare parts"
+    }
+  },
+  {
+    "customer_id": "C050",
+    "public_profile": {
+      "full_name": "Martha Akhmetov",
+      "city": "Karaganda",
+      "country": "Kazakhstan",
+      "desc": "wholesale of smartphones and accessories"
+    }
+  },
+  {
+    "customer_id": "C001",
+    "public_profile": {
+      "full_name": "Alex Jackson",
+      "city": "Samara",
+      "country": "Russia",
+      "desc": "wholesale of sports equipment"
+    }
+  },
+  {
+    "customer_id": "C053",
+    "public_profile": {
+      "full_name": "Irene Ivanov",
+      "city": "Barnaul",
+      "country": "Russia",
+      "desc": "wholesale of sports equipment"
+    }
+  },
+  {
+    "customer_id": "C035",
+    "public_profile": {
+      "full_name": "Chloe Wilson",
+      "city": "Vladivostok",
+      "country": "Russia",
+      "desc": "wholesale of home appliances"
+    }
+  },
+  {
+    "customer_id": "C039",
+    "public_profile": {
+      "full_name": "Nina Miller",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "desc": "wholesale of cosmetics"
+    }
+  },
+  {
+    "customer_id": "C009",
+    "public_profile": {
+      "full_name": "Richard Kuznetsov",
+      "city": "Krasnoyarsk",
+      "country": "Russia",
+      "desc": "wholesale of home appliances"
+    }
+  },
+  {
+    "customer_id": "C043",
+    "public_profile": {
+      "full_name": "Rebecca Adams",
+      "city": "Yekaterinburg",
+      "country": "Russia",
+      "desc": "wholesale of clothing"
+    }
+  },
+  {
+    "customer_id": "C031",
+    "public_profile": {
+      "full_name": "Julia Sokolov",
+      "city": "Pavlodar",
+      "country": "Kazakhstan",
+      "desc": "wholesale of LED lighting"
+    }
+  },
+  {
+    "customer_id": "C006",
+    "public_profile": {
+      "full_name": "Robert Perez",
+      "city": "Karaganda",
+      "country": "Kazakhstan",
+      "desc": "wholesale of sports equipment"
+    }
+  }
+]
