@@ -7,11 +7,12 @@
 **Data language:** English  
 **Optional local model:** Gemma 3 1B through Ollama (`gemma3:1b`)
 
-This project is connected to the ChinaShipments Logistics case study used in the student's bachelor thesis. The same case-study name and business direction are used for consistency. All customer records, shipment details, phone numbers, addresses, tax IDs and company names in this demo are synthetic. They are not real company records and should not be presented as actual company data.
+This project uses the **ChinaShipments Logistics** case study from my bachelor thesis. The case name and business context are kept the same for consistency.
+All data shown — including customer records, shipment details, phone numbers, addresses, tax identification numbers, and company names — is synthetic. It is not real business information and should not be regarded as such.
 
-The demo compares five masking levels (L0-L4). It tests whether an attacker can recover customer identity or shipment attributes from masked documents. A deterministic baseline is included. Gemma 3 1B is an optional local attacker. The project also measures whether the correct source documents and evidence remain retrievable after masking.
+The demo tests five levels of data masking, identified as L0 to L4. It examines whether customer identities or shipment details can be recovered after masking. A standard fixed masking method is included for comparison. The Gemma 3 1B model is available as an optional tool to simulate potential attempts to recover hidden data.
 
-Important: retrieval uses character n-gram TF-IDF, not neural embeddings. Gemma is used only in the optional attack stage. This is a lightweight classroom demo, not a production anonymization platform.
+The project also verifies whether original documents and supporting information can still be accurately found after masking is applied. Document retrieval uses a standard word-matching method rather than advanced artificial intelligence. Gemma is used only for testing data recovery, and this demonstration is intended for educational purposes — it is not a professional system designed for real-world data protection.
 
 ## 1. Project files
 
