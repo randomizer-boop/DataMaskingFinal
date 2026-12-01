@@ -6,7 +6,7 @@
 **Case study:** ChinaShipments Logistics, a logistics scenario for shipments from China to Russia and Kazakhstan  
 **Data language:** English  
 **Optional local model:** Gemma 3 1B through Ollama (`gemma3:1b`)
-
+**GitHub Repository:** https://github.com/randomizer-boop/DataMaskingFinal
 This project uses the **ChinaShipments Logistics** case study from my bachelor thesis. The case name and business context are kept the same for consistency.
 All data shown — including customer records, shipment details, phone numbers, addresses, tax identification numbers, and company names — is synthetic. It is not real business information and should not be regarded as such.
 
